@@ -11,8 +11,6 @@ const repo = path.join(here, "..");
 const dist = path.join(here, "dist");
 const read = (...p) => fs.readFileSync(path.join(...p), "utf8");
 
-// The explainer video shows only when this is set to its Mux playback ID.
-const MUX_PLAYBACK_ID = process.env.MUX_PLAYBACK_ID || "";
 const SITE = "https://gurus-vault.crisper.io";
 const REPO = "https://github.com/HassanAMZ/gurus-vault";
 const SETUP = `Set up ${REPO} for me, then show me what it can do for my business.`;
@@ -183,9 +181,8 @@ const ld = [
     publisher: { "@type": "Organization", name: "Crisper", url: "https://crisper.io" } },
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: fill(f.q), acceptedAnswer: { "@type": "Answer", text: strip(fill(f.a)) } })) },
 ];
-const videoHtml = MUX_PLAYBACK_ID && /^[\w-]+$/.test(MUX_PLAYBACK_ID)
-  ? `<section class="wrap" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in two minutes</h2><div class="window"><mux-player playback-id="${MUX_PLAYBACK_ID}" stream-type="on-demand" metadata-video-title="Gurus Vault explainer" accent-color="#1f42d0" style="aspect-ratio:16/9;width:100%;display:block"></mux-player></div></div><script type="module" src="https://cdn.jsdelivr.net/npm/@mux/mux-player@3"></script></section>`
-  : "";
+// Phones get the upright cut. The film loads only when someone presses play.
+const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video><script>if (matchMedia("(max-width: 640px)").matches) document.currentScript.previousElementSibling.poster = "/film/gurus-vault-poster-phone.jpg";</script></div></div></section>`;
 
 const html = fill(read(here, "src", "index.html"), {
   description: esc(description), css: read(here, "src", "site.css"), roomCss: block("room-css"), roomJs: block("room-js"),

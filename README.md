@@ -6,6 +6,8 @@ Notes on 2,189 public videos, 235 subjects and 3,411 real business cases, plus 1
 
 [gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 
+[![Watch the 48-second film: five simulated experts vote on raising a price](docs/images/film.jpg)](https://gurus-vault.crisper.io/#film)
+
 ## Start
 
 Paste this into Claude Code, Codex or any coding agent:
