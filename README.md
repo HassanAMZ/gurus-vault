@@ -115,7 +115,7 @@ You can use it at once without waiting for a restart. Clone or open the installe
 
 ## What these notes are
 
-- Each note is a **summary**, with credit to the speaker and a link to the original. It does not replace the video. Notes on videos of an hour or more hold selected points only.
+- Each note is a **summary**, with credit to the speaker and a link to the original. It does not replace the video. Notes on videos of an hour or more hold selected points only. A subject page can link to a moment that the shorter video note leaves out.
 - AI models wrote the notes from captions or transcripts. They paraphrase, apart from a few short quotes (at most three per video). They can be wrong, and captions can mishear words. **Check the original before you rely on or repeat anything.**
 - Numbers and results are the speakers' own claims. Nobody here has audited them. Advice ages, so look at the date.
 - **The people named here have not reviewed or endorsed this project, and have no link to it.** Panel seats are simulations built from public videos. Names, titles, videos and ideas belong to their owners.

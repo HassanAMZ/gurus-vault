@@ -87,7 +87,9 @@ for (const file of caseFiles) {
 // Best first: notes marked high value, then the newest. Search keeps this order.
 docs.sort((a, b) => Number(b.video.high) - Number(a.video.high) || b.video.date.localeCompare(a.video.date) || a.video.id.localeCompare(b.video.id) || a.t - b.t);
 
-const counts = { videos: videoFiles.length, experts: experts.length, topics: topicCount, cases: caseFiles.length, skills: skills.length, lessons: lessonCount };
+// Some experts only have a card built from written work, so "videos by N experts" counts the rest.
+const withVideos = new Set(videoFiles.map((file) => path.basename(path.dirname(file)))).size;
+const counts = { videos: videoFiles.length, experts: experts.length, withVideos, topics: topicCount, cases: caseFiles.length, skills: skills.length, lessons: lessonCount };
 
 // ------------------------------------------------------------ search index
 // Static files only, so a search costs nothing to serve: the browser fetches a
@@ -168,13 +170,13 @@ const fill = (s, extra = {}) => s.replace(/\{\{(\w+)\}\}/g, (m, k) => {
   return v;
 });
 const vars = {
-  videos: num(counts.videos), experts: num(counts.experts), topics: num(counts.topics), cases: num(counts.cases),
+  videos: num(counts.videos), experts: num(counts.experts), withVideos: num(counts.withVideos), topics: num(counts.topics), cases: num(counts.cases),
   skills: num(counts.skills), lessons: num(counts.lessons), others: num(counts.experts - 3),
   site: SITE, repo: REPO, setup: esc(SETUP), year: String(new Date().getFullYear()),
 };
 const faqHtml = faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><h3>${esc(fill(f.q))}</h3></summary><p>${fill(f.a)}</p></details>`).join("");
 const strip = (html) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
-const description = `Notes on ${vars.videos} public videos by ${vars.experts} marketing, sales, design, search and AI experts, inside Claude Code or Codex. Every answer links to the exact second it was said. Free and open source.`;
+const description = `Notes on ${vars.videos} public videos by ${vars.withVideos} marketing, sales, design, search and AI experts, inside Claude Code or Codex. Every answer links to the exact second it was said. Free and open source.`;
 const ld = [
   { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Gurus Vault", url: SITE, applicationCategory: "BusinessApplication", operatingSystem: "macOS, Windows, Linux", description,
     offers: { "@type": "Offer", price: "0", priceCurrency: "USD" }, license: "https://opensource.org/license/mit", codeRepository: REPO,

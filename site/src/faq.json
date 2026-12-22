@@ -1,6 +1,6 @@
 [
   { "q": "What is Gurus Vault?",
-    "a": "It is a free plugin for Claude Code, Codex and other coding agents. It holds notes on {{videos}} public videos by {{experts}} marketing, sales, design, search and AI experts. Its {{skills}} skills use those notes on your own page, price, offer or ad. Every point links to the second of the video it came from." },
+    "a": "It is a free plugin for Claude Code, Codex and other coding agents. It holds notes on {{videos}} public videos by {{withVideos}} marketing, sales, design, search and AI experts. Its {{skills}} skills use those notes on your own page, price, offer or ad. Every point links to the second of the video it came from." },
   { "q": "Is it really free?",
     "a": "Yes. The code and skills are under the MIT licence and the notes are under CC BY 4.0. There is no account and no paid plan. It runs inside the agent you already pay for, so asking a question uses your own Claude or Codex plan like any other request." },
   { "q": "Will it work with my tool?",
