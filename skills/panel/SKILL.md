@@ -39,7 +39,7 @@ Each seat scores every option from 1 to 10. Your verdict can overrule the averag
 - **The best case against:** the strongest losing argument, stated fairly
 - **Do this first:** up to three steps, and the number or date that would prove the verdict wrong
 
-Save the same meeting as `panel.json` in the shape of [the example](../../examples/raise-prices.json), then run `node "VAULT/gurus.mjs" room panel.json` to make `panel.html`, a page that replays the meeting. Offer to open it.
+Save the same meeting as `panel.json` in [this shape](panel-shape.md), then run `node "VAULT/gurus.mjs" room panel.json` to make `panel.html`, a page that replays the meeting. Offer to open it.
 
 ## Keep it fair to real people
 

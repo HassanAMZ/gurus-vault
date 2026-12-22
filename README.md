@@ -108,7 +108,7 @@ gurus.mjs         search and tools
 If someone gave you this link, set it up for them:
 
 1. **Claude Code:** run `claude plugin marketplace add HassanAMZ/gurus-vault && claude plugin install gurus@gurus-vault`. Tell them to run `/reload-plugins` or open a new session.
-2. **Codex:** CODEX_INSTALL
+2. **Codex:** run `codex plugin marketplace add HassanAMZ/gurus-vault && codex plugin add gurus@gurus-vault`. Tell them to start a new session.
 3. **Anything else:** clone the repo and read [docs/using-the-vault.md](docs/using-the-vault.md) and the skill you need. Every skill is a plain Markdown file in `skills/`.
 
 You can use it at once without waiting for a restart. Clone or open the installed folder, read `docs/using-the-vault.md`, and follow `skills/ask/SKILL.md`. If you can see what their business is, answer one real question about it, so they see it work.
