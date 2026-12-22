@@ -11,6 +11,8 @@ const at = (...p) => path.join(vault, ...p);
 const show = (file) => { const rel = path.relative(process.cwd(), file); return rel.startsWith("..") ? file : rel; };
 
 const USAGE = `usage:
+  node gurus.mjs update [--expert slug] [--limit N] [--dry-run]
+  node gurus.mjs doctor
   node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10]
   node gurus.mjs seats "<question>" [--limit 7]   experts who talk most about a subject
   node gurus.mjs check <file.md>           are the cited video moments in the vault?
@@ -307,9 +309,12 @@ tags: []
 }
 
 try {
-  const { pos, opts } = parseArgs(process.argv.slice(2));
+  const args = process.argv.slice(2);
+  const maintenance = ["update", "doctor"].includes(args[0]);
+  const { pos, opts } = parseArgs(maintenance ? args.slice(0, 1) : args);
   const [cmd, ...rest] = pos;
-  if (cmd === "search") search(rest.join(" "), opts);
+  if (maintenance) await (await import("./tools/update.mjs"))[cmd](args.slice(1));
+  else if (cmd === "search") search(rest.join(" "), opts);
   else if (cmd === "seats") seats(rest.join(" "), opts);
   else if (cmd === "check") check(rest[0]);
   else if (cmd === "list") list(rest[0]);

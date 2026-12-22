@@ -10,6 +10,10 @@ How to write prompts and set reasoning effort for better output · [Theo Browne]
 
 # Prompting and reasoning effort
 
+## Latest
+
+- 2026-12-22 · **Theo Browne** · Run Opus 5.6 on high, step up to xhigh only for deeper work, and avoid max. ([36:57](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2217s))
+
 ## December 2026 update
 
 - **Theo Browne** · Encode step-by-step workflows, not hardcoded worker counts, swarm skills, or fake persona roles. ([22:30](../../videos/theo-browne/XR8DKGE-fMM.md) [▶](https://www.youtube.com/watch?v=XR8DKGE-fMM&t=1350s))

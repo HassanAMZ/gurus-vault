@@ -8,6 +8,12 @@ built: 2026-12-22
 
 Picking the right model and provider for a task · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-22 · **Theo Browne** · Don't let Opus 5.6 write product copy, and strip out the filler text it adds to pages and apps. ([37:08](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2228s))
+- 2026-12-22 · **Theo Browne** · Give Opus 5.6 your stubborn performance work, including codebases other models have already optimized. ([16:08](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=968s))
+- 2026-12-22 · **Theo Browne** · Theo switched his default for long tasks to Opus 5.6 on high because he can leave it running in the background. He still recommends Astra for fast, interactive work. ([40:33](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2433s))
+
 ## December 2026 update
 
 - **Theo Browne** · Let one model family command its own swarm; bring other model families in read-only at the end to review. ([11:15](../../videos/theo-browne/XR8DKGE-fMM.md) [▶](https://www.youtube.com/watch?v=XR8DKGE-fMM&t=675s))

@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Measuring model and system quality with benchmarks and evals · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-22 · **Theo Browne** · When benchmarking models with an agent, check that every model had the same tool access before trusting the scores. ([35:58](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2158s))
+
 ## December 2026 update
 
 - **Theo Browne** · Rank models by unique daily utility in real work rather than general leaderboard averages. ([1:01](../../videos/theo-browne/B8VvqTBBnYE.md) [▶](https://www.youtube.com/watch?v=B8VvqTBBnYE&t=61s))

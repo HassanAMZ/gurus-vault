@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Splitting work across sub-agents and running agents in long loops · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-22 · **Theo Browne** · For AI-built games, try Opus as the planner and orchestrator and Astra for implementation details. ([35:17](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2117s))
+
 ## December 2026 update
 
 - **Theo Browne** · Flat thread groups break multi-agent orchestration because child updates interrupt user replies on equal footing. ([10:43](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=643s))

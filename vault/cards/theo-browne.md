@@ -1,15 +1,19 @@
 ---
 guru: theo-browne
 channels: [@theo]
-videos: 138
+videos: 139
 built: 2026-12-22
 ---
 
 # Theo Browne
 
-AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks · @theo · from 138 videos and streams · [all gurus](../README.md)
+AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks · @theo · from 139 videos and streams · [all gurus](../README.md)
 
 # Theo Browne
+
+## Latest
+
+- 2026-12-22 · **Theo Browne** · Theo switched his default for long tasks to Opus 5.6 on high because he can leave it running in the background. He still recommends Astra for fast, interactive work. ([40:33](../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2433s))
 
 ## Who they are
 Theo Browne is a TypeScript developer and YouTuber. He builds T3 Code, an open-source "agentic development environment" (ADE) that drives Claude Code, Codex and other harnesses, and he created the T3 Stack ([46:59](../videos/theo-browne/ebILGCoN4UU.md) [▶](https://www.youtube.com/watch?v=ebILGCoN4UU&t=2819s)) ([19:25](../videos/theo-browne/GtJKFhztgdM.md) [▶](https://www.youtube.com/watch?v=GtJKFhztgdM&t=1165s)) ([0:00](../videos/theo-browne/uLGxb4F3SyI.md) [▶](https://www.youtube.com/watch?v=uLGxb4F3SyI)). He ships almost entirely through agents ("nobody has hand-edited a line of code … in about 3 months") and reviews AI models, pricing and limits with his own numbers ([3:33](../videos/theo-browne/TFCDWrEBaFM.md) [▶](https://www.youtube.com/watch?v=TFCDWrEBaFM&t=213s)) ([47:54](../videos/theo-browne/r_dw-1109Ag.md) [▶](https://www.youtube.com/watch?v=r_dw-1109Ag&t=2874s)).

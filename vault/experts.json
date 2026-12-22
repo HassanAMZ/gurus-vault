@@ -25,7 +25,8 @@
       "role": "Meta ads: creative strategy, ad scripts, testing, account structure, scaling spend",
       "channels": [
         "@ThisuraChandrarathna"
-      ]
+      ],
+      "minMinutes": 8
     },
     {
       "slug": "caleb-ralston",
@@ -64,6 +65,14 @@
         "@steveschoger",
         "@AdamWathan",
         "@TailwindLabs"
+      ],
+      "minMinutes": 8,
+      "max": 120,
+      "videos": [
+        "7Z9rrryIOC4",
+        "EjEYTRD-W-M",
+        "VfRE0ah3NxE",
+        "hlI6xGfBjkQ"
       ]
     },
     {
@@ -73,6 +82,34 @@
       "role": "Complex product UX: dashboards, data tables, filters, search, enterprise and AI interface patterns, measuring UX impact",
       "channels": [
         "@vitalyfriedman"
+      ],
+      "minMinutes": 8,
+      "max": 150,
+      "videos": [
+        "aluBIa8aYYQ",
+        "qWaYYDTLTgM",
+        "AervKrBZoI0",
+        "uvqdSShM8eQ",
+        "mvlmx1nduAE",
+        "0qJWFYegU4Y",
+        "EEbpwEzB42w",
+        "2hlQqMigGZg",
+        "GCJ6k3tD50A",
+        "WA8auilsv0M",
+        "4TPjXA_yWPs",
+        "8erjBgXd2ko",
+        "CrHVCFi7KGA",
+        "Jl_3t1O6CIw",
+        "LPmOY2bcOjk",
+        "ZLoXXhzbq6Q",
+        "ZYaMbxnxxdg",
+        "_sBWeX3u-Vw",
+        "azKxDHhab40",
+        "goSz5radB7U",
+        "hdC7NRKXBpI",
+        "ii_gpCkojew",
+        "jHra7xbnkgg",
+        "jhZ3el3n-u0"
       ]
     },
     {
@@ -82,7 +119,9 @@
       "role": "Design for conversion: landing pages, web design, mobile layouts, visual choices that lift or drop conversion",
       "channels": [
         "@MalewiczHype"
-      ]
+      ],
+      "minMinutes": 8,
+      "max": 150
     },
     {
       "slug": "talia-wolf",
@@ -91,7 +130,9 @@
       "role": "Conversion psychology and testing: emotional targeting, persuasion, colour, funnels, why redesigns fail",
       "channels": [
         "@TaliaWolf"
-      ]
+      ],
+      "minMinutes": 8,
+      "max": 150
     },
     {
       "slug": "jen-simmons",
@@ -100,6 +141,37 @@
       "role": "Web layout and art direction: CSS Grid, intrinsic layouts, layout shift, modern CSS for designers",
       "channels": [
         "@LayoutLand"
+      ],
+      "minMinutes": 8,
+      "max": 150,
+      "videos": [
+        "jBwBACbRuGY",
+        "AMPKmh98XLY",
+        "t0b3uBoDkBs",
+        "jreccgYLfx8",
+        "aYgMExb-mlo",
+        "4O2FSuLkTSc",
+        "5Z7lSSMwRgo",
+        "Orgz5cOIXIg",
+        "Gn3JOE6qMuE",
+        "ZNpn7FBp_9U",
+        "PZPPwxumEzs",
+        "LZsEzjsOUZI",
+        "ZlKh-MKJAQE",
+        "iZsvEg0uWec",
+        "75qGozU0DPY",
+        "TUBWDP-ZS1I",
+        "HjMQ8b9S4iU",
+        "Qof0XB0yaDs",
+        "kRYrbcGWjzU",
+        "YM3KszYmn58",
+        "8rl8QzN_yuU",
+        "CfXH5b5FpHA",
+        "zb8sFmGUbOw",
+        "IoC-4GpBaiA",
+        "NACMm72oKCk",
+        "nn3vYS_msc0",
+        "FSRzD_s25Ng"
       ]
     },
     {
@@ -107,35 +179,55 @@
       "name": "Ulrik Lehrskov-Schmidt",
       "team": "business",
       "role": "SaaS pricing and packaging: customer segmentation, value metrics, pricing models, terms, renewals and expansion",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "enTrSlo50zg",
+        "McFoQctTXUQ"
+      ]
     },
     {
       "slug": "elena-verna",
       "name": "Elena Verna",
       "team": "business",
       "role": "SaaS product-led growth, activation, monetization, product-qualified accounts and sales-assisted conversion",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "UTmFuSZfJ9U",
+        "bxghtN-OlJQ"
+      ]
     },
     {
       "slug": "georgiana-laudi",
       "name": "Georgiana Laudi",
       "team": "business",
       "role": "Customer-led SaaS growth: customer research, value milestones, onboarding and conversion (shared framework with Claire Suellentrop)",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "0FgZ1VVxEBo",
+        "Oz27Ui_ClDo"
+      ]
     },
     {
       "slug": "jacco-van-der-kooij",
       "name": "Jacco van der Kooij",
       "team": "business",
       "role": "Recurring-revenue architecture: Bowtie, acquisition, onboarding, retention, expansion, conversion rates and velocity",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "XCRtEVsTXsc",
+        "Cb3k2xUzIBc"
+      ]
     },
     {
       "slug": "ben-murray",
       "name": "Ben Murray",
       "team": "business",
       "role": "SaaS economics and financial models: gross margin, CAC payback, retention, recurring revenue and forecasts",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "y-eCFIVTMhM",
+        "leixcaJqCRM"
+      ]
     },
     {
       "slug": "alex-beck",
@@ -144,49 +236,98 @@
       "role": "Sales calls and closing: high-ticket call structure, discovery, objection handling, tonality, recorded live calls, building sales teams",
       "channels": [
         "@alex1beck"
-      ]
+      ],
+      "minMinutes": 8
     },
     {
       "slug": "mike-king",
       "name": "Mike King",
       "team": "search",
       "role": "Technical retrieval and agents: crawlability, query fan-out, retrieval, RAG and AI-search architecture",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "FBZ6Z0VsoXQ",
+        "NVcLF2reldk",
+        "95pZgi3Ax3U",
+        "hDYQ3AqMOOs",
+        "8rr2IWofQ-8"
+      ]
     },
     {
       "slug": "kevin-indig",
       "name": "Kevin Indig",
       "team": "search",
       "role": "Citation research and measurement: source selection, cross-engine studies, user behaviour and business outcomes",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "eMlXnMFMDcU",
+        "z3GBpcB3YUU",
+        "93LYiUaiF6A",
+        "EG5QcTirpNs",
+        "vd69QTbrGuQ"
+      ]
     },
     {
       "slug": "aleyda-solis",
       "name": "Aleyda Solis",
       "team": "search",
       "role": "Content strategy for AI answers: audience and prompt research, extractable content, authority and small-team workflows",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "NFYAwIYV1Ao",
+        "h2vwC2kvlSs",
+        "emZDDYrdaCw",
+        "LSWiNMV1KM4",
+        "o2I3UXbGFNE"
+      ]
     },
     {
       "slug": "lily-ray",
       "name": "Lily Ray",
       "team": "search",
       "role": "Google AI Overviews quality: reputation, E-E-A-T, algorithm dependencies and GEO-spam testing",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "L5n5Gkg-QzM",
+        "2FF_yWh8MEw",
+        "gRfP9sM_ZfA",
+        "i5bj1pgQLhA",
+        "DKAGf2lk488"
+      ]
     },
     {
       "slug": "glenn-gabe",
       "name": "Glenn Gabe",
       "team": "search",
       "role": "JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "HtFyE5C_A8c",
+        "DOOV8LbC97I",
+        "Bm1TJ-euaRY",
+        "aHd4Sdll-xM",
+        "ahx1ykEuPIg"
+      ]
     },
     {
       "slug": "neil-patel-eric-siu",
       "name": "Neil Patel and Eric Siu",
       "team": "search",
       "role": "AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue",
-      "channels": []
+      "channels": [],
+      "since": "2025-11-11",
+      "videos": [
+        "y67yweh1GuQ",
+        "lvQ91FEjCGE",
+        "Kj-tdb7w14U",
+        "7qOP30htmNY",
+        "c-vLAGKdi9k"
+      ]
     },
     {
       "slug": "theo-browne",
@@ -195,7 +336,9 @@
       "role": "AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks",
       "channels": [
         "@theo"
-      ]
+      ],
+      "minMinutes": 8,
+      "since": "2026-05-12"
     },
     {
       "slug": "lauren-tan",
@@ -211,77 +354,220 @@
       "role": "AI engineering conference talks from lab and production teams: coding agents, harnesses, software factories, evals, agent infrastructure, GTM agents and inference engineering",
       "channels": [
         "@aiDotEngineer"
-      ]
+      ],
+      "minMinutes": 8,
+      "tabs": [
+        "videos"
+      ],
+      "since": "2026-11-13"
     },
     {
       "slug": "ben-heath",
       "name": "Ben Heath (Heath Media)",
       "team": "paid",
       "role": "Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "XLagiyzYYpE",
+        "ffT_eqy7CUc",
+        "onFwSud9C2Y",
+        "8dJxOaZrK1M",
+        "aRWjcb6C07E",
+        "oEPequOQTHI",
+        "pzcU1pAhmug",
+        "Cz8Bi6_rkwM",
+        "0Ji-AhLkR8w",
+        "-6okjIwMmmU",
+        "__LVv4swixc",
+        "jmf457_K8FY",
+        "flfZWB_IWD4",
+        "oTWfDI_91Fs",
+        "mMKLLRTk-7c"
+      ]
     },
     {
       "slug": "jon-loomer",
       "name": "Jon Loomer",
       "team": "paid",
       "role": "Meta ads tested with his own money: creative diversity and testing, lead quality over cost per lead, objectives and performance goals, small budgets, attribution, social proof",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "hOCXyTee_S4",
+        "3_em_S9e780",
+        "7FlZpLkK7Lc",
+        "aa21heOWC5Y",
+        "W54wqhSuWYo",
+        "b6_4nv_nLPU",
+        "21xBd19tc0w",
+        "AZ1D6uHSs2E",
+        "g7bthW7eJbA",
+        "wkFvq2qpI3A",
+        "fCu-fu28aM0",
+        "C0R5YJiWpig",
+        "Tn6n619bCn4",
+        "Pb6C-V8G8kQ",
+        "KEMnHI8zX-M"
+      ]
     },
     {
       "slug": "barry-hott",
       "name": "Barry Hott (Hott Growth)",
       "team": "paid",
       "role": "Meta ads creative and testing: native 'ugly' ads, judging creative beyond hit rate, landing page tests on Meta, clicks that do not convert",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "s4mLWmECoKI",
+        "Hh4zkUdRVzg",
+        "oFZp553oL2c",
+        "4BOtccKnC2Q",
+        "u4B0GGBBDXY",
+        "ULBRVUjszsY",
+        "hNs7mXEpOGU"
+      ]
     },
     {
       "slug": "graydon-ursel",
       "name": "Graydon Ursel (Forever Booked)",
       "team": "paid",
       "role": "Meta ads for med spas: med spa offers, lead follow-up speed, booking leads into consults, what med spa owners have been sold",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "7kWx3RP62R4",
+        "FIdumxFBs84",
+        "oCsYFiJZ7kk",
+        "Dd4VJ1lMCWk",
+        "FbxFRst3Cm4",
+        "7nzeKeeSNUU",
+        "2JkV2xq3iZ4",
+        "mD2idbdgYg4",
+        "vTD2w_ZkYEA",
+        "_dSnANR4Cy4",
+        "rT1B5m9M8sQ",
+        "yudBosvuPvY"
+      ]
     },
     {
       "slug": "josh-steinberg",
       "name": "Josh Steinberg (WellnessLeads)",
       "team": "paid",
       "role": "Meta ads for med spas and wellness clinics: lead quality, leads to booked appointments, why med spa ads lose money, ad rules for health treatments",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "39khv4jbrK0",
+        "jtIWPz-qw6M",
+        "hGgeywM5Ado",
+        "L-lQ5KrBsgU",
+        "exhODZlvtE8",
+        "ywILWOVS188",
+        "x22rNUGuNPk",
+        "kAX6_neDGqE",
+        "GaheTSTX0yA",
+        "-Xwt-R4zUwg",
+        "iGgMONe90AI",
+        "tuimzQS5fyM"
+      ]
     },
     {
       "slug": "joanna-wiebe",
       "name": "Joanna Wiebe (Copyhackers)",
       "team": "copy",
       "role": "Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "rS-yUz9I8qE",
+        "5gPWZ5-w_yw",
+        "FLzcv-YYR-U",
+        "bSyTglkv98M",
+        "XmfBgzISwPw",
+        "09eyG_KweBs",
+        "msiJbSjoTpM",
+        "PhBvya-7Smk",
+        "q1UTQw018Fg",
+        "mezEAEmKTJA",
+        "jMJH60mCWak",
+        "6zJarcPiAcE",
+        "wvIOt2QqZZs",
+        "fEI2SB8EQv4"
+      ]
     },
     {
       "slug": "neville-medhora",
       "name": "Neville Medhora (Copywriting Course)",
       "team": "copy",
       "role": "Plain, simple copy for small businesses: write like you talk, common copy fixes, short and long emails with results, headlines, social proof, website and sales page teardowns",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "rKiFz0jeaM0",
+        "pB8mKEfoqXY",
+        "gJRhy_bWBVM",
+        "NyEVX0yHN-I",
+        "OiqaaHb26fA",
+        "XcDSb17h4SI",
+        "1dOOgZsGYWE",
+        "xJOH5hoIN88",
+        "NtoZSDa0qOE",
+        "iGQgKzfq6zI",
+        "A9nVpDSP00M",
+        "4oJ-Cbm-wGM",
+        "oCrPS-g8kmQ"
+      ]
     },
     {
       "slug": "harry-dry",
       "name": "Harry Dry (Marketing Examples)",
       "team": "copy",
       "role": "Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "TUMjnmfsPeM",
+        "OkehiNcC5zw",
+        "TNP-rlnjsSU",
+        "JhHvOy9f3_w",
+        "VapGEzfizV8",
+        "3hfEMrQojF8",
+        "Zw97ke0VB88",
+        "Kic2OUq5kUo"
+      ]
     },
     {
       "slug": "josh-braun",
       "name": "Josh Braun",
       "team": "copy",
       "role": "B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "nih-QUoidBM",
+        "9s-8XtRQEg8",
+        "oW7AQLC2SYo",
+        "qkga8e7fLgg",
+        "4LdQ5v2ZH7w",
+        "EFoYb_u_neM",
+        "T2Cg54h_4NE",
+        "mzJPFUMrRnw",
+        "b8mjJ41jMso",
+        "OemqcEIEyZI"
+      ]
     },
     {
       "slug": "peep-laja",
       "name": "Peep Laja (Wynter)",
       "team": "copy",
       "role": "B2B website messaging tested with real target buyers: clarity, relevance, homepage and landing page copy, differentiation, message testing results",
-      "channels": []
+      "channels": [],
+      "videos": [
+        "QfDfhxRY2Xg",
+        "bjHx7Ngnhj8",
+        "1_qac_7hBLc",
+        "vM28mcuJy7U",
+        "5Kn2dWkzPlQ",
+        "FwUjsiBEfpc",
+        "VfoKbF1FPXE",
+        "yqH72GQSku4",
+        "CPYcu4MSQMk",
+        "UHoEHYGxHto",
+        "adHTIuEFR8g",
+        "I1X6kjptwWM"
+      ]
     },
     {
       "slug": "kyley-cheever",

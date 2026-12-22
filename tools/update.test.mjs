@@ -1,0 +1,101 @@
+import test from "node:test";
+import assert from "node:assert/strict";
+import fs from "node:fs";
+import os from "node:os";
+import path from "node:path";
+import { execFileSync } from "node:child_process";
+import { validate, latest, quoteError } from "./update.mjs";
+
+const lines = [{ t: 5, text: "a useful phrase " + "one two three four five six seven eight nine ten ".repeat(100) }];
+const good = { t: 5, lesson: "Test the idea.", why: "It limits risk." };
+
+test("reject copied prose, unsafe text and invented times", () => {
+  for (const lesson of [
+    "one two THREE four five six seven eight nine ten",
+    "<script>",
+    "[click](evil)",
+    "https://example.com",
+    "a\n## Bad",
+    "test@example.com",
+  ]) {
+    assert.throws(() => validate({ lessons: [{ ...good, lesson }] }, lines, 60));
+  }
+  assert.throws(() => validate({ lessons: [{ ...good, t: 4 }] }, lines, 60));
+  assert.throws(() => validate({ lessons: [good] }, lines, 5));
+});
+
+test("long notes stay selective and quotes must occur at the cited time", () => {
+  const quote = { t: 5, quote: "a useful phrase" };
+  const n = validate(
+    {
+      lessons: Array(30).fill(good),
+      cases: Array(9).fill({ t: 5, business: "Gym", problem: "Loss", advice: "Raise prices" }),
+      quotes: [{ ...quote, quote: "invented" }, { ...quote, quote: "one ".repeat(25) }, ...Array(4).fill(quote)],
+    },
+    lines,
+    3600,
+  );
+  assert.equal(n.lessons.length, 12);
+  assert.equal(n.cases.length, 5);
+  assert.deepEqual(n.quotes, [quote, quote, quote]);
+  const line = '- [0:05](url&t=5s) "hello"\n';
+  assert.match(quoteError("## Quotes\n" + line.repeat(4)), /three/);
+  assert.match(quoteError("## Quotes\n" + line.replace("hello", "word ".repeat(24) + "word")), /25/);
+});
+
+test("Latest is bounded, newest first, repeatable and preserves the body", () => {
+  let page = "# Title\n\n## December 2026 update\n\n- old\n\n## In short\nbody";
+  for (let i = 10; i < 20; i++) page = latest(page, "- 2027-01-" + i + " · point");
+  assert.equal(page, latest(page, "- 2027-01-19 · point"));
+  assert.match(page, /## Latest\n\n- 2027-01-19/);
+  assert.equal(page.match(/point/g).length, 8);
+  assert.ok(page.endsWith("## In short\nbody"));
+});
+
+test("offline update skips a failure, remembers empty videos and never duplicates", (t) => {
+  const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "vault-test-"));
+  t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
+  const write = (f, s) => fs.writeFileSync(path.join(cwd, f), s, { mode: 0o755 });
+  const read = (f) => fs.readFileSync(path.join(cwd, f), "utf8");
+  for (const d of ["tools", "vault/cards", "vault/topics/test", "vault/cases", ".claude-plugin", "skills", "docs"])
+    fs.mkdirSync(path.join(cwd, d), { recursive: true });
+  for (const f of ["gurus.mjs", "tools/update.mjs"]) write(f, fs.readFileSync(new URL("../" + f, import.meta.url)));
+  write("vault/experts.json", JSON.stringify({ experts: [{ slug: "sam", name: "Sam", channels: ["@sam"], tabs: ["videos"] }] }));
+  write("vault/topics.json", JSON.stringify({ topics: [{ slug: "sales", folder: "test", tags: [] }] }));
+  write("vault/cards/sam.md", "# Sam\n## Beliefs\n");
+  write("vault/topics/test/sales.md", "# Sales\n## In short\n");
+  for (const f of ["README.md", "vault/README.md", ".claude-plugin/marketplace.json", ".claude-plugin/plugin.json"])
+    write(f, "{}");
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11);
+if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape"])console.log(JSON.stringify({id}));
+else if(a.includes("--write-subs")){
+ if(id.startsWith("a"))process.exit(1);
+ fs.writeFileSync("track.en.json3",JSON.stringify({events:[{tStartMs:5000,segs:[{utf8:id+" text ".repeat(100)}]}]}));
+}else console.log(JSON.stringify({duration:90,title:"<img>",availability:"public",upload_date:"20261222"}));`,
+  );
+  write(
+    "claude",
+    `#!/usr/bin/env node
+const fs=require("fs"),p=fs.readFileSync(0,"utf8");
+fs.appendFileSync(${JSON.stringify(path.join(cwd, "calls"))},"x");
+console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,lesson:"Test.",why:"Evidence.",topics:["sales","../escape"],card:true}],cases:[{t:5,business:"Gym",problem:"Loss",advice:"Test."}]}));`,
+  );
+  const run = (...args) =>
+    execFileSync(process.execPath, ["gurus.mjs", ...args], {
+      cwd,
+      env: { ...process.env, PATH: cwd + path.delimiter + process.env.PATH },
+      encoding: "utf8",
+    });
+  assert.match(run("update", "--dry-run"), /sam 3/);
+  assert.ok(!fs.existsSync(path.join(cwd, "calls")));
+  assert.match(run("update"), /sam 1 added/);
+  assert.match(run("update"), /sam 0 added/);
+  assert.equal(read("calls"), "xx");
+  assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 1);
+  assert.ok(!read("vault/videos/sam/ccccccccccc.md").includes("<img>"));
+  assert.match(read("vault/cases/sam/ccccccccccc-1.md"), /Gym/);
+  assert.match(run("doctor"), /0 issues/);
+});
