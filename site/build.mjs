@@ -12,6 +12,7 @@ const dist = path.join(here, "dist");
 const read = (...p) => fs.readFileSync(path.join(...p), "utf8");
 
 const SITE = "https://gurus-vault.crisper.io";
+const POST = "https://crisper.io/blog/mcp/marketing-advice-claude-code";
 const REPO = "https://github.com/HassanAMZ/gurus-vault";
 const SETUP = `Set up ${REPO} for me, then show me what it can do for my business.`;
 const EXAMPLES = [
@@ -182,7 +183,7 @@ const ld = [
   { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: fill(f.q), acceptedAnswer: { "@type": "Answer", text: strip(fill(f.a)) } })) },
 ];
 // Phones get the upright cut. The film loads only when someone presses play.
-const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video><script>if (matchMedia("(max-width: 640px)").matches) document.currentScript.previousElementSibling.poster = "/film/gurus-vault-poster-phone.jpg";</script></div></div></section>`;
+const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video><script>if (matchMedia("(max-width: 640px)").matches) document.currentScript.previousElementSibling.poster = "/film/gurus-vault-poster-phone.jpg";</script></div><p class="film-more"><a href="${POST}">Read the guide: how to get marketing advice in Claude Code you can check</a></p></div></section>`;
 
 const html = fill(read(here, "src", "index.html"), {
   description: esc(description), css: read(here, "src", "site.css"), roomCss: block("room-css"), roomJs: block("room-js"),
@@ -204,7 +205,7 @@ fs.writeFileSync(path.join(dist, "llms.txt"), [
   "## Skills", "", ...skills.map((k) => `- \`/gurus:${k.name}\`: ${k.use}`), "",
   "## Experts", "", ...FIELDS.map(([key, label]) => [label, experts.filter((e) => e.field === key || e.team === key).map((e) => e.name)]).filter(([, names]) => names.length).map(([label, names]) => `- ${label}: ${names.join(", ")}`), "",
   "## Questions", "", ...faq.flatMap((f) => [`**${fill(f.q)}**`, strip(fill(f.a)), ""]),
-  "## Links", "", `- [Page](${SITE}/)`, `- [Repo](${REPO}): every note, by expert and by subject`, `- [All experts and subjects](${REPO}/blob/main/vault/README.md)`, "",
+  "## Links", "", `- [Page](${SITE}/)`, `- [Repo](${REPO}): every note, by expert and by subject`, `- [All experts and subjects](${REPO}/blob/main/vault/README.md)`, `- [Guide: how to get marketing advice in Claude Code you can check](${POST})`, "",
 ].join("\n"));
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc></url></urlset>\n`);
