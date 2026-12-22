@@ -10,6 +10,12 @@ Make your business more credible through transparent, trustworthy communication.
 
 # Build buyer trust
 
+## Latest
+
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Set up the space to show authority and demand before anyone speaks: framed before-and-after photos, awards, staff credentials, a visibly full sign-in sheet and a countdown of remaining promotion spots. ([11:07](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=667s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Put your selling effort into making sure the product is good and the customer is helped by it, rather than into pressure tactics. ([10:50](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=650s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Do the opposite of the scammer's playbook: share real case studies, examples and how-to guides before asking for money, not just the end benefits. ([8:03](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=483s))
+
 ## In short
 - **Replace adjectives and superlatives with specific numbers buyers could check.** A claim that could be proved wrong earns more belief than "fastest" or "best." For example, say "300 ms average load time," not "fastest host." ([4:04](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=244s)) ([5:06](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s)) ([22:24](../../videos/harry-dry/3hfEMrQojF8.md) [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=1344s)) ([4:42](../../videos/peep-laja/adHTIuEFR8g.md) [▶](https://www.youtube.com/watch?v=adHTIuEFR8g&t=282s)) ([31:12](../../videos/peep-laja/UHoEHYGxHto.md) [▶](https://www.youtube.com/watch?v=UHoEHYGxHto&t=1872s))
 - **Promise a modest, believable gain rather than an extravagant outcome.** "Conversion from 1% to 2%" beats "become a millionaire." Describe buyers' goals in terms they recognize, not inflated extremes. ([10:12](../../videos/harry-dry/TNP-rlnjsSU.md) [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=612s)) ([39:39](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=2379s)) ([5:14](../../videos/peep-laja/QfDfhxRY2Xg.md) [▶](https://www.youtube.com/watch?v=QfDfhxRY2Xg&t=314s)) ([3:04](../../videos/josh-braun/oW7AQLC2SYo.md) [▶](https://www.youtube.com/watch?v=oW7AQLC2SYo&t=184s))

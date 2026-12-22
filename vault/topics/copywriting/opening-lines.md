@@ -10,6 +10,12 @@ Start messages and pages with an opening that gives readers a reason to continue
 
 # Write a strong opening
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Before presenting a solution, establish the world where the problem lives by quickly answering where we are, who is here, what the mood is and what deserves attention. Check that a reader can answer all four from the opening lines alone. ([3:34](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=214s))
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Open with a line that sets up a pattern but leaves the outcome uncertain, such as a confession or a sensory detail. Read only that line to someone and ask whether they know what it is about and whether they are intrigued. ([1:16](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=76s))
+- 2022-10-04 · **Josh Braun** · Open by giving your name, admitting you have never spoken, briefly saying who you work with and how you came to call, then ask if they have a moment and pause. ([1:01](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=61s))
+
 ## In short
 
 - Give readers a specific reason to continue: create curiosity the next line resolves, expose a recognizable problem, or introduce a meaningful contrast—not a generic assertion or feature announcement. ([18:55](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=1135s)) ([44:45](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=2685s)) ([10:46](../../videos/joanna-wiebe/5gPWZ5-w_yw.md) [▶](https://www.youtube.com/watch?v=5gPWZ5-w_yw&t=646s)) ([1:03](../../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=63s))

@@ -8,6 +8,14 @@ built: 2026-11-16
 
 Create advertising copy that communicates a compelling message in limited space. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md)
 
+## Latest
+
+- 2025-01-14 · **Ben Heath (Heath Media)** · Begin with a simple image ad combining credibility proof, a clear headline, a couple of benefits and a button, then move to more sophisticated creative later. ([1:07:06](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=4026s))
+- 2025-01-14 · **Ben Heath (Heath Media)** · Review every AI-generated line, image and enhancement before using it, and reject anything that misdescribes the offer or suits a product better than a service. ([57:57](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=3477s))
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Make the first words and frame specific to the problem or product, including any on-screen comment being answered. ([35:57](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2157s))
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Avoid opening with your brand name, especially if it means nothing to consumers. ([34:02](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2042s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Whenever you see a billboard, magazine ad or online ad, mentally rewrite it by asking what you could add or remove to make someone more likely to buy. ([0:13](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=13s))
+
 ## In short
 
 - Replace flattering adjectives with evidence: measured results, operational numbers, or a visible product detail that supports the claim. “Quality” is interchangeable; a checkable fact is not. ([51:10](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3070s)) ([8:07](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=487s)) ([case](../../cases/harry-dry/3hfEMrQojF8-car-manufacturer-5.md), [24:30](../../videos/harry-dry/3hfEMrQojF8.md) [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=1470s))

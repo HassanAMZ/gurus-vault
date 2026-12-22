@@ -1,13 +1,22 @@
 ---
 guru: josh-steinberg
-channels: []
-videos: 12
-built: 2026-11-16
+channels: [@wellnessleads]
+videos: 15
+built: 2026-12-22
 ---
 
 # Josh Steinberg (WellnessLeads)
 
-Meta ads for med spas and wellness clinics: lead quality, leads to booked appointments, why med spa ads lose money, ad rules for health treatments · from 12 videos and streams · [all gurus](../README.md)
+Meta ads for med spas and wellness clinics: lead quality, leads to booked appointments, why med spa ads lose money, ad rules for health treatments · from 15 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Between scripted questions, paraphrase what the client said, relate it to their situation or other clients, then redirect into the next question. ([16:42](../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=1002s))
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Move from discovery to recommendation by asking if they value long-lasting results and requesting permission to explain. Present a three-step plan covering before, during and after treatment, show relevant before-and-after photos, then confirm understanding before showing packages. ([8:33](../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=513s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Treat organic social as lead nurture, not lead generation. Keep posting, but don't expect steady weekly or monthly consults from posting alone. ([5:52](../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=352s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Stock your profile with recent before-and-afters, treatment demonstrations, testimonials and videos showing the team's personality, instead of stock photos and graphics. ([4:53](../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=293s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Offer two packages, premium first: for example, a $3,000 to $5,000 bundle, then a $1,000 to $3,000 single-treatment plan. Stack the value before each price, include same-day bonuses and ask which they prefer. ([31:22](../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1882s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · After brief rapport, dig past the surface complaint: ask how long it has bothered them, what they tried, what another three to six months untreated would mean, and why it is a priority now. ([16:43](../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1003s))
 
 ## Who they are
 Josh Steinberg of WellnessLeads teaches Meta acquisition for med spas and wellness clinics as an end-to-end revenue system: offer → inquiry → qualification → appointment → attendance → treatment-plan sale. Ads cannot compensate for weak follow-up or sales execution. ([4:08](../videos/josh-steinberg/hGgeywM5Ado.md) [▶](https://www.youtube.com/watch?v=hGgeywM5Ado&t=248s)) ([27:24](../videos/josh-steinberg/x22rNUGuNPk.md) [▶](https://www.youtube.com/watch?v=x22rNUGuNPk&t=1644s)) ([23:20](../videos/josh-steinberg/x22rNUGuNPk.md) [▶](https://www.youtube.com/watch?v=x22rNUGuNPk&t=1400s))

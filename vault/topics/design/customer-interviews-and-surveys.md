@@ -8,6 +8,10 @@ built: 2026-11-19
 
 Plan research, ask useful questions, and analyze evidence without misleading yourself. · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · Ask customers about their context, what stood out and what would have been a deal breaker. Group the recurring patterns into value themes, map those to the product, and use them to set the messaging hierarchy. ([27:06](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=1626s))
+
 ## In short
 
 - **Choose the decision before choosing the method.** Define one research goal, prioritize one or two unknowns, then select participants, questions, and evidence that can resolve them. Do not start with a generic survey or an AI-generated redesign. ([9:22](../../videos/talia-wolf/V3_P3Fymn1k.md) [▶](https://www.youtube.com/watch?v=V3_P3Fymn1k&t=562s)) ([9:53](../../videos/talia-wolf/V3_P3Fymn1k.md) [▶](https://www.youtube.com/watch?v=V3_P3Fymn1k&t=593s)) ([29:38](../../videos/talia-wolf/S5OJvflIUWQ.md) [▶](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1778s)) ([1:02](../../videos/michal-malewicz/VcM-6eT0WQ8.md) [▶](https://www.youtube.com/watch?v=VcM-6eT0WQ8&t=62s)) ([26:17](../../videos/vitaly-friedman/aluBIa8aYYQ.md) [▶](https://www.youtube.com/watch?v=aluBIa8aYYQ&t=1577s))

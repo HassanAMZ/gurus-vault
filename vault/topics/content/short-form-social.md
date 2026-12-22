@@ -8,6 +8,11 @@ built: 2026-12-22
 
 Shorts, LinkedIn, Instagram, TikTok, podcasts and live streams · [Caleb Ralston](../../cards/caleb-ralston.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Lily Ray](../../cards/lily-ray.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Alex Beck](../../cards/alex-beck.md) · [Ben Heath (Heath Media)](../../cards/ben-heath.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Barry Hott (Hott Growth)](../../cards/barry-hott.md) · [Josh Braun](../../cards/josh-braun.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · As a bare minimum, add a location tag, local hashtags and treatment-plus-city keywords to posts and captions, but don't make this your main growth strategy. ([14:36](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=876s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Treat organic social as lead nurture, not lead generation. Keep posting, but don't expect steady weekly or monthly consults from posting alone. ([5:52](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=352s))
+
 ## December 2026 update
 
 - **Caleb Ralston** · Apply the same component-level Frankensteining to short-form content across five levers: content format, graphics/carousels, written headline hook, verbal hook, and visual hook. ([15:19](../../videos/caleb-ralston/Us3iwKjl8TE.md) [▶](https://www.youtube.com/watch?v=Us3iwKjl8TE&t=919s))

@@ -1,13 +1,20 @@
 ---
 guru: harry-dry
-channels: []
-videos: 8
-built: 2026-11-16
+channels: [@MarketingExamples]
+videos: 10
+built: 2026-12-22
 ---
 
 # Harry Dry (Marketing Examples)
 
-Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages · from 8 videos and streams · [all gurus](../README.md)
+Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages · from 10 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · Build the story around conflict by openly taking a side against the status quo and the incumbents in your market. ([0:52](../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=52s))
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · When launching into a familiar category where a new product might confuse people, open with a story whose points readers already agree with, and introduce the product only after they are on side. ([0:27](../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=27s))
+- 2020-06-25 · **Harry Dry (Marketing Examples)** · Let the demonstration show the features while your words sell the outcomes the buyer wants, then add scarcity if it applies. ([2:23](../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=143s))
+- 2020-06-25 · **Harry Dry (Marketing Examples)** · Hold attention with direct language, personal pronouns, short sentences and one-syllable words; save more elaborate wording for a deliberate payoff such as a punch line. ([1:20](../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=80s))
 
 ## Who they are
 

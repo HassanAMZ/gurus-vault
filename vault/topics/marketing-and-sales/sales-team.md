@@ -8,11 +8,12 @@ built: 2026-12-22
 
 Training, managing and measuring salespeople · [Alex Beck](../../cards/alex-beck.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Josh Braun](../../cards/josh-braun.md)
 
-## December 2026 update
+## Latest
 
-- **Alex Beck** · Set realistic expectations upfront during enrollment—remote sales only pays off with sustained high-volume dialing through early dry spells. ([5:08](../../videos/alex-beck/_fC8Fd-9BTI.md) [▶](https://www.youtube.com/watch?v=_fC8Fd-9BTI&t=308s))
-- **Alex Hormozi (case)** · Acquisition.com front-end sales team: Front-end booked-call conversion plunged from 35-45% to 7% for three weeks despite 3x normal lead volume. -> Identified that four individually sensible changes (two new setter managers, a promoted closer leader, a shifted sales director, and a new workshop script) stacked four ~20% change-cost drops at once; stopped stacking changes and let baseline recover. ([case](../../cases/alex-hormozi/tHSsOquoU5U-acquisition-com-front-end-sales-team-1.md), [5:37](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=337s))
-- **Alex Hormozi** · In service businesses, lean on smart people over SOPs; a pile of SOPs nobody follows means they are out of date or the people aren't strong enough. ([21:56](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1316s))
+- 2026-12 · **Alex Beck** · Set realistic expectations upfront during enrollment—remote sales only pays off with sustained high-volume dialing through early dry spells. ([5:08](../../videos/alex-beck/_fC8Fd-9BTI.md) [▶](https://www.youtube.com/watch?v=_fC8Fd-9BTI&t=308s))
+- 2026-12 · **Alex Hormozi (case)** · Acquisition.com front-end sales team: Front-end booked-call conversion plunged from 35-45% to 7% for three weeks despite 3x normal lead volume. -> Identified that four individually sensible changes (two new setter managers, a promoted closer leader, a shifted sales director, and a new workshop script) stacked four ~20% change-cost drops at once; stopped stacking changes and let baseline recover. ([case](../../cases/alex-hormozi/tHSsOquoU5U-acquisition-com-front-end-sales-team-1.md), [5:37](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=337s))
+- 2026-12 · **Alex Hormozi** · In service businesses, lean on smart people over SOPs; a pile of SOPs nobody follows means they are out of date or the people aren't strong enough. ([21:56](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1316s))
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Have the team practice daily with objection flashcards, a memorized transition and three-step presentation, role-play with rotating roles, and self-recordings reviewed for tone. Manage whether the practice actually happens. ([20:09](../../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=1209s))
 
 ## In short
 

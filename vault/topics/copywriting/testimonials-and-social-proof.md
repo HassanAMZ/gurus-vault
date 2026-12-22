@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Show customer endorsements that help prospective buyers feel confident. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Give customers, creators and founders questions or prompts to answer instead of scripts, and favor real customers when the product is hard to understand. ([55:01](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=3301s))
+
 ## In short
 
 - **Put proof where the decision happens.** Show customer logos, review scores, real people, or usage figures on the first screen, and trim layout bloat that pushes them below the fold ([2:05](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=125s)) ([7:42](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=462s)) ([case](../../cases/harry-dry/VapGEzfizV8-buried-wins-a-buyer-and-win-loss-research-service-2.md), [7:42](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=462s)). Also put proof in signup popups, sales emails, and About pages ([32:44](../../videos/harry-dry/Zw97ke0VB88.md) [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=1964s)) ([1:31](../../videos/neville-medhora/NyEVX0yHN-I.md) [▶](https://www.youtube.com/watch?v=NyEVX0yHN-I&t=91s)) ([1:04](../../videos/neville-medhora/OiqaaHb26fA.md) [▶](https://www.youtube.com/watch?v=OiqaaHb26fA&t=64s)).

@@ -8,6 +8,11 @@ built: 2026-12-05
 
 Capture attention with headlines that create interest without sacrificing meaning. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Open with a line that sets up a pattern but leaves the outcome uncertain, such as a confession or a sensory detail. Read only that line to someone and ask whether they know what it is about and whether they are intrigued. ([1:16](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=76s))
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When drafting copy, do not wait for the perfect hook. Write ten terrible ones first, then react to what is on the page to find a stronger one. ([7:36](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=456s))
+
 ## In short
 
 - **Lead with the outcome the buyer wants, said plainly.** Busy buyers shouldn't have to decode clever or abstract copy. Cleverness only earns its place if it creates real curiosity without blurring what the product does. ([30:06](../../videos/harry-dry/Kic2OUq5kUo.md) [▶](https://www.youtube.com/watch?v=Kic2OUq5kUo&t=1806s)) ([1:04](../../videos/peep-laja/5Kn2dWkzPlQ.md) [▶](https://www.youtube.com/watch?v=5Kn2dWkzPlQ&t=64s)) ([5:37](../../videos/neville-medhora/A9nVpDSP00M.md) [▶](https://www.youtube.com/watch?v=A9nVpDSP00M&t=337s)) ([13:41](../../videos/neville-medhora/oCrPS-g8kmQ.md) [▶](https://www.youtube.com/watch?v=oCrPS-g8kmQ&t=821s)) ([1:32](../../videos/joanna-wiebe/09eyG_KweBs.md) [▶](https://www.youtube.com/watch?v=09eyG_KweBs&t=92s)) ([4:07](../../videos/neville-medhora/iGQgKzfq6zI.md) [▶](https://www.youtube.com/watch?v=iGQgKzfq6zI&t=247s))

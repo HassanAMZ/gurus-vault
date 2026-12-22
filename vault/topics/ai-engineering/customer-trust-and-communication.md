@@ -8,14 +8,15 @@ built: 2026-12-13
 
 Keeping customers' trust through clear communication · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md) · [Theo Browne](../../cards/theo-browne.md)
 
-## December 2026 update
+## Latest
 
-- **AI Engineer (@aiDotEngineer)** · Wrap customer-facing agents with an error-handling presentation layer so raw tool failures never surface to end users. ([53:33](../../videos/ai-engineer/8ySD9XA19_Y.md) [▶](https://www.youtube.com/watch?v=8ySD9XA19_Y&t=3213s))
-- **AI Engineer (@aiDotEngineer)** · Gate entity merges and ongoing agent writes with explicit confidence bands and human review (*Confidence router*). ([21:38](../../videos/ai-engineer/EQHbmhPT4oY.md) [▶](https://www.youtube.com/watch?v=EQHbmhPT4oY&t=1298s))
-- **AI Engineer (@aiDotEngineer)** · Recognize that every new MCP connector increases routing ambiguity and the chance of silently returning the wrong metric. ([4:49](../../videos/ai-engineer/CPFzXqnxIfk.md) [▶](https://www.youtube.com/watch?v=CPFzXqnxIfk&t=289s))
-- **AI Engineer (@aiDotEngineer)** · Calibrate notifications to the 'Goldilocks level of proactiveness' across four outcomes: relevant pings, noisy spam pings, missed opportunities, and useful silence (*Proactivity 2x2 (Goldilocks proactiveness)*). ([6:51](../../videos/ai-engineer/cjiIvQqN5eI.md) [▶](https://www.youtube.com/watch?v=cjiIvQqN5eI&t=411s))
-- **AI Engineer (@aiDotEngineer)** · Treat AI slop as a symptom of builder self-erasure, cured by dogfooding your product and iterating past one-shot outputs. ([6:08](../../videos/ai-engineer/bFcob2p6u3A.md) [▶](https://www.youtube.com/watch?v=bFcob2p6u3A&t=368s))
-- **AI Engineer (@aiDotEngineer)** · Automate a closed-loop proactive bug response that fixes the issue, scans logs for every silent victim, and apologizes with credits (*Proactive Bug-Remediation Loop*). ([9:53](../../videos/ai-engineer/Xyb1Bn_L2U4.md) [▶](https://www.youtube.com/watch?v=Xyb1Bn_L2U4&t=593s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Wrap customer-facing agents with an error-handling presentation layer so raw tool failures never surface to end users. ([53:33](../../videos/ai-engineer/8ySD9XA19_Y.md) [▶](https://www.youtube.com/watch?v=8ySD9XA19_Y&t=3213s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Gate entity merges and ongoing agent writes with explicit confidence bands and human review (*Confidence router*). ([21:38](../../videos/ai-engineer/EQHbmhPT4oY.md) [▶](https://www.youtube.com/watch?v=EQHbmhPT4oY&t=1298s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Recognize that every new MCP connector increases routing ambiguity and the chance of silently returning the wrong metric. ([4:49](../../videos/ai-engineer/CPFzXqnxIfk.md) [▶](https://www.youtube.com/watch?v=CPFzXqnxIfk&t=289s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Calibrate notifications to the 'Goldilocks level of proactiveness' across four outcomes: relevant pings, noisy spam pings, missed opportunities, and useful silence (*Proactivity 2x2 (Goldilocks proactiveness)*). ([6:51](../../videos/ai-engineer/cjiIvQqN5eI.md) [▶](https://www.youtube.com/watch?v=cjiIvQqN5eI&t=411s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Treat AI slop as a symptom of builder self-erasure, cured by dogfooding your product and iterating past one-shot outputs. ([6:08](../../videos/ai-engineer/bFcob2p6u3A.md) [▶](https://www.youtube.com/watch?v=bFcob2p6u3A&t=368s))
+- 2026-12 · **AI Engineer (@aiDotEngineer)** · Automate a closed-loop proactive bug response that fixes the issue, scans logs for every silent victim, and apologizes with credits (*Proactive Bug-Remediation Loop*). ([9:53](../../videos/ai-engineer/Xyb1Bn_L2U4.md) [▶](https://www.youtube.com/watch?v=Xyb1Bn_L2U4&t=593s))
+- 2021-02-12 · **Josh Braun** · When a prospect mentions something serious, such as heading to the hospital, respond as you would to a friend and ask if everything is okay before thinking about rescheduling. ([5:19](../../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=319s))
 
 ## In short
 

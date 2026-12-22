@@ -8,6 +8,10 @@ built: 2026-11-17
 
 Earn relevant third-party coverage that strengthens your standing as a source. · [Aleyda Solis](../../cards/aleyda-solis.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Mike King](../../cards/mike-king.md) · [Lily Ray](../../cards/lily-ray.md) · [Kevin Indig](../../cards/kevin-indig.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Target narrow category lists, such as agencies for SaaS, ecommerce or franchises, and use digital PR to get trusted industry sources to include you and explain why you fit better than competitors. ([6:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=388s))
+
 ## In short
 
 - **Earn relevant corroboration, not just backlinks.** Independent publishers, reviews, partners and communities help establish what your company is known for; website improvements alone cannot supply that external consensus. ([29:15](../../videos/aleyda-solis/NFYAwIYV1Ao.md) [▶](https://www.youtube.com/watch?v=NFYAwIYV1Ao&t=1755s)) ([14:22](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=862s)) ([16:29](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=989s))

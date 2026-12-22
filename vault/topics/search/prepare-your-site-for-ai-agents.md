@@ -10,6 +10,10 @@ Understand how autonomous agents access information and interact with websites. 
 
 # Prepare your site for AI agents
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Prepare your site to be read inside AI browsers by using structured data, clean formatting and clearly separated sections that can be summarized without a visit. ([12:18](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=738s))
+
 ## In short
 
 - Make information accessible to agents, measure their visits, and investigate interfaces that let them complete tasks. Blanket bot blocking can undermine discovery; optimizing HTML alone may not cover future agent access through feeds, APIs, apps, or MCP connections. ([9:25](../../videos/mike-king/FBZ6Z0VsoXQ.md) [▶](https://www.youtube.com/watch?v=FBZ6Z0VsoXQ&t=565s)) ([18:41](../../videos/mike-king/8rr2IWofQ-8.md) [▶](https://www.youtube.com/watch?v=8rr2IWofQ-8&t=1121s)) ([52:15](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=3135s))

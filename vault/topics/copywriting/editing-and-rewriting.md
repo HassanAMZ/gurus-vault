@@ -8,6 +8,13 @@ built: 2026-11-23
 
 Improve drafts through focused rewrites, sharper word choices, and before-and-after comparisons. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Josh Braun](../../cards/josh-braun.md)
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Edit line by line, naming the job each one does, such as building desire, handling an objection, giving proof or creating urgency. Cut any line whose job you cannot name. ([8:38](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=518s))
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When working through copy or messaging, write the claim down, read it back and ask whether it is accurate and true before keeping it. ([9:37](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=577s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Trim long-winded copy in repeated passes: cut the unnecessary parts, then distill what remains again until only the core message is left. ([4:52](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=292s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Whenever you see a billboard, magazine ad or online ad, mentally rewrite it by asking what you could add or remove to make someone more likely to buy. ([0:13](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=13s))
+
 ## In short
 
 - Give each piece one main job. Cut duplicate benefits, unrelated claims, and sentences you can remove without weakening the point. ([56:25](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3385s)) ([58:26](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3506s)) ([2:10](../../videos/peep-laja/QfDfhxRY2Xg.md) [▶](https://www.youtube.com/watch?v=QfDfhxRY2Xg&t=130s)) ([7:11](../../videos/peep-laja/bjHx7Ngnhj8.md) [▶](https://www.youtube.com/watch?v=bjHx7Ngnhj8&t=431s)) ([4:35](../../videos/josh-braun/oW7AQLC2SYo.md) [▶](https://www.youtube.com/watch?v=oW7AQLC2SYo&t=275s))

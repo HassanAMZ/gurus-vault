@@ -8,6 +8,10 @@ built: 2026-11-11
 
 Use AI to assist content creation while retaining human editorial review. · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Use AI for ideas and first drafts, then check the source and date of every statistic or claim, and keep strategic decisions under human oversight. ([5:07](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=307s))
+
 ## In short
 
 - Use AI to synthesize supplied evidence, support research and draft functional copy—not to turn bare prompts into generic articles. Brief it with reliable sources, brand voice and explicit constraints. ([3:04](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=184s)) ([19:53](../../videos/lily-ray/L5n5Gkg-QzM.md) [▶](https://www.youtube.com/watch?v=L5n5Gkg-QzM&t=1193s)) ([32:26](../../videos/lily-ray/i5bj1pgQLhA.md) [▶](https://www.youtube.com/watch?v=i5bj1pgQLhA&t=1946s))

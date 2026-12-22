@@ -8,6 +8,10 @@ built: 2026-11-16
 
 Find and reuse the language customers naturally use to describe their needs. · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · Ask customers about their context, what stood out and what would have been a deal breaker. Group the recurring patterns into value themes, map those to the product, and use them to set the messaging hierarchy. ([27:06](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=1626s))
+
 ## In short
 
 - **Research before rewriting.** Interview customers about what made their old approach inadequate, their daily frustrations, and their hesitation; a better template cannot compensate for missing buyer language. ([34:08](../../videos/josh-braun/OemqcEIEyZI.md) [▶](https://www.youtube.com/watch?v=OemqcEIEyZI&t=2048s)) ([30:58](../../videos/josh-braun/T2Cg54h_4NE.md) [▶](https://www.youtube.com/watch?v=T2Cg54h_4NE&t=1858s)) ([15:23](../../videos/josh-braun/qkga8e7fLgg.md) [▶](https://www.youtube.com/watch?v=qkga8e7fLgg&t=923s))

@@ -10,6 +10,13 @@ Use cold calls and direct mail as alternative ways to reach potential customers.
 
 # Reach prospects beyond email
 
+## Latest
+
+- 2022-10-04 · **Josh Braun** · Once they agree to talk, check that they are still involved in or responsible for the area your product serves before going further. ([1:45](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=105s))
+- 2022-10-04 · **Josh Braun** · Open by giving your name, admitting you have never spoken, briefly saying who you work with and how you came to call, then ask if they have a moment and pause. ([1:01](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=61s))
+- 2021-02-12 · **Josh Braun** · When a prospect mentions something serious, such as heading to the hospital, respond as you would to a friend and ask if everything is okay before thinking about rescheduling. ([5:19](../../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=319s))
+- 2021-02-12 · **Josh Braun** · If someone says they are busy, for example at the gym or eating lunch, react to that moment with light, friendly curiosity before asking for a better time to call. ([4:07](../../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=247s))
+
 ## In short
 
 - Use physical mail selectively for high-value prospects, then reference the mailing in the email subject line. The advantage is less competition for attention—not novelty alone. ([29:00](../../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=1740s))

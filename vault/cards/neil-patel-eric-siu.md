@@ -1,13 +1,18 @@
 ---
 guru: neil-patel-eric-siu
-channels: []
-videos: 5
-built: 2026-11-11
+channels: [@neilpatel, @LevelingUpOfficial]
+videos: 6
+built: 2026-12-22
 ---
 
 # Neil Patel and Eric Siu
 
-AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue · from 5 videos and streams · [all gurus](../README.md)
+AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue · from 6 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Target narrow category lists, such as agencies for SaaS, ecommerce or franchises, and use digital PR to get trusted industry sources to include you and explain why you fit better than competitors. ([6:28](../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=388s))
+- 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
 
 ## Who they are
 

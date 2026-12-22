@@ -8,6 +8,13 @@ built: 2026-12-05
 
 Organize drafting, feedback, and stakeholder approval so copy gets finished. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When working through copy or messaging, write the claim down, read it back and ask whether it is accurate and true before keeping it. ([9:37](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=577s))
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When drafting copy, do not wait for the perfect hook. Write ten terrible ones first, then react to what is on the page to find a stronger one. ([7:36](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=456s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Read your draft aloud and record it to check that it sounds like speech. If you are stuck, talk into your phone first and transcribe it as a starting draft. ([9:43](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=583s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Screenshot ads and pages that make you click, sign up, laugh or learn something, then save them in a swipe file with sections such as pricing. ([1:22](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=82s))
+
 ## In short
 
 - **Expect many drafts, then rest before editing.** Harry's ad took about 2 days and 25 rewrites. Both Harry and Joanna put deliberate distance between drafting and the final edit pass. ([11:15](../../videos/harry-dry/TNP-rlnjsSU.md) [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=675s)) ([1:03:30](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3810s)) ([22:03](../../videos/joanna-wiebe/rS-yUz9I8qE.md) [▶](https://www.youtube.com/watch?v=rS-yUz9I8qE&t=1323s))

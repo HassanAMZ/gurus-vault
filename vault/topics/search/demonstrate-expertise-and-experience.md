@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Show credible subject knowledge and firsthand experience, especially on high-stakes topics. · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Set your content apart with useful extras such as interactive tools, audio, video and imagery, and link expert bylines to real bios. ([17:51](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1071s))
+
 ## In short
 
 - **Lead with what only you know.** Start from firsthand experience, proprietary data, client outcomes, or an expert recording. Add consensus or background material afterward, never the reverse. ([10:14](../../videos/aleyda-solis/h2vwC2kvlSs.md) [▶](https://www.youtube.com/watch?v=h2vwC2kvlSs&t=614s)) ([2:38](../../videos/lily-ray/2FF_yWh8MEw.md) [▶](https://www.youtube.com/watch?v=2FF_yWh8MEw&t=158s)) ([32:56](../../videos/lily-ray/i5bj1pgQLhA.md) [▶](https://www.youtube.com/watch?v=i5bj1pgQLhA&t=1976s)) ([7:10](../../videos/neil-patel-eric-siu/7qOP30htmNY.md) [▶](https://www.youtube.com/watch?v=7qOP30htmNY&t=430s))

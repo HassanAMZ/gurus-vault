@@ -10,6 +10,14 @@ Writing intros, scripts and stories that hold attention · [Ed Lawrence (Film Bo
 
 # Hooks, scripting and storytelling
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Plant an image, question or belief in the opening, then return to it at the end in a transformed way. Remove the ending as a test; if the story still feels complete, the bookend is only decorative. ([13:13](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=793s))
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Pair necessary but dry information with something people want to experience, such as wrapping data in a client story or delivering a process through personality. ([12:06](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=726s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · Do not cap video length by rule; keep going while the ad holds relevant attention, but make sure it can work across feed, Stories and Reels. ([1:16:08](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=4568s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · Check the first frame, sound and words from the viewer's side, and rework any ad that lets them think so what. Teach creators, editors and media buyers the same test. ([51:13](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=3073s))
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Study late-night infomercials for how they catch people who were not shopping, present a relevant problem and hold attention. ([1:10:47](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=4247s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Write a single universal intro that satisfies all 9 title-and-thumbnail combinations and bridges viewers into the narrower inner-onion lesson. ([5:03](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=303s))

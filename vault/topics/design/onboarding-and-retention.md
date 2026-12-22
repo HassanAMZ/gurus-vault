@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Help new users reach value, adopt the product, and remain successful over time. · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · If you sell self-serve, research the whole buying path: what led customers to look, how they evaluated options, what on the website convinced them to try, and which early product experience got them to pay. Then use product usage to confirm they reached value. ([25:53](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=1553s))
+
 ## In short
 
 - **Define "onboarded" as the user's first meaningful result, not the end of a setup flow, and measure how long it takes.** Aim for it in the first session. Track the activation milestone that predicts upgrading. DHH's bar is 15 minutes from a new machine to a production deploy. ([29:46](../../videos/vitaly-friedman/jHra7xbnkgg.md) [▶](https://www.youtube.com/watch?v=jHra7xbnkgg&t=1786s)) ([36:28](../../videos/vitaly-friedman/ZYaMbxnxxdg.md) [▶](https://www.youtube.com/watch?v=ZYaMbxnxxdg&t=2188s)) ([39:00](../../videos/refactoring-ui/dFeZxvRhiB0.md) [▶](https://www.youtube.com/watch?v=dFeZxvRhiB0&t=2340s)) ([7:12](../../videos/talia-wolf/HmWHKgaMvgU.md) [▶](https://www.youtube.com/watch?v=HmWHKgaMvgU&t=432s)) ([52:19](../../videos/vitaly-friedman/aluBIa8aYYQ.md) [▶](https://www.youtube.com/watch?v=aluBIa8aYYQ&t=3139s))

@@ -8,6 +8,12 @@ built: 2026-12-05
 
 Support concrete promises with numbers, results, and evidence. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Give big numbers their context, including the time period and whether a sales figure is revenue or profit. The satire shows how leaving this out misleads buyers. ([6:28](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=388s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Be wary of vague motivational quotes and business-sounding advice. Explain specifically how the result is achieved and the work it takes. ([5:14](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=314s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Turn a technical feature into a real-life outcome: replace talk of server stability under load with a promise that the site stays up even at 300,000 visits per hour from a CNN feature. ([3:07](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=187s))
+
 ## In short
 
 - **Swap adjectives for checkable facts.** Replace "fast", "reliable" or "best" with a number, process or outcome a reader could verify or prove wrong, such as a 300 ms load time instead of "fastest host". ([15:23](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=923s)) ([4:04](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=244s)) ([5:06](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s)) ([22:24](../../videos/harry-dry/3hfEMrQojF8.md) [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=1344s)) ([4:42](../../videos/peep-laja/adHTIuEFR8g.md) [▶](https://www.youtube.com/watch?v=adHTIuEFR8g&t=282s)) ([31:12](../../videos/peep-laja/UHoEHYGxHto.md) [▶](https://www.youtube.com/watch?v=UHoEHYGxHto&t=1872s))

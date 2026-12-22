@@ -8,6 +8,10 @@ built: 2026-11-11
 
 Learn how retrieval, embeddings, and RAG affect which information reaches an AI answer. · [Mike King](../../cards/mike-king.md)
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Measure core update impact beyond the blue links, including AI Overviews, AI Mode, Gemini, Discover, Images, video and News. ([21:57](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1317s))
+
 ## In short
 
 - **An AI answer is not a single ranking result.** When retrieval is used, a prompt can trigger expanded searches, document retrieval, passage extraction and reranking before answer generation. A page can be excluded at several stages. ([9:53](../../videos/mike-king/8rr2IWofQ-8.md) [▶](https://www.youtube.com/watch?v=8rr2IWofQ-8&t=593s)) ([8:15](../../videos/mike-king/95pZgi3Ax3U.md) [▶](https://www.youtube.com/watch?v=95pZgi3Ax3U&t=495s)) ([9:46](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=586s))

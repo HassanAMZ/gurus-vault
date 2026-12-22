@@ -1,6 +1,6 @@
 ---
 guru: kevin-indig
-channels: []
+channels: [@growth-memo]
 videos: 5
 built: 2026-11-11
 ---

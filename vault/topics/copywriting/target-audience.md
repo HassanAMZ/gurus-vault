@@ -8,6 +8,11 @@ built: 2026-12-05
 
 Identify target buyers and tailor messages to the segments that matter. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Josh Braun](../../cards/josh-braun.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · Run homepage teardowns as a live dialogue with the person responsible for the page, asking who it targets and what the team knows about those buyers. ([38:32](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2312s))
+- 2025-01-14 · **Ben Heath (Heath Media)** · Local businesses should set their radius by how far customers will travel or how far they will go to a job; businesses serving a whole country should target all of it, not just the wealthiest city. ([38:07](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=2287s))
+
 ## In short
 
 - **Settle who the page is for before you write the headline.** Define the audience, what they would use instead, and why they should pick you. Copy aimed at "everyone" gives buyers no reason to choose you over a bigger incumbent. ([10:15](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=615s)) ([case](../../cases/harry-dry/JhHvOy9f3_w-robly-email-marketing-platform-1.md), [9:45](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=585s)) ([21:29](../../videos/joanna-wiebe/09eyG_KweBs.md) [▶](https://www.youtube.com/watch?v=09eyG_KweBs&t=1289s))

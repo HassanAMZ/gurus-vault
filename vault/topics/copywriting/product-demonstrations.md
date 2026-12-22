@@ -10,6 +10,10 @@ Use demonstrations and visual evidence to make product value tangible. · [Harry
 
 # Show how your product works
 
+## Latest
+
+- 2020-06-25 · **Harry Dry (Marketing Examples)** · Demonstrate the product's quality instead of describing it, and let the prospect try it where possible. ([1:57](../../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=117s))
+
 ## In short
 - Show the actual product doing a recognizable job. Real screenshots, GIFs, videos, and ungated demos make capabilities clearer than abstract illustrations or polished benefit language. ([4:06](../../videos/peep-laja/FwUjsiBEfpc.md) [▶](https://www.youtube.com/watch?v=FwUjsiBEfpc&t=246s)) ([7:10](../../videos/peep-laja/FwUjsiBEfpc.md) [▶](https://www.youtube.com/watch?v=FwUjsiBEfpc&t=430s)) ([12:17](../../videos/joanna-wiebe/5gPWZ5-w_yw.md) [▶](https://www.youtube.com/watch?v=5gPWZ5-w_yw&t=737s))
 - Put the painful before-state beside the improved after-state. Make the change visible rather than asking buyers to infer it from the finished result. ([5:09](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=309s)) ([0:00](../../videos/neville-medhora/4oJ-Cbm-wGM.md) [▶](https://www.youtube.com/watch?v=4oJ-Cbm-wGM)) ([33:06](../../videos/josh-braun/b8mjJ41jMso.md) [▶](https://www.youtube.com/watch?v=b8mjJ41jMso&t=1986s))

@@ -1,6 +1,6 @@
 ---
 guru: jon-loomer
-channels: []
+channels: [@JonLoomer]
 videos: 15
 built: 2026-11-16
 ---
@@ -99,3 +99,7 @@ Names below are descriptive syntheses, except where identified as supplied frame
 - [Plan email and advertising campaigns](../topics/design/email-and-ad-campaigns.md)
 - [Social proof and trust](../topics/marketing-and-sales/social-proof-trust.md)
 - [Design landing pages and homepages](../topics/design/landing-pages-and-homepages.md)
+
+<!-- reviewed: 7kv0WSSl5O0 -->
+
+<!-- reviewed: PEliMF10fEc -->

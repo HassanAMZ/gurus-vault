@@ -10,6 +10,11 @@ Building company and founder brands, naming and rebranding · [Michal Malewicz](
 
 # Brand and personal brand
 
+## Latest
+
+- 2025-01-27 · **Barry Hott (Hott Growth)** · Treat ugly as less polished than your marketing instinct wants, not as ugly as possible. Luxury brands can shoot on a phone while the setting signals luxury, such as a yacht or private plane. ([1:44:17](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6257s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · For luxury or fashion, shoot on a phone in natural light but surround the product with elegant accessories, props and an aspirational setting. ([1:26:19](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5179s))
+
 ## December 2026 update
 
 - **Michal Malewicz** · Differentiate in 2027 with cohesive, real photography from a single photoshoot showing the real team, craft, and context of the problem you solve—not stock or AI-generated people. ([6:11](../../videos/michal-malewicz/iEw_jwQGr5s.md) [▶](https://www.youtube.com/watch?v=iEw_jwQGr5s&t=371s))

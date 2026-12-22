@@ -1,6 +1,6 @@
 ---
 guru: jacco-van-der-kooij
-channels: []
+channels: [@WinningByDesign]
 videos: 2
 built: 2026-11-10
 ---
@@ -133,3 +133,7 @@ _Rejected planning stances, not verbatim quotations:_
 - [Sales process and closing](../topics/marketing-and-sales/sales-process.md)
 - [Content strategy and formats](../topics/content/content-strategy.md)
 - [Operations and systems](../topics/business/operations-systems.md)
+
+<!-- reviewed: TGOQShqfaOA -->
+
+<!-- reviewed: HCC-WqsVBCk -->

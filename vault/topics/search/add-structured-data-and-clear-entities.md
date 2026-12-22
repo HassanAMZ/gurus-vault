@@ -10,6 +10,11 @@ Describe your company, products, and content in ways that machines can interpret
 
 # Add structured data and clear entities
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · If you paywall content, add paywall structured data so Google knows the barrier is there. ([18:36](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1116s))
+- 2025-12-10 · **Neil Patel** · Make your own pages easy to cite with clear headers, bullets, tables, schema markup, current updates with visible dates, and case studies or data that support your services. ([7:53](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=473s))
+
 ## In short
 
 - Make the company, product, and their relationships explicit. Use concrete entity names and sentences that connect a subject to an action or relationship and an object, rather than relying on vague marketing language. ([31:49](../../videos/aleyda-solis/h2vwC2kvlSs.md) [▶](https://www.youtube.com/watch?v=h2vwC2kvlSs&t=1909s)) ([28:44](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=1724s)) ([32:20](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=1940s))

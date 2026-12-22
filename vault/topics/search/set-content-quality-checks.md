@@ -10,6 +10,11 @@ Establish repeatable checks for accuracy, usefulness, and publishing quality. ·
 
 # Set content quality checks
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Do not bulk up commodity pages with AI-generated FAQs mined from People Also Ask or AI prompts. ([5:24](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=324s))
+- 2025-12-10 · **Neil Patel** · Use AI for ideas and first drafts, then check the source and date of every statistic or claim, and keep strategic decisions under human oversight. ([5:07](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=307s))
+
 ## In short
 - **Keep a human approval gate before anything ships.** Automated checks can block failing drafts, but an editor or reviewer signs off before publication or production changes. Only 5% of survey respondents let AI changes go live without approval. ([10:45](../../videos/aleyda-solis/NFYAwIYV1Ao.md) [▶](https://www.youtube.com/watch?v=NFYAwIYV1Ao&t=645s)) ([20:56](../../videos/neil-patel-eric-siu/Kj-tdb7w14U.md) [▶](https://www.youtube.com/watch?v=Kj-tdb7w14U&t=1256s)) ([38:00](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=2280s))
 - **Define "good" before you automate.** Document the manual process. Write pass/fail criteria with examples of acceptable and unacceptable output. Set brand-voice and use-case rules before choosing a model or platform. ([2:33](../../videos/aleyda-solis/h2vwC2kvlSs.md) [▶](https://www.youtube.com/watch?v=h2vwC2kvlSs&t=153s)) ([19:31](../../videos/aleyda-solis/h2vwC2kvlSs.md) [▶](https://www.youtube.com/watch?v=h2vwC2kvlSs&t=1171s)) ([37:02](../../videos/aleyda-solis/h2vwC2kvlSs.md) [▶](https://www.youtube.com/watch?v=h2vwC2kvlSs&t=2222s)) ([8:11](../../videos/aleyda-solis/emZDDYrdaCw.md) [▶](https://www.youtube.com/watch?v=emZDDYrdaCw&t=491s))

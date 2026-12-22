@@ -8,6 +8,10 @@ built: 2026-11-23
 
 Understand emotions, motivations, perceived value, and the triggers behind buying decisions. · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Michal Malewicz](../../cards/michal-malewicz.md)
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Turn a vague pain into a specific villain in four steps: stack the consequences, blame external forces, list the solutions that already failed, and explain why they failed. ([10:21](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=621s))
+
 ## In short
 
 - **Find the moment that made the buyer act.** Ask what happened, what they worried would go wrong, and what got easier afterward. Look for patterns in interviews, reviews, and community discussions rather than treating demographics or feature preferences as explanations. ([5:37](../../videos/talia-wolf/gDGSNqVhcLQ.md) [▶](https://www.youtube.com/watch?v=gDGSNqVhcLQ&t=337s)) ([15:48](../../videos/talia-wolf/gDGSNqVhcLQ.md) [▶](https://www.youtube.com/watch?v=gDGSNqVhcLQ&t=948s)) ([6:12](../../videos/talia-wolf/fp9efXoxeQI.md) [▶](https://www.youtube.com/watch?v=fp9efXoxeQI&t=372s)) ([7:48](../../videos/talia-wolf/Q8ynSDxBXkg.md) [▶](https://www.youtube.com/watch?v=Q8ynSDxBXkg&t=468s)) ([35:56](../../videos/talia-wolf/ew0E4FskNVE.md) [▶](https://www.youtube.com/watch?v=ew0E4FskNVE&t=2156s))

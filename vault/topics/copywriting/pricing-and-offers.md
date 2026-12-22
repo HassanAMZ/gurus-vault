@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Explain what buyers get and what it costs in a compelling offer. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Josh Braun](../../cards/josh-braun.md)
 
+## Latest
+
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · When an offer uses an abstract number, add a sentence explaining what it gets the customer, such as saying 50,000 airline points covers two free round trips. ([4:08](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=248s))
+
 ## In short
 
 - **Make the price easy to find and part of the buying step.** Put the actual number (for example, $20/month) in or next to the CTA and the trial terms right under it. Price and trial are purchase mechanics, not benefits to list. ([7:11](../../videos/peep-laja/bjHx7Ngnhj8.md) [▶](https://www.youtube.com/watch?v=bjHx7Ngnhj8&t=431s)) ([7:41](../../videos/peep-laja/bjHx7Ngnhj8.md) [▶](https://www.youtube.com/watch?v=bjHx7Ngnhj8&t=461s))

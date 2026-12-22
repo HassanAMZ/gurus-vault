@@ -10,6 +10,11 @@ Recognize manipulative optimization approaches and evaluate their policy and rep
 
 # Avoid search spam tactics
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Do not switch domains to escape an algorithmic hit; fix the underlying problems. ([13:36](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=816s))
+- 2026-12-01 · **Glenn Gabe** · Do not bulk up commodity pages with AI-generated FAQs mined from People Also Ask or AI prompts. ([5:24](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=324s))
+
 ## In short
 - Judge tactics by usefulness and policy risk, not short-term rankings or AI citations. Loopholes can work before enforcement catches up; initial growth is not evidence of sustainability. ([3:35](../../videos/glenn-gabe/DOOV8LbC97I.md) [▶](https://www.youtube.com/watch?v=DOOV8LbC97I&t=215s)) ([7:10](../../videos/glenn-gabe/DOOV8LbC97I.md) [▶](https://www.youtube.com/watch?v=DOOV8LbC97I&t=430s)) ([9:35](../../videos/lily-ray/L5n5Gkg-QzM.md) [▶](https://www.youtube.com/watch?v=L5n5Gkg-QzM&t=575s)) ([17:24](../../videos/lily-ray/2FF_yWh8MEw.md) [▶](https://www.youtube.com/watch?v=2FF_yWh8MEw&t=1044s))
 - Avoid scaled, low-value publishing. Comparisons need meaningful differences, and affiliate pages need original expertise—not near-duplicate templates or scraped merchant material. ([7:08](../../videos/glenn-gabe/Bm1TJ-euaRY.md) [▶](https://www.youtube.com/watch?v=Bm1TJ-euaRY&t=428s)) ([9:21](../../videos/lily-ray/DKAGf2lk488.md) [▶](https://www.youtube.com/watch?v=DKAGf2lk488&t=561s))

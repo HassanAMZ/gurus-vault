@@ -10,6 +10,15 @@ Testimonials, case studies, reviews and building credibility · [Michal Malewicz
 
 # Social proof and trust
 
+## Latest
+
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Move from discovery to recommendation by asking if they value long-lasting results and requesting permission to explain. Present a three-step plan covering before, during and after treatment, show relevant before-and-after photos, then confirm understanding before showing packages. ([8:33](../../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=513s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · With permission, photograph or film clients after they get results, post it to your story and tag them. Optionally offer a small bonus on their next visit for resharing. ([11:23](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=683s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Stock your profile with recent before-and-afters, treatment demonstrations, testimonials and videos showing the team's personality, instead of stock photos and graphics. ([4:53](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=293s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Set up the space to show authority and demand before anyone speaks: framed before-and-after photos, awards, staff credentials, a visibly full sign-in sheet and a countdown of remaining promotion spots. ([11:07](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=667s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Put your selling effort into making sure the product is good and the customer is helped by it, rather than into pressure tactics. ([10:50](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=650s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Give big numbers their context, including the time period and whether a sales figure is revenue or profit. The satire shows how leaving this out misleads buyers. ([6:28](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=388s))
+
 ## December 2026 update
 
 - **Michal Malewicz** · Strip all hero graphics and animations first to verify the copy, CTA, and proof work on their own before adding visual flourishes back. ([2:02](../../videos/michal-malewicz/iEw_jwQGr5s.md) [▶](https://www.youtube.com/watch?v=iEw_jwQGr5s&t=122s))

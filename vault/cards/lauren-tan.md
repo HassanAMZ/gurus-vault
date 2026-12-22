@@ -1,6 +1,6 @@
 ---
 guru: lauren-tan
-channels: []
+channels: [@laurentanpoteto, @potetotes]
 videos: 0
 built: 2026-12-12
 ---

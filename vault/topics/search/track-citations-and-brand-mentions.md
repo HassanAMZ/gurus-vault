@@ -8,6 +8,10 @@ built: 2026-11-11
 
 Distinguish linked citations from unlinked mentions when checking whether AI answers reference your business. · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Lily Ray](../../cards/lily-ray.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Mike King](../../cards/mike-king.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Target narrow category lists, such as agencies for SaaS, ecommerce or franchises, and use digital PR to get trusted industry sources to include you and explain why you fit better than competitors. ([6:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=388s))
+
 ## In short
 
 - **Track linked citations and brand mentions as separate signals.** An answer can link to your material without naming your business—a “ghost citation”—or name your business without linking to it. Neither automatically means the answer recommends you. ([57:19](../../videos/neil-patel-eric-siu/y67yweh1GuQ.md) [▶](https://www.youtube.com/watch?v=y67yweh1GuQ&t=3439s)) ([38:11](../../videos/kevin-indig/EG5QcTirpNs.md) [▶](https://www.youtube.com/watch?v=EG5QcTirpNs&t=2291s)) ([2:39](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=159s))

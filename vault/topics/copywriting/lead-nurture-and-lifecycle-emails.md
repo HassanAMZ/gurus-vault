@@ -8,6 +8,10 @@ built: 2026-11-19
 
 Plan connected emails that support buyers through the customer journey. · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Map a launch or email sequence to Save the Cat beats: opening promise, problem as catalyst, solution reveal at the midpoint, the cost of not acting as the low point, then the offer as the finale. ([6:03](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=363s))
+
 ## In short
 
 - Give each email one job: explore one customer problem or advance one stage of understanding. Build the sequence from buyers’ descriptions of life before switching, rather than squeezing every benefit into every message. ([25:24](../../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=1524s)) ([25:54](../../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=1554s)) ([2:03](../../videos/joanna-wiebe/rS-yUz9I8qE.md) [▶](https://www.youtube.com/watch?v=rS-yUz9I8qE&t=123s))

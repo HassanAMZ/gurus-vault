@@ -10,6 +10,11 @@ SaaS, subscriptions, services, agencies, info products and other revenue models 
 
 # Business models and monetization
 
+## Latest
+
+- 2020-04-05 · **Ben Murray** · Use recurring revenue growth when about 80% of your revenue is recurring; use total revenue growth when you have a real mix of subscriptions, hardware, services and transactional income. ([1:08](../../videos/ben-murray/rmqjMyiXRsY.md) [▶](https://www.youtube.com/watch?v=rmqjMyiXRsY&t=68s))
+- 2020-03-24 · **Ben Murray** · For a multi-year deal billed annually, start recognizing revenue when the subscription begins, not at signing, and move one month from deferred revenue to subscription revenue at each monthly close. ([5:31](../../videos/ben-murray/p4KgISWaH6s.md) [▶](https://www.youtube.com/watch?v=p4KgISWaH6s&t=331s))
+
 ## December 2026 update
 
 - **Theo Browne** · Never steal harness OAuth tokens or call undocumented lab endpoints to unlock features like cloud voice. ([6:06](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=366s))

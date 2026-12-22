@@ -8,6 +8,11 @@ built: 2026-11-19
 
 Use search discovery and AI recommendations to attract qualified prospects for your SaaS. · [Kevin Indig](../../cards/kevin-indig.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Aleyda Solis](../../cards/aleyda-solis.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
+- 2025-01-14 · **Ben Heath (Heath Media)** · For lead capture, use your website if it is strong and converts well; otherwise use instant forms, adding questions on budget or time frame to pre-qualify people. ([27:18](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=1638s))
+
 ## In short
 
 - Target specific buyer questions and use cases, even when search volume is low. Explain who the product serves, what it costs, and a named customer’s result rather than relying on brand recognition. ([8:45](../../videos/neil-patel-eric-siu/lvQ91FEjCGE.md) [▶](https://www.youtube.com/watch?v=lvQ91FEjCGE&t=525s)) ([7:50](../../videos/neil-patel-eric-siu/y67yweh1GuQ.md) [▶](https://www.youtube.com/watch?v=y67yweh1GuQ&t=470s))

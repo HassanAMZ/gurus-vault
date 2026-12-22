@@ -10,6 +10,10 @@ Define what your SaaS does, why it matters, and the core message buyers should r
 
 # Position your product
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · Treat positioning as the constant and messaging as its expression in each context. Start with a high-level messaging guide, then adapt it to each asset, with the homepage as only one version. ([11:01](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=661s))
+
 ## In short
 
 - **Settle positioning before writing copy.** Define the audience, the alternatives buyers would otherwise use, your differentiator, the situations in which they would reach for the product, and the problem it solves. Polished wording cannot rescue an undifferentiated business. ([40:50](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2450s)) ([10:15](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=615s)) ([24:51](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=1491s)) ([29:48](../../videos/peep-laja/I1X6kjptwWM.md) [▶](https://www.youtube.com/watch?v=I1X6kjptwWM&t=1788s))

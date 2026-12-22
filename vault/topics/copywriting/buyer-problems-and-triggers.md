@@ -10,6 +10,12 @@ Frame buyer problems around their awareness and the events that prompt action. �
 
 # Find the problems that drive purchases
 
+## Latest
+
+- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Turn a vague pain into a specific villain in four steps: stack the consequences, blame external forces, list the solutions that already failed, and explain why they failed. ([10:21](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=621s))
+- 2025-03-12 · **Georgiana Laudi** · For self-serve products, identify the old habits customers are replacing as well as rival products. Then separate customers by struggle and context, focus on one problem space, and set the others aside for now. ([44:21](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2661s))
+- 2022-10-04 · **Josh Braun** · Instead of pitching, describe how similar people handle the task now, such as juggling two to three tools, ask how the prospect currently does it, then stay quiet. ([2:18](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=138s))
+
 ## In short
 
 - Start with the buyer’s current workaround and the costly consequence of keeping it—not your features or claims to be faster, better, or cheaper. Make the problem concrete enough that buyers recognize their own working day. ([3:32](../../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=212s)) ([30:32](../../videos/josh-braun/b8mjJ41jMso.md) [▶](https://www.youtube.com/watch?v=b8mjJ41jMso&t=1832s)) ([49:21](../../videos/josh-braun/b8mjJ41jMso.md) [▶](https://www.youtube.com/watch?v=b8mjJ41jMso&t=2961s)) ([17:27](../../videos/joanna-wiebe/rS-yUz9I8qE.md) [▶](https://www.youtube.com/watch?v=rS-yUz9I8qE&t=1047s))

@@ -1,6 +1,6 @@
 ---
 guru: peep-laja
-channels: []
+channels: [@peeplaja, @Wynterio]
 videos: 12
 built: 2026-11-16
 ---
@@ -121,3 +121,7 @@ Reject these patterns; they are anti-patterns, not quotations.
 - [Show how your product works](../topics/copywriting/product-demonstrations.md)
 - [Address objections and reduce hesitation](../topics/copywriting/objections-and-friction.md)
 - [Brand and personal brand](../topics/marketing-and-sales/branding.md)
+
+<!-- reviewed: hfM4cNvRtBg -->
+
+<!-- reviewed: eFIeqH92r24 -->

@@ -10,6 +10,10 @@ Coordinate stakeholders, clarify ownership, and communicate design decisions thr
 
 # Align the team and hand off designs
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · When teams disagree about what customers value, bring jobs-to-be-done interview findings to the whole cross-functional group before writing messaging. ([42:22](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2542s))
+
 ## In short
 - **Handing over the design file does not finish the job.** Write implementation QA into the contract, check the build during development, and settle responsive behavior together in the browser. A static mockup cannot specify wrapping, track sizes or spacing on its own. ([10:23](../../videos/michal-malewicz/ZX0m8ROORJ0.md) [▶](https://www.youtube.com/watch?v=ZX0m8ROORJ0&t=623s)) ([6:07](../../videos/michal-malewicz/3ptDnWxucjk.md) [▶](https://www.youtube.com/watch?v=3ptDnWxucjk&t=367s)) ([1:56:57](../../videos/refactoring-ui/oQhVNja7Trw.md) [▶](https://www.youtube.com/watch?v=oQhVNja7Trw&t=7017s)) ([50:28](../../videos/jen-simmons/AMPKmh98XLY.md) [▶](https://www.youtube.com/watch?v=AMPKmh98XLY&t=3028s)) ([46:01](../../videos/jen-simmons/4O2FSuLkTSc.md) [▶](https://www.youtube.com/watch?v=4O2FSuLkTSc&t=2761s))
 - **Bring developers in before high-fidelity work.** Review flow diagrams and low-fi wireframes with them to cut infeasible ideas and unnecessary steps. Cross-team check-ins can also produce better technical solutions than the design team would reach alone. ([1:32](../../videos/michal-malewicz/5G4mB9MQzlo.md) [▶](https://www.youtube.com/watch?v=5G4mB9MQzlo&t=92s)) ([3:35](../../videos/michal-malewicz/5G4mB9MQzlo.md) [▶](https://www.youtube.com/watch?v=5G4mB9MQzlo&t=215s)) ([case](../../cases/michal-malewicz/5G4mB9MQzlo-ai-website-review-saas-startup-1.md), [3:35](../../videos/michal-malewicz/5G4mB9MQzlo.md) [▶](https://www.youtube.com/watch?v=5G4mB9MQzlo&t=215s)) ([case](../../cases/talia-wolf/QKdvQ7O_sq8-undisclosed-website-testing-an-above-the-fold-form-1.md), [40:10](../../videos/talia-wolf/QKdvQ7O_sq8.md) [▶](https://www.youtube.com/watch?v=QKdvQ7O_sq8&t=2410s))

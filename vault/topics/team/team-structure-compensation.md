@@ -8,10 +8,11 @@ built: 2026-12-12
 
 Org design, roles, cofounders, remote teams, pay, equity and incentives · [Caleb Ralston](../../cards/caleb-ralston.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Graydon Ursel (Forever Booked)](../../cards/graydon-ursel.md) · [Alex Beck](../../cards/alex-beck.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Theo Browne](../../cards/theo-browne.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Ben Murray](../../cards/ben-murray.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Elena Verna](../../cards/elena-verna.md) · [Josh Braun](../../cards/josh-braun.md) · [Jacco van der Kooij](../../cards/jacco-van-der-kooij.md)
 
-## December 2026 update
+## Latest
 
-- **Alex Hormozi** · Pay above market for A players and judge cost per unit of output, not salary: a $150k person doing 3 units costs $50k per unit versus $100k for a 1-unit person. ([4:36](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=276s))
-- **Alex Hormozi** · Collapse straight-line reporting chains and accept more direct reports in a founder-led business, because management is a coordination tax. ([17:53](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1073s))
+- 2026-12 · **Alex Hormozi** · Pay above market for A players and judge cost per unit of output, not salary: a $150k person doing 3 units costs $50k per unit versus $100k for a 1-unit person. ([4:36](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=276s))
+- 2026-12 · **Alex Hormozi** · Collapse straight-line reporting chains and accept more direct reports in a founder-led business, because management is a coordination tax. ([17:53](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1073s))
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Have at least one internal and one external creative resource, then add more sources only when spend and conversion volume can support them. ([20:32](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=1232s))
 
 ## In short
 

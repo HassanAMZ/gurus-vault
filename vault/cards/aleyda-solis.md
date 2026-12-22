@@ -1,6 +1,6 @@
 ---
 guru: aleyda-solis
-channels: []
+channels: [@CrawlingMondaysbyAleyda, @AleydaSolis]
 videos: 5
 built: 2026-11-11
 ---

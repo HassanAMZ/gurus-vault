@@ -10,6 +10,10 @@ Beliefs, resilience, confidence and long-term thinking for founders · [Leila Ho
 
 # Founder mindset and psychology
 
+## Latest
+
+- 2021-02-12 · **Josh Braun** · Before dialing, redefine the goal of a cold call: make the prospect comfortable enough to tell you the truth, whether they are open to continuing or not right now. Treat either answer as fine. ([1:41](../../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=101s))
+
 ## December 2026 update
 
 - **Leila Hormozi** · Drop perfectionism during rapid growth—expect mistakes and convert all self-judgment energy immediately into solutioning. ([4:34](../../videos/leila-hormozi/vJtHtWhB8uw.md) [▶](https://www.youtube.com/watch?v=vJtHtWhB8uw&t=274s))

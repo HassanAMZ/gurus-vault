@@ -10,6 +10,11 @@ What to publish, how often, formats, repurposing and content planning · [Ed Law
 
 # Content strategy and formats
 
+## Latest
+
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Stock your profile with recent before-and-afters, treatment demonstrations, testimonials and videos showing the team's personality, instead of stock photos and graphics. ([4:53](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=293s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Do the opposite of the scammer's playbook: share real case studies, examples and how-to guides before asking for money, not just the end benefits. ([8:03](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=483s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Pair broad outer-onion packaging with niche-specific examples inside the video to filter for business buyers. ([2:31](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=151s))

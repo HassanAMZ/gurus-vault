@@ -8,6 +8,12 @@ built: 2026-12-22
 
 Skill building, self-improvement, books and career paths · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Alex Beck](../../cards/alex-beck.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Lily Ray](../../cards/lily-ray.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md) · [Josh Braun](../../cards/josh-braun.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · After each learning session, write a one-page summary in your own words saying what you will do differently, then apply one concept the same day. ([6:55](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=415s))
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When learning or teaching a framework, draw it with simple circles, boxes and arrows, then label the parts and rate which are strong or weak. ([4:02](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=242s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Copy out famous ads or the work of a writer you admire, preferably by hand, noticing sentence length, punctuation, spacing and bullets. ([6:40](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=400s))
+
 ## December 2026 update
 
 - **Theo Browne** · Programming by hand is over as the majority of a paid engineer's daily work. ([1:02](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=62s))

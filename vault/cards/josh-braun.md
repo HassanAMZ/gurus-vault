@@ -1,15 +1,22 @@
 ---
 guru: josh-braun
-channels: []
-videos: 10
-built: 2026-11-16
+channels: [@joshbraunsales]
+videos: 12
+built: 2026-12-22
 ---
 
 # Josh Braun
 
-B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages · from 10 videos and streams · [all gurus](../README.md)
+B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages · from 12 videos and streams · [all gurus](../README.md)
 
 # Josh Braun — problem-first B2B outreach
+
+## Latest
+
+- 2022-10-04 · **Josh Braun** · Instead of pitching, describe how similar people handle the task now, such as juggling two to three tools, ask how the prospect currently does it, then stay quiet. ([2:18](../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=138s))
+- 2022-10-04 · **Josh Braun** · Once they agree to talk, check that they are still involved in or responsible for the area your product serves before going further. ([1:45](../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=105s))
+- 2021-02-12 · **Josh Braun** · If someone says they are busy, for example at the gym or eating lunch, react to that moment with light, friendly curiosity before asking for a better time to call. ([4:07](../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=247s))
+- 2021-02-12 · **Josh Braun** · When a prospect answers with irritation, such as asking why you are calling in the evening, treat it as a red light. Stop and apologize with some humility instead of pushing on with the pitch. ([2:28](../videos/josh-braun/b-OO7BKnkk8.md) [▶](https://www.youtube.com/watch?v=b-OO7BKnkk8&t=148s))
 
 ## Who they are
 A B2B sales teacher whose approach starts with the buyer’s recognizable struggle, not the seller’s product description. He teaches through concrete examples and message rewrites: find customer language, expose one relevant problem, and invite interest without assuming a meeting is wanted. ([18:15](../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=1095s)) ([25:54](../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=1554s)) ([8:45](../videos/josh-braun/9s-8XtRQEg8.md) [▶](https://www.youtube.com/watch?v=9s-8XtRQEg8&t=525s)) ([1:03](../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=63s)) ([3:05](../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=185s)) ([4:38](../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=278s))
@@ -123,3 +130,5 @@ A B2B sales teacher whose approach starts with the buyer’s recognizable strugg
 - [Make claims specific and believable](../topics/copywriting/specific-credible-claims.md)
 - [Write calls to action](../topics/copywriting/calls-to-action.md)
 - [Build nurture and lifecycle email sequences](../topics/copywriting/lead-nurture-and-lifecycle-emails.md)
+
+<!-- reviewed: QhG-nwsxymE -->

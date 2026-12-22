@@ -1,13 +1,20 @@
 ---
 guru: ben-heath
-channels: []
-videos: 15
-built: 2026-11-16
+channels: [@BenHeath]
+videos: 17
+built: 2026-12-22
 ---
 
 # Ben Heath (Heath Media)
 
-Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure · from 15 videos and streams · [all gurus](../README.md)
+Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure · from 17 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2025-01-14 · **Ben Heath (Heath Media)** · Local businesses should set their radius by how far customers will travel or how far they will go to a job; businesses serving a whole country should target all of it, not just the wealthiest city. ([38:07](../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=2287s))
+- 2025-01-14 · **Ben Heath (Heath Media)** · Set a starting budget you can afford to lose but that would sting a little, scaled to the size of your business. ([33:21](../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=2001s))
+- 2024-01-16 · **Ben Heath (Heath Media)** · Return about a day after setup and compare the events in Events Manager with another source such as Google Analytics, looking for similar rather than identical numbers. ([11:34](../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=694s))
+- 2024-01-16 · **Ben Heath (Heath Media)** · Do not stop at the base pixel; set up specific conversion events for the actions you want, such as a lead or purchase. ([6:43](../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=403s))
 
 ## Who they are
 

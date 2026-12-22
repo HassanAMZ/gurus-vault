@@ -8,6 +8,10 @@ built: 2026-11-11
 
 Structure clear, self-contained explanations that search and AI systems can readily reuse. · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Mike King](../../cards/mike-king.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Make your own pages easy to cite with clear headers, bullets, tables, schema markup, current updates with visible dates, and case studies or data that support your services. ([7:53](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=473s))
+
 ## In short
 
 - **Lead with the answer or main finding.** Make it concise enough to extract; extra length is not the objective. ([54:16](../../videos/neil-patel-eric-siu/y67yweh1GuQ.md) [▶](https://www.youtube.com/watch?v=y67yweh1GuQ&t=3256s)) ([34:58](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=2098s))

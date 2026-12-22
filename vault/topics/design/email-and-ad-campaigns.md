@@ -8,6 +8,11 @@ built: 2026-12-05
 
 Choose targeting, personalization, and campaign formats for reaching the right audience. · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md)
 
+## Latest
+
+- 2025-01-14 · **Ben Heath (Heath Media)** · Keep the performance goal on conversions, or on conversion value when purchase amounts are tracked; never switch it to link clicks, reach or impressions. ([28:10](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=1690s))
+- 2025-01-14 · **Ben Heath (Heath Media)** · As a beginner, pick only the leads or sales objective: sales if people can check out directly on your site, leads if a call or other step comes before buying. ([16:10](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=970s))
+
 ## In short
 
 - **Personalization has to change the substance of the message.** Base it on role, job-to-be-done, usage or account context, not on a first name or a generic compliment. Prospects can spot formulaic and AI-written "personalization" ([8:45](../../videos/talia-wolf/IOaGFzAF6aI.md) [▶](https://www.youtube.com/watch?v=IOaGFzAF6aI&t=525s)) ([41:13](../../videos/talia-wolf/KVviDrXXAjo.md) [▶](https://www.youtube.com/watch?v=KVviDrXXAjo&t=2473s)) ([7:40](../../videos/talia-wolf/lbTg0JkuPcQ.md) [▶](https://www.youtube.com/watch?v=lbTg0JkuPcQ&t=460s)) ([24:07](../../videos/talia-wolf/mkpINjnEZvs.md) [▶](https://www.youtube.com/watch?v=mkpINjnEZvs&t=1447s)) ([7:14](../../videos/michal-malewicz/twmPjqYedaw.md) [▶](https://www.youtube.com/watch?v=twmPjqYedaw&t=434s)).

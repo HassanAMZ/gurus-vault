@@ -1,15 +1,22 @@
 ---
 guru: ben-murray
-channels: []
-videos: 2
-built: 2026-11-10
+channels: [@TheSaaSCFO]
+videos: 4
+built: 2026-12-22
 ---
 
 # Ben Murray
 
-SaaS economics and financial models: gross margin, CAC payback, retention, recurring revenue and forecasts · curated talks · from 2 videos and streams · [all gurus](../README.md)
+SaaS economics and financial models: gross margin, CAC payback, retention, recurring revenue and forecasts · curated talks · from 4 videos and streams · [all gurus](../README.md)
 
 **Evidence boundary:** This card draws on two selected recordings. It is a source-grounded interpretation, not the person’s participation or endorsement. Absent evidence stays unknown.
+
+## Latest
+
+- 2020-04-05 · **Ben Murray** · Use recurring revenue growth when about 80% of your revenue is recurring; use total revenue growth when you have a real mix of subscriptions, hardware, services and transactional income. ([1:08](../videos/ben-murray/rmqjMyiXRsY.md) [▶](https://www.youtube.com/watch?v=rmqjMyiXRsY&t=68s))
+- 2020-04-05 · **Ben Murray** · Add your revenue growth percentage to your profit margin percentage, and treat a total above 40% as the sign of a healthy SaaS company. ([0:31](../videos/ben-murray/rmqjMyiXRsY.md) [▶](https://www.youtube.com/watch?v=rmqjMyiXRsY&t=31s))
+- 2020-03-24 · **Ben Murray** · When you invoice an annual subscription upfront, debit accounts receivable and credit deferred revenue, then recognize the revenue ratably over the term instead of booking it all in the invoice month. ([4:43](../videos/ben-murray/p4KgISWaH6s.md) [▶](https://www.youtube.com/watch?v=p4KgISWaH6s&t=283s))
+- 2020-03-24 · **Ben Murray** · Track bookings, invoicing, revenue recognition and cash receipts as separate events, especially when selling signed contracts to mid-market or enterprise customers. ([1:51](../videos/ben-murray/p4KgISWaH6s.md) [▶](https://www.youtube.com/watch?v=p4KgISWaH6s&t=111s))
 
 ## Who they are
 

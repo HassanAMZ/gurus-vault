@@ -8,6 +8,11 @@ built: 2026-11-11
 
 Assess visibility changes and decide whether algorithm updates warrant changes to your site. · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Before fixing anything, establish whether the drop came from quality problems, a relevancy adjustment or an intent shift, and do not expect last-minute changes to affect the next core update. ([20:48](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1248s))
+- 2026-12-01 · **Glenn Gabe** · After a quality-related hit, improve as much as possible across content, user experience and technical problems instead of cherry-picking fixes. ([9:08](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=548s))
+
 ## In short
 
 - Judge visibility changes across the **whole rollout**, not its opening days: movement can start within roughly 48 hours, and later volatility can reverse an apparent win or loss. ([2:02](../../videos/glenn-gabe/aHd4Sdll-xM.md) [▶](https://www.youtube.com/watch?v=aHd4Sdll-xM&t=122s)) ([4:04](../../videos/glenn-gabe/aHd4Sdll-xM.md) [▶](https://www.youtube.com/watch?v=aHd4Sdll-xM&t=244s))

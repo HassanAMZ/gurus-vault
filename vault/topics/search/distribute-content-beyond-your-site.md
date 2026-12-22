@@ -8,6 +8,10 @@ built: 2026-11-19
 
 Get useful content in front of relevant audiences through external channels and communities. · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Lily Ray](../../cards/lily-ray.md) · [Mike King](../../cards/mike-king.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Optimize for search on every major discovery platform: work target keywords naturally into scripts, captions, on-screen text and descriptions, build clusters of posts around one theme, and match full conversational phrases. ([2:46](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=166s))
+
 ## In short
 
 - **Distribute where your audience already spends time**, rather than treating website traffic as the only outcome. Relevant social platforms, YouTube, communities, podcasts, and events can build recognition and surface content in search and AI answers. ([14:22](../../videos/lily-ray/2FF_yWh8MEw.md) [▶](https://www.youtube.com/watch?v=2FF_yWh8MEw&t=862s)) ([34:17](../../videos/lily-ray/gRfP9sM_ZfA.md) [▶](https://www.youtube.com/watch?v=gRfP9sM_ZfA&t=2057s)) ([30:53](../../videos/lily-ray/i5bj1pgQLhA.md) [▶](https://www.youtube.com/watch?v=i5bj1pgQLhA&t=1853s)) ([28:14](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=1694s))

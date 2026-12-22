@@ -8,6 +8,14 @@ built: 2026-12-05
 
 Use consultative questions to uncover buyer needs and qualify opportunities. · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md)
 
+## Latest
+
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Open the consultation by asking what prompted the visit, how long the issue has lasted, what they tried and why now. Then ask for their ideal look, summarize it all and check whether you missed anything. ([5:45](../../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=345s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · After brief rapport, dig past the surface complaint: ask how long it has bothered them, what they tried, what another three to six months untreated would mean, and why it is a priority now. ([16:43](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1003s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Use a quick, mostly checkbox intake form covering the specific issue, past treatments tried, ideal outcome and reason for coming in now, then base the consultation on it. ([13:09](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=789s))
+- 2022-10-04 · **Josh Braun** · Instead of pitching, describe how similar people handle the task now, such as juggling two to three tools, ask how the prospect currently does it, then stay quiet. ([2:18](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=138s))
+- 2022-10-04 · **Josh Braun** · Once they agree to talk, check that they are still involved in or responsible for the area your product serves before going further. ([1:45](../../videos/josh-braun/EKr0bYFsNrU.md) [▶](https://www.youtube.com/watch?v=EKr0bYFsNrU&t=105s))
+
 ## In short
 
 - **Confirm the problem before you pitch.** Ask a concrete question about an observable situation, such as shoppers filling carts but never checking out. Wait for a yes before explaining your solution. A good product means nothing to someone without the problem. ([26:54](../../videos/josh-braun/EFoYb_u_neM.md) [▶](https://www.youtube.com/watch?v=EFoYb_u_neM&t=1614s)) ([20:34](../../videos/josh-braun/T2Cg54h_4NE.md) [▶](https://www.youtube.com/watch?v=T2Cg54h_4NE&t=1234s)) ([4:38](../../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=278s)) ([case](../../cases/josh-braun/mzJPFUMrRnw-location-technology-agency-serving-e-commerce-reta-1.md), [4:07](../../videos/josh-braun/mzJPFUMrRnw.md) [▶](https://www.youtube.com/watch?v=mzJPFUMrRnw&t=247s))

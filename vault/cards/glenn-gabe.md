@@ -1,13 +1,18 @@
 ---
 guru: glenn-gabe
-channels: []
-videos: 5
-built: 2026-11-11
+channels: [@GlennGabe]
+videos: 6
+built: 2026-12-22
 ---
 
 # Glenn Gabe
 
-JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour · from 5 videos and streams · [all gurus](../README.md)
+JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour · from 6 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · If you paywall content, add paywall structured data so Google knows the barrier is there. ([18:36](../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1116s))
+- 2026-12-01 · **Glenn Gabe** · Do not switch domains to escape an algorithmic hit; fix the underlying problems. ([13:36](../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=816s))
 
 ## Who they are
 Glenn Gabe approaches JavaScript, crawling, rendering, and AI-search visibility through hands-on testing: inspect what systems actually retrieve, not what they claim to support. ([2:37](../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=157s)) ([7:13](../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=433s)) ([7:43](../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=463s)) ([5:41](../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=341s)) ([10:49](../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=649s))
@@ -106,3 +111,5 @@ This card represents the supplied material dated **2026-04-23 through 2026-10-21
 - [Keep product code maintainable](../topics/design/software-architecture-and-maintenance.md)
 - [Content strategy and formats](../topics/content/content-strategy.md)
 - [Metrics and analytics](../topics/business/metrics-analytics.md)
+
+<!-- reviewed: 8hWV3DVSRf0 -->

@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Choose a consistent tone and personality that make your writing memorable. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Josh Braun](../../cards/josh-braun.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Rewrite safe, formal paragraphs in a more casual and energetic voice, then watch whether your market responds well. ([8:02](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=482s))
+
 ## In short
 
 - **Make the writing concrete.** Swap abstract promises for people, objects, and actions a reader can picture. Keep asking "what does that word actually mean?" until you reach an image. ([2:03](../../videos/harry-dry/OkehiNcC5zw.md) [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s)) ([3:35](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=215s))

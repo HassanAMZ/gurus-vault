@@ -10,6 +10,12 @@ Split tests, iteration and feedback loops · [Ed Lawrence (Film Booth)](../../ca
 
 # Testing and experimentation
 
+## Latest
+
+- 2024-12-11 · **Barry Hott (Hott Growth)** · Do not measure creative teams on hit rate; look at what it costs to produce winners at scale and how repeatable they are. ([1:24:45](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5085s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · Once an angle works, put more energy into remaking it with different people, settings, speeds and formats than into hunting for new angles; use other angles on your site and in email. ([7:34](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=454s))
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Prioritize a compelling story over trying to predict which small visual detail will make an ad work before launch. ([25:08](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=1508s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Prepare 3 outer-layer titles and 3 curiosity-driven thumbnails (9 interchangeable combinations) before launching any video instead of betting on one guess. ([4:02](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=242s))

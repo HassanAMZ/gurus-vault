@@ -1,13 +1,20 @@
 ---
 guru: barry-hott
-channels: []
-videos: 7
-built: 2026-11-16
+channels: [@BarryHott]
+videos: 10
+built: 2026-12-22
 ---
 
 # Barry Hott (Hott Growth)
 
-Meta ads creative and testing: native 'ugly' ads, judging creative beyond hit rate, landing page tests on Meta, clicks that do not convert · from 7 videos and streams · [all gurus](../README.md)
+Meta ads creative and testing: native 'ugly' ads, judging creative beyond hit rate, landing page tests on Meta, clicks that do not convert · from 10 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2025-01-27 · **Barry Hott (Hott Growth)** · When optimizing for purchases, use add-to-carts and initiated checkouts as early guides, especially for colder audiences. Discount add-to-cart if it is the first button on your landing page. ([1:52:50](../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6770s))
+- 2025-01-27 · **Barry Hott (Hott Growth)** · When a strong ad fades, do not pause it on a fixed schedule. Check for critical comments that have piled up likes, then the landing page and other variables; if the ad is still sound, remake it with new copy or a new thumbnail. ([1:32:39](../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=5559s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · For B2B with a long sales cycle, optimize for an earlier tracked action such as an information request or on-site video view, and write the ad around the buyer's own problems. ([1:28:25](../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5305s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · For luxury or fashion, shoot on a phone in natural light but surround the product with elegant accessories, props and an aspirational setting. ([1:26:19](../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5179s))
 
 ## Who they are
 

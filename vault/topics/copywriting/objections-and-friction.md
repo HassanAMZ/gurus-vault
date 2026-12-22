@@ -8,6 +8,11 @@ built: 2026-11-19
 
 Answer concerns and remove friction that keeps buyers from taking the next step. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Josh Braun](../../cards/josh-braun.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md)
 
+## Latest
+
+- 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Answer objections with questions. For price, ask if they would proceed were cost not an issue, then explore financing or split payments; for a partner, find out when they will talk and book a follow-up; for a stall, ask their main concerns. ([14:24](../../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=864s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · When someone wants to think about it, reconfirm their confidence in the process and provider, then ask their main concern. For price, offer split payments, financing, pay-per-visit or a smaller starter package; for a spouse, book a follow-up right after that conversation is due. ([34:55](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=2095s))
+
 ## In short
 
 - Address the likely reason for saying “no” before asking for action: existing alternatives, switching risk, implementation work, and disbelief about the promise—not just missing benefits. ([8:41](../../videos/peep-laja/FwUjsiBEfpc.md) [▶](https://www.youtube.com/watch?v=FwUjsiBEfpc&t=521s)) ([7:50](../../videos/peep-laja/5Kn2dWkzPlQ.md) [▶](https://www.youtube.com/watch?v=5Kn2dWkzPlQ&t=470s)) ([11:11](../../videos/josh-braun/nih-QUoidBM.md) [▶](https://www.youtube.com/watch?v=nih-QUoidBM&t=671s)) ([18:40](../../videos/josh-braun/EFoYb_u_neM.md) [▶](https://www.youtube.com/watch?v=EFoYb_u_neM&t=1120s))

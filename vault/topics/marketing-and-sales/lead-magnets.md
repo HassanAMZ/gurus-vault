@@ -10,6 +10,11 @@ Free offers and giveaways that capture leads · [Caleb Ralston](../../cards/cale
 
 # Lead magnets
 
+## Latest
+
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · In local Facebook groups, give value instead of repeatedly promoting yourself: offer a free skin-care guide to commenters, recruit treatment models or answer relevant questions. ([18:24](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=1104s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Run a giveaway worth hundreds of dollars two to four times a year, with entry by story repost or tagging friends. Message every non-winner a discount, such as 20% off, or bonuses with a purchase, and follow the platform's giveaway rules. ([9:21](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=561s))
+
 ## In short
 
 - **Solve one useful problem for the buyer you actually want.** The free result should lead naturally to the paid offer—not attract a broad audience that will never need it. Diagnostics, trials and complete first steps are recurring recommendations. ([2:03](../../videos/alex-hormozi/Mst4hreQYl0.md) [▶](https://www.youtube.com/watch?v=Mst4hreQYl0&t=123s)) ([5:38](../../videos/alex-hormozi/Mst4hreQYl0.md) [▶](https://www.youtube.com/watch?v=Mst4hreQYl0&t=338s)) ([14:46](../../videos/alex-hormozi/Ds_Qp2U5I8U.md) [▶](https://www.youtube.com/watch?v=Ds_Qp2U5I8U&t=886s)) ([7:44](../../videos/talia-wolf/NzMwTkQRxkU.md) [▶](https://www.youtube.com/watch?v=NzMwTkQRxkU&t=464s))

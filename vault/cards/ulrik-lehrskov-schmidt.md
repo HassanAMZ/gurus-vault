@@ -1,6 +1,6 @@
 ---
 guru: ulrik-lehrskov-schmidt
-channels: []
+channels: [@SaaSPricing]
 videos: 2
 built: 2026-11-10
 ---
@@ -140,3 +140,7 @@ These are synthesized counterexamples, not quotations or claims about every view
 - [Sales process and closing](../topics/marketing-and-sales/sales-process.md)
 - [Upsells and product ladders](../topics/marketing-and-sales/upsells-ascension.md)
 - [Unit economics](../topics/business/unit-economics.md)
+
+<!-- reviewed: yPWY5L40UsE -->
+
+<!-- reviewed: re6eQPv3mtE -->

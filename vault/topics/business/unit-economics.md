@@ -10,6 +10,10 @@ LTV, CAC, margins, AOV and funnel math · [Alex Hormozi](../../cards/alex-hormoz
 
 # Unit economics
 
+## Latest
+
+- 2024-08-22 · **Graydon Ursel (Forever Booked)** · Judge ads by the cost of acquiring a client who returns, not by profit on the first sale, provided you know your repeat visits and lifetime value. ([1:27](../../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=87s))
+
 ## December 2026 update
 
 - **Alex Hormozi** · Shift from LTV-to-CAC cash arbitrage to the CAC-to-ARR-to-Enterprise-Value (EV) wealth equation. ([5:11](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=311s))

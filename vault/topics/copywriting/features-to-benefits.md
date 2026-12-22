@@ -8,6 +8,14 @@ built: 2026-12-05
 
 Connect capabilities, integrations, and use cases to outcomes buyers value. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Josh Braun](../../cards/josh-braun.md)
 
+## Latest
+
+- 2024-12-06 · **Barry Hott (Hott Growth)** · If a product's advantage is not visible in a catalog image, use ads that explain the problem and solution rather than relying on dynamic product ads. ([39:54](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2394s))
+- 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Pitch the plan in under two minutes as three pillars of one to three sentences each: preparation or assessment, the treatment and what sets you apart, and how results will be maintained. Tie each feature to a personal benefit. ([23:51](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1431s))
+- 2020-06-25 · **Harry Dry (Marketing Examples)** · Let the demonstration show the features while your words sell the outcomes the buyer wants, then add scarcity if it applies. ([2:23](../../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=143s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · When an offer uses an abstract number, add a sentence explaining what it gets the customer, such as saying 50,000 airline points covers two free round trips. ([4:08](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=248s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Turn a technical feature into a real-life outcome: replace talk of server stability under load with a promise that the site stays up even at 300,000 visits per hour from a CNN feature. ([3:07](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=187s))
+
 ## In short
 
 - **Show the outcome, not the capability.** Turn broad labels like "integrates with everything" or "scales" into concrete situations, named tools, quantities, and timeframes. Quantify only when you have evidence. ([24:55](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1495s)) ([4:42](../../videos/peep-laja/adHTIuEFR8g.md) [▶](https://www.youtube.com/watch?v=adHTIuEFR8g&t=282s)) ([3:36](../../videos/peep-laja/1_qac_7hBLc.md) [▶](https://www.youtube.com/watch?v=1_qac_7hBLc&t=216s)) ([5:41](../../videos/neville-medhora/1dOOgZsGYWE.md) [▶](https://www.youtube.com/watch?v=1dOOgZsGYWE&t=341s))

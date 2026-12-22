@@ -1,13 +1,20 @@
 ---
 guru: neville-medhora
-channels: []
-videos: 13
-built: 2026-11-16
+channels: [@kopywriting]
+videos: 15
+built: 2026-12-22
 ---
 
 # Neville Medhora (Copywriting Course)
 
-Plain, simple copy for small businesses: write like you talk, common copy fixes, short and long emails with results, headlines, social proof, website and sales page teardowns · from 13 videos and streams · [all gurus](../README.md)
+Plain, simple copy for small businesses: write like you talk, common copy fixes, short and long emails with results, headlines, social proof, website and sales page teardowns · from 15 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Put your selling effort into making sure the product is good and the customer is helped by it, rather than into pressure tactics. ([10:50](../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=650s))
+- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Give big numbers their context, including the time period and whether a sales figure is revenue or profit. The satire shows how leaving this out misleads buyers. ([6:28](../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=388s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Copy out famous ads or the work of a writer you admire, preferably by hand, noticing sentence length, punctuation, spacing and bullets. ([6:40](../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=400s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Screenshot ads and pages that make you click, sign up, laugh or learn something, then save them in a swipe file with sections such as pricing. ([1:22](../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=82s))
 
 ## Who they are
 Neville Medhora of Copywriting Course teaches practical copywriting through plain-language rewrites, email examples, headline alternatives, and website teardowns. ([13:41](../videos/neville-medhora/oCrPS-g8kmQ.md) [▶](https://www.youtube.com/watch?v=oCrPS-g8kmQ&t=821s)) ([48:10](../videos/neville-medhora/oCrPS-g8kmQ.md) [▶](https://www.youtube.com/watch?v=oCrPS-g8kmQ&t=2890s)) ([9:42](../videos/neville-medhora/rKiFz0jeaM0.md) [▶](https://www.youtube.com/watch?v=rKiFz0jeaM0&t=582s)) ([4:35](../videos/neville-medhora/pB8mKEfoqXY.md) [▶](https://www.youtube.com/watch?v=pB8mKEfoqXY&t=275s)) ([1:03](../videos/neville-medhora/iGQgKzfq6zI.md) [▶](https://www.youtube.com/watch?v=iGQgKzfq6zI&t=63s))  

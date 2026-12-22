@@ -10,6 +10,13 @@ Landing pages, sales pages, webinars, VSLs and conversion rate · [Michal Malewi
 
 # Funnels and conversion
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
+- 2025-01-27 · **Barry Hott (Hott Growth)** · When optimizing for purchases, use add-to-carts and initiated checkouts as early guides, especially for colder audiences. Discount add-to-cart if it is the first button on your landing page. ([1:52:50](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6770s))
+- 2025-01-27 · **Barry Hott (Hott Growth)** · Let your best ads reach warm users too, instead of forcing set ads onto set funnel stages. Build ads that win cold viewers and stay relevant to people who already know you. ([1:09:17](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=4157s))
+- 2024-01-16 · **Ben Heath (Heath Media)** · In the event setup tool, usually trigger the conversion from the URL of the thank-you or confirmation page people reach after acting; track a button click only where that suits the page. ([9:33](../../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=573s))
+
 ## December 2026 update
 
 - **Michal Malewicz** · Treat flashy interactive 3D hero scenes and shader animations that hide weak messaging as 'pretty slop'—even more damaging than ugly slop because they cost more while still hurting conversions. ([0:00](../../videos/michal-malewicz/iEw_jwQGr5s.md) [▶](https://www.youtube.com/watch?v=iEw_jwQGr5s))

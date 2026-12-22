@@ -10,6 +10,11 @@ Monitor relevant prompts and search results to see where your product appears ov
 
 # Track AI-search visibility
 
+## Latest
+
+- 2026-12-01 · **Glenn Gabe** · Measure core update impact beyond the blue links, including AI Overviews, AI Mode, Gemini, Discover, Images, video and News. ([21:57](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1317s))
+- 2026-12-01 · **Glenn Gabe** · Check visibility-tool trends against Google Search Console, and give the tools extra time to settle before relying on them after an update. ([2:30](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=150s))
+
 ## In short
 
 - **Monitor buyer intents, not every possible prompt wording.** Group questions by topic and journey stage; ground them in customer conversations, research, and positioning. Audit suggested prompt lists for branded-query bias. ([15:19](../../videos/kevin-indig/eMlXnMFMDcU.md) [▶](https://www.youtube.com/watch?v=eMlXnMFMDcU&t=919s)) ([16:21](../../videos/kevin-indig/eMlXnMFMDcU.md) [▶](https://www.youtube.com/watch?v=eMlXnMFMDcU&t=981s)) ([6:43](../../videos/aleyda-solis/LSWiNMV1KM4.md) [▶](https://www.youtube.com/watch?v=LSWiNMV1KM4&t=403s)) ([10:17](../../videos/aleyda-solis/LSWiNMV1KM4.md) [▶](https://www.youtube.com/watch?v=LSWiNMV1KM4&t=617s)) ([20:06](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=1206s)) ([33:12](../../videos/lily-ray/L5n5Gkg-QzM.md) [▶](https://www.youtube.com/watch?v=L5n5Gkg-QzM&t=1992s))

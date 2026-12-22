@@ -1,13 +1,20 @@
 ---
 guru: graydon-ursel
-channels: []
-videos: 12
-built: 2026-11-16
+channels: [@graydonursel]
+videos: 14
+built: 2026-12-22
 ---
 
 # Graydon Ursel (Forever Booked)
 
-Meta ads for med spas: med spa offers, lead follow-up speed, booking leads into consults, what med spa owners have been sold · from 12 videos and streams · [all gurus](../README.md)
+Meta ads for med spas: med spa offers, lead follow-up speed, booking leads into consults, what med spa owners have been sold · from 14 videos and streams · [all gurus](../README.md)
+
+## Latest
+
+- 2024-08-22 · **Graydon Ursel (Forever Booked)** · Book the next injectable visit at checkout and offer a free treatment or skincare if the client keeps it; also introduce injector and skincare staff to each other's clients. ([16:03](../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=963s))
+- 2024-08-22 · **Graydon Ursel (Forever Booked)** · Separate money objections from partner objections. For money, offer two payments, then financing, fewer treatments, and finally a skincare purchase of about $100 that locks in the quoted price; for partner objections, go straight to skincare or a deposit. ([14:32](../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=872s))
+- 2022-03-15 · **Graydon Ursel (Forever Booked)** · Send reception the requested date and time for each booked call, then have them take a deposit or, where patient trust is high, the full package payment by phone. ([6:05](../videos/graydon-ursel/4HQI_WdBros.md) [▶](https://www.youtube.com/watch?v=4HQI_WdBros&t=365s))
+- 2022-03-15 · **Graydon Ursel (Forever Booked)** · Stagger database texts at about 500 to 600 per day within set time windows rather than sending them all at once. ([4:01](../videos/graydon-ursel/4HQI_WdBros.md) [▶](https://www.youtube.com/watch?v=4HQI_WdBros&t=241s))
 
 ## Who they are
 Graydon Ursel (Forever Booked) teaches med spas how to turn Meta ad interest into booked consultations, attended visits, and profitable patient relationships—not merely cheap leads. His advice connects offers, creative, follow-up, sales, and measurement. ([14:42](../videos/graydon-ursel/FbxFRst3Cm4.md) [▶](https://www.youtube.com/watch?v=FbxFRst3Cm4&t=882s)) ([0:31](../videos/graydon-ursel/FIdumxFBs84.md) [▶](https://www.youtube.com/watch?v=FIdumxFBs84&t=31s)) ([0:31](../videos/graydon-ursel/7kWx3RP62R4.md) [▶](https://www.youtube.com/watch?v=7kWx3RP62R4&t=31s))
@@ -122,3 +129,5 @@ Track replies and bookings separately; nurture people who do not respond immedia
 - [Automate repeatable marketing work](../topics/search/automate-repeatable-marketing-work.md)
 - [Use AI for content production](../topics/search/use-ai-for-content-production.md)
 - [On-camera presence and speaking](../topics/content/on-camera-presenting.md)
+
+<!-- reviewed: j_AtGXiSwmk -->

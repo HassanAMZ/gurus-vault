@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Make your product's value and differentiation consistent wherever buyers encounter your brand. · [Kevin Indig](../../cards/kevin-indig.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Aleyda Solis](../../cards/aleyda-solis.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · State exactly who you help, the result and the method, then publish consistently on that audience's specific problems instead of using a broad label like marketing agency. ([10:40](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=640s))
+
 ## In short
 
 - Use one clear, plain description of what the product does and how it differs, and repeat it on the website, social profiles, forums, press materials and other channels. Conflicting or overly clever descriptions make the product harder to understand and harder for AI systems to cite. ([55:16](../../videos/neil-patel-eric-siu/y67yweh1GuQ.md) [▶](https://www.youtube.com/watch?v=y67yweh1GuQ&t=3316s)) ([8:44](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=524s)) ([case](../../cases/aleyda-solis/o2I3UXbGFNE-client-launching-a-product-1.md), [8:13](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=493s))

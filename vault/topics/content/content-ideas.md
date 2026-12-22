@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Finding topics, trends and outlier ideas worth making · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Lily Ray](../../cards/lily-ray.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md)
 
+## Latest
+
+- 2024-12-06 · **Barry Hott (Hott Growth)** · Create a separate Instagram account around a broad topic your buyers follow, then study what its feed surfaces. ([43:50](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2630s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Teach inner-onion specialist topics but package titles and thumbnails for the outer layer of your niche's 'onion' to unlock a larger addressable audience. ([0:30](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=30s))

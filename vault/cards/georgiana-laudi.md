@@ -1,15 +1,20 @@
 ---
 guru: georgiana-laudi
-channels: []
-videos: 2
-built: 2026-11-10
+channels: [@forgetthefunnel]
+videos: 3
+built: 2026-12-22
 ---
 
 # Georgiana Laudi
 
-Customer-led SaaS growth: customer research, value milestones, onboarding and conversion; preserve Claire Suellentrop attribution for their shared framework · curated talks · from 2 videos and streams · [all gurus](../README.md)
+Customer-led SaaS growth: customer research, value milestones, onboarding and conversion; preserve Claire Suellentrop attribution for their shared framework · curated talks · from 3 videos and streams · [all gurus](../README.md)
 
 **Evidence boundary:** This card draws on two selected recordings. It is a source-grounded interpretation, not the person’s participation or endorsement. Absent evidence stays unknown.
+
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · For self-serve products, identify the old habits customers are replacing as well as rival products. Then separate customers by struggle and context, focus on one problem space, and set the others aside for now. ([44:21](../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2661s))
+- 2025-03-12 · **Georgiana Laudi** · Run homepage teardowns as a live dialogue with the person responsible for the page, asking who it targets and what the team knows about those buyers. ([38:32](../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2312s))
 
 ## Who they are
 

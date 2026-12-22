@@ -8,6 +8,10 @@ built: 2026-11-19
 
 Understand how buyers move between AI answers, search results, and other touchpoints before deciding. · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Mike King](../../cards/mike-king.md)
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Optimize for search on every major discovery platform: work target keywords naturally into scripts, captions, on-screen text and descriptions, build clusters of posts around one theme, and match full conversational phrases. ([2:46](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=166s))
+
 ## In short
 
 - Map the **whole decision journey**, not just the initial query: prior brand exposure → AI or search discovery → follow-up questions → qualified shortlist → validation → purchase. These steps can happen inside one AI conversation, and a later branded Google search may merely navigate to a supplier already chosen. ([10:14](../../videos/kevin-indig/eMlXnMFMDcU.md) [▶](https://www.youtube.com/watch?v=eMlXnMFMDcU&t=614s)) ([29:16](../../videos/kevin-indig/eMlXnMFMDcU.md) [▶](https://www.youtube.com/watch?v=eMlXnMFMDcU&t=1756s)) ([21:36](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=1296s))

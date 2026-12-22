@@ -10,6 +10,11 @@ Understand how AI answers change discovery and where AI-search optimization fits
 
 # Plan for AI search
 
+## Latest
+
+- 2025-12-10 · **Neil Patel** · Prepare your site to be read inside AI browsers by using structured data, clean formatting and clearly separated sections that can be summarized without a visit. ([12:18](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=738s))
+- 2025-12-10 · **Neil Patel** · State exactly who you help, the result and the method, then publish consistently on that audience's specific problems instead of using a broad label like marketing agency. ([10:40](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=640s))
+
 ## In short
 
 - **Keep SEO as the foundation; add AI-search work rather than replacing it.** AI answers retrieve search results and expand questions into background queries. Preserve Google/Bing visibility while improving coverage of the questions buyers actually ask. ([4:05](../../videos/kevin-indig/EG5QcTirpNs.md) [▶](https://www.youtube.com/watch?v=EG5QcTirpNs&t=245s)) ([3:02](../../videos/lily-ray/L5n5Gkg-QzM.md) [▶](https://www.youtube.com/watch?v=L5n5Gkg-QzM&t=182s)) ([13:53](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=833s)) ([4:39](../../videos/mike-king/hDYQ3AqMOOs.md) [▶](https://www.youtube.com/watch?v=hDYQ3AqMOOs&t=279s))

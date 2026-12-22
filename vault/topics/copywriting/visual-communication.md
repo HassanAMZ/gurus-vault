@@ -8,6 +8,10 @@ built: 2026-11-16
 
 Use images and visual language to make ideas easier to grasp. · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Josh Braun](../../cards/josh-braun.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md)
 
+## Latest
+
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When learning or teaching a framework, draw it with simple circles, boxes and arrows, then label the parts and rate which are strong or weak. ([4:02](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=242s))
+
 ## In short
 
 - **Make the benefit visible, not just the page attractive.** Demonstrate the product, show what it replaces, or use a familiar physical comparison that makes the advantage immediately understandable. ([14:53](../../videos/harry-dry/JhHvOy9f3_w.md) [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=893s)) ([case](../../cases/harry-dry/TUMjnmfsPeM-athletic-greens-supplements-5.md), [14:43](../../videos/harry-dry/TUMjnmfsPeM.md) [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=883s)) ([10:39](../../videos/neville-medhora/oCrPS-g8kmQ.md) [▶](https://www.youtube.com/watch?v=oCrPS-g8kmQ&t=639s))

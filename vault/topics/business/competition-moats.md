@@ -8,9 +8,12 @@ built: 2026-12-12
 
 Studying competitors, standing out and building moats · [Alex Hormozi](../../cards/alex-hormozi.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Graydon Ursel (Forever Booked)](../../cards/graydon-ursel.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Theo Browne](../../cards/theo-browne.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Alex Beck](../../cards/alex-beck.md) · [Ben Heath (Heath Media)](../../cards/ben-heath.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Josh Braun](../../cards/josh-braun.md)
 
-## December 2026 update
+## Latest
 
-- **Ed Lawrence (Film Booth)** · Use being small as an advantage: big channels with offers to protect can't experiment freely, while a new creator can try anything (guest). ([12:50](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=770s))
+- 2026-12 · **Ed Lawrence (Film Booth)** · Use being small as an advantage: big channels with offers to protect can't experiment freely, while a new creator can try anything (guest). ([12:50](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=770s))
+- 2024-08-22 · **Graydon Ursel (Forever Booked)** · When your procedures match those of nearby clinics, combine treatments into one package and give it a unique name, such as lip filler plus a signature facial. ([3:37](../../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=217s))
+- 2024-01-16 · **Ben Heath (Heath Media)** · Use the Meta Pixel Helper Chrome extension on your key pages to confirm that both the base code and the right conversion event fire, and use it on competitors' sites too. ([14:24](../../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=864s))
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · Build the story around conflict by openly taking a side against the status quo and the incumbents in your market. ([0:52](../../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=52s))
 
 ## In short
 

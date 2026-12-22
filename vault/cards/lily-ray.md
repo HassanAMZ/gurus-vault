@@ -1,6 +1,6 @@
 ---
 guru: lily-ray
-channels: []
+channels: [@lilyray]
 videos: 5
 built: 2026-11-11
 ---

@@ -10,6 +10,11 @@ Use research and interviews to understand how buyers think and decide. · [Harry
 
 # Research your customers
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · When teams disagree about what customers value, bring jobs-to-be-done interview findings to the whole cross-functional group before writing messaging. ([42:22](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2542s))
+- 2025-03-12 · **Georgiana Laudi** · If you sell self-serve, research the whole buying path: what led customers to look, how they evaluated options, what on the website convinced them to try, and which early product experience got them to pay. Then use product usage to confirm they reached value. ([25:53](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=1553s))
+
 ## In short
 
 - Reconstruct the purchase journey, not just the customer's stated reason for buying: what changed, why the old approach became inadequate, what they tried, and what finally prompted a switch. Start with four or five customers who bought within the last 35 days. ([5:43](../../videos/joanna-wiebe/mezEAEmKTJA.md) [▶](https://www.youtube.com/watch?v=mezEAEmKTJA&t=343s)) ([10:58](../../videos/josh-braun/EFoYb_u_neM.md) [▶](https://www.youtube.com/watch?v=EFoYb_u_neM&t=658s)) ([19:40](../../videos/josh-braun/EFoYb_u_neM.md) [▶](https://www.youtube.com/watch?v=EFoYb_u_neM&t=1180s)) ([30:58](../../videos/josh-braun/T2Cg54h_4NE.md) [▶](https://www.youtube.com/watch?v=T2Cg54h_4NE&t=1858s))

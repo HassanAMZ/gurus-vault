@@ -1,6 +1,6 @@
 ---
 guru: kyley-cheever
-channels: []
+channels: [@kyleycheever]
 videos: 0
 built: 2026-12-15
 ---

@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Research competitors and make your product's differentiation clear. · [Michal Malewicz](../../cards/michal-malewicz.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · For self-serve products, identify the old habits customers are replacing as well as rival products. Then separate customers by struggle and context, focus on one problem space, and set the others aside for now. ([44:21](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2661s))
+
 ## In short
 
 - **Pass the logo-swap test.** If a competitor's logo could replace yours and the page would still be believable, you have no position. Generic "cheapest / fastest / best / grow your business" claims, and stock icons like sparkles, rockets and lightning, blend into the category. ([14:21](../../videos/talia-wolf/qD9cEjDB-ho.md) [▶](https://www.youtube.com/watch?v=qD9cEjDB-ho&t=861s)) ([1:33](../../videos/talia-wolf/6QQinRx7kDI.md) [▶](https://www.youtube.com/watch?v=6QQinRx7kDI&t=93s)) ([14:53](../../videos/talia-wolf/qD9cEjDB-ho.md) [▶](https://www.youtube.com/watch?v=qD9cEjDB-ho&t=893s)) ([3:05](../../videos/michal-malewicz/HnTv9J9RYrw.md) [▶](https://www.youtube.com/watch?v=HnTv9J9RYrw&t=185s)) ([4:38](../../videos/michal-malewicz/P2_8dTsno1s.md) [▶](https://www.youtube.com/watch?v=P2_8dTsno1s&t=278s)) ([8:13](../../videos/michal-malewicz/P2_8dTsno1s.md) [▶](https://www.youtube.com/watch?v=P2_8dTsno1s&t=493s))

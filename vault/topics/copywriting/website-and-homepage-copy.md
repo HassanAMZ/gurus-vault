@@ -8,6 +8,11 @@ built: 2026-11-16
 
 Explain your product and its value clearly across your main website pages. · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Josh Braun](../../cards/josh-braun.md)
 
+## Latest
+
+- 2025-03-12 · **Georgiana Laudi** · Run homepage teardowns as a live dialogue with the person responsible for the page, asking who it targets and what the team knows about those buyers. ([38:32](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2312s))
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · When launching into a familiar category where a new product might confuse people, open with a story whose points readers already agree with, and introduce the product only after they are on side. ([0:27](../../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=27s))
+
 ## In short
 
 - **Make the offer understandable immediately:** name the product category, who it helps, what people can do with it, and why that matters. Prefer concrete tasks and outputs to clever slogans or platform jargon. ([18:01](../../videos/peep-laja/CPYcu4MSQMk.md) [▶](https://www.youtube.com/watch?v=CPYcu4MSQMk&t=1081s)) ([0:31](../../videos/peep-laja/adHTIuEFR8g.md) [▶](https://www.youtube.com/watch?v=adHTIuEFR8g&t=31s)) ([16:54](../../videos/joanna-wiebe/09eyG_KweBs.md) [▶](https://www.youtube.com/watch?v=09eyG_KweBs&t=1014s)) ([4:35](../../videos/neville-medhora/pB8mKEfoqXY.md) [▶](https://www.youtube.com/watch?v=pB8mKEfoqXY&t=275s))

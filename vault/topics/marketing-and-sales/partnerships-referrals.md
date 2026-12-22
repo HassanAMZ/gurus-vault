@@ -10,10 +10,13 @@ Referrals, word of mouth, affiliates, influencers and collaborations · [Alex Ho
 
 # Partnerships and referrals
 
-## December 2026 update
+## Latest
 
-- **Alex Hormozi** · Protect your growth equation from rising CAC by investing in brand and built-in word of mouth. ([18:00](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=1080s))
-- **Alex Hormozi** · Size referral and recruiting bounties against the gross profit a hire brings: an insurance firm paying $500 for a broker worth $250k a year raised it to $25k. ([39:16](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=2356s))
+- 2026-12 · **Alex Hormozi** · Protect your growth equation from rising CAC by investing in brand and built-in word of mouth. ([18:00](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=1080s))
+- 2026-12 · **Alex Hormozi** · Size referral and recruiting bounties against the gross profit a hire brings: an insurance firm paying $500 for a broker worth $250k a year raised it to $25k. ([39:16](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=2356s))
+- 2024-12-11 · **Barry Hott (Hott Growth)** · When choosing creators, look for people whose views regularly exceed their follower count, and edit their content for your ad instead of running it untouched. ([32:55](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=1975s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · With permission, photograph or film clients after they get results, post it to your story and tag them. Optionally offer a small bonus on their next visit for resharing. ([11:23](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=683s))
+- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Invite local influencers with a similar audience, such as trainers or hair stylists, for a free treatment. Film the visit, ask them to post it with an intro offer for their followers, then message any new followers about that offer. ([7:23](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=443s))
 
 ## In short
 

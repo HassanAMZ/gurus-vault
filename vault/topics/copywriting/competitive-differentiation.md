@@ -10,6 +10,10 @@ Explain meaningful differences and give buyers a clear reason to choose your pro
 
 # Stand out from competitors
 
+## Latest
+
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · Build the story around conflict by openly taking a side against the status quo and the incumbents in your market. ([0:52](../../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=52s))
+
 ## In short
 
 - **Give buyers a reason to choose you, not just a description of your category.** Compare against what they already use—including manual work—and make the advantage large enough to justify switching. ([3:44](../../videos/peep-laja/QfDfhxRY2Xg.md) [▶](https://www.youtube.com/watch?v=QfDfhxRY2Xg&t=224s)) ([7:18](../../videos/peep-laja/QfDfhxRY2Xg.md) [▶](https://www.youtube.com/watch?v=QfDfhxRY2Xg&t=438s)) ([32:46](../../videos/peep-laja/UHoEHYGxHto.md) [▶](https://www.youtube.com/watch?v=UHoEHYGxHto&t=1966s)) ([0:00](../../videos/peep-laja/I1X6kjptwWM.md) [▶](https://www.youtube.com/watch?v=I1X6kjptwWM))

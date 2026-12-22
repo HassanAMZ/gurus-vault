@@ -10,11 +10,12 @@ Building routines, consistency and work ethic that compound · [Ava (Personal Br
 
 # Habits and discipline
 
-## December 2026 update
+## Latest
 
-- **Ava (Personal Brand Launch)** · Build a 'Default Reel'—one low-effort, repeatable outline of work you already do every day paired with a proven viral hook. ([0:00](../../videos/ava/tdhgy5BsiCE.md) [▶](https://www.youtube.com/watch?v=tdhgy5BsiCE))
-- **Alex Hormozi** · Apply sheer volume to a single proven acquisition lever rather than hunting for a magic bullet. ([12:12](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=732s))
-- **Ava (Personal Brand Launch)** · Pick a posting volume (easy, moderate or hard) and a fixed schedule; the days don't matter, consistency does. ([3:33](../../videos/ava/i4p73WBedek.md) [▶](https://www.youtube.com/watch?v=i4p73WBedek&t=213s))
+- 2026-12 · **Ava (Personal Brand Launch)** · Build a 'Default Reel'—one low-effort, repeatable outline of work you already do every day paired with a proven viral hook. ([0:00](../../videos/ava/tdhgy5BsiCE.md) [▶](https://www.youtube.com/watch?v=tdhgy5BsiCE))
+- 2026-12 · **Alex Hormozi** · Apply sheer volume to a single proven acquisition lever rather than hunting for a magic bullet. ([12:12](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=732s))
+- 2026-12 · **Ava (Personal Brand Launch)** · Pick a posting volume (easy, moderate or hard) and a fixed schedule; the days don't matter, consistency does. ([3:33](../../videos/ava/i4p73WBedek.md) [▶](https://www.youtube.com/watch?v=i4p73WBedek&t=213s))
+- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · Write privately for 10 minutes each morning about messy thoughts, emotional reactions or confusing situations, then reread for assumptions and contradictions. ([10:33](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=633s))
 
 ## In short
 - **Design your environment instead of relying on willpower.** Make the bad choice hard: block apps, keep the phone in another room, keep no junk food at home. Make the good choice easy: lay things out the night before, use a dedicated workspace. ([35:41](../../videos/alex-hormozi/Uj5XKwW0Vbs.md) [▶](https://www.youtube.com/watch?v=Uj5XKwW0Vbs&t=2141s)) ([2:12:32](../../videos/alex-hormozi/DfXy_PzlC0o.md) [▶](https://www.youtube.com/watch?v=DfXy_PzlC0o&t=7952s)) ([2:04:14](../../videos/alex-hormozi/tnDC4ZJ0oy8.md) [▶](https://www.youtube.com/watch?v=tnDC4ZJ0oy8&t=7454s)) ([3:05](../../videos/leila-hormozi/_k7IuTh71k8.md) [▶](https://www.youtube.com/watch?v=_k7IuTh71k8&t=185s)) ([3:36](../../videos/leila-hormozi/_k7IuTh71k8.md) [▶](https://www.youtube.com/watch?v=_k7IuTh71k8&t=216s)) ([6:10](../../videos/leila-hormozi/_k7IuTh71k8.md) [▶](https://www.youtube.com/watch?v=_k7IuTh71k8&t=370s)) ([6:38](../../videos/leila-hormozi/n8Wvznbt3Po.md) [▶](https://www.youtube.com/watch?v=n8Wvznbt3Po&t=398s))

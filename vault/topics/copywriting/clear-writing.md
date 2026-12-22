@@ -10,6 +10,13 @@ Replace jargon and complicated language with clear, readable explanations. · [H
 
 # Make your copy easy to understand
 
+## Latest
+
+- 2020-07-10 · **Harry Dry (Marketing Examples)** · Keep paragraphs short and start them with conjunctions such as but, and, now or so, so each one leads into the next. ([1:16](../../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=76s))
+- 2020-06-25 · **Harry Dry (Marketing Examples)** · Hold attention with direct language, personal pronouns, short sentences and one-syllable words; save more elaborate wording for a deliberate payoff such as a punch line. ([1:20](../../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=80s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Read your draft aloud and record it to check that it sounds like speech. If you are stuck, talk into your phone first and transcribe it as a starting draft. ([9:43](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=583s))
+- 2018-01-14 · **Neville Medhora (Copywriting Course)** · Trim long-winded copy in repeated passes: cut the unnecessary parts, then distill what remains again until only the core message is left. ([4:52](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=292s))
+
 ## In short
 
 - Say what you sell, who it is for, and what customers can do with it. Put that explanation above the fold; do not make visitors decode a slogan or discover the answer halfway down the page. ([40:50](../../videos/harry-dry/VapGEzfizV8.md) [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2450s)) ([7:48](../../videos/peep-laja/QfDfhxRY2Xg.md) [▶](https://www.youtube.com/watch?v=QfDfhxRY2Xg&t=468s)) ([6:10](../../videos/peep-laja/FwUjsiBEfpc.md) [▶](https://www.youtube.com/watch?v=FwUjsiBEfpc&t=370s)) ([0:31](../../videos/peep-laja/adHTIuEFR8g.md) [▶](https://www.youtube.com/watch?v=adHTIuEFR8g&t=31s))
