@@ -8,6 +8,17 @@ built: 2026-12-22
 
 Packaging videos for click-through · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Ulrik Lehrskov-Schmidt](../../cards/ulrik-lehrskov-schmidt.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Elena Verna](../../cards/elena-verna.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md)
 
+## Latest
+
+- 2026-11-19 · **Steven Baterina** · For an exposé angle, put the most recognizable faces tied to the advice you are challenging on the thumbnail, then add the questions people are usually taught wrong. ([0:31](../../videos/steven-baterina/cSVEmcvkUCI.md) [▶](https://www.youtube.com/watch?v=cSVEmcvkUCI&t=31s))
+- 2026-11-19 · **Steven Baterina** · Borrow a proven title format from an unrelated niche when both audiences share the same underlying fear, then adapt the wording to your topic. ([0:04](../../videos/steven-baterina/cSVEmcvkUCI.md) [▶](https://www.youtube.com/watch?v=cSVEmcvkUCI&t=4s))
+- 2026-11-18 · **Steven Baterina** · Cut an authority claim such as a CEO's revenue figure from the title when your niche is already full of similar headlines, and lead with the outcome the viewer wants instead. ([0:02](../../videos/steven-baterina/Sa3Syqnp-d0.md) [▶](https://www.youtube.com/watch?v=Sa3Syqnp-d0&t=2s))
+- 2026-11-15 · **Steven Baterina** · When a posted video stays flat, change its title and thumbnail instead of writing it off, even weeks after launch. ([0:05](../../videos/steven-baterina/g6CyiKQjI6E.md) [▶](https://www.youtube.com/watch?v=g6CyiKQjI6E&t=5s))
+- 2026-11-05 · **Steven Baterina** · Design thumbnails around visual cues your specific viewer recognizes, and limit them to three elements that read at a glance. ([18:07](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=1087s))
+- 2026-11-05 · **Steven Baterina** · If a flat video is still getting impressions, replace its cluttered packaging with one or two focal points, a curiosity-building power word, and cues showing the audience and desired result. ([16:20](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=980s))
+- 2026-10-23 · **Steven Baterina** · Use the thumbnail to create curiosity and the title to supply context, never repeating the same message, and strengthen titles with power words and specifics. ([2:32](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=152s))
+- 2026-10-23 · **Steven Baterina** · When borrowing an outlier format, add a spin based on an advantage only you have instead of copying it one-to-one. ([2:10](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=130s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Teach inner-onion specialist topics but package titles and thumbnails for the outer layer of your niche's 'onion' to unlock a larger addressable audience. ([0:30](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=30s))

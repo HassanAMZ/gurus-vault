@@ -12,6 +12,9 @@ Split tests, iteration and feedback loops · [Ed Lawrence (Film Booth)](../../ca
 
 ## Latest
 
+- 2026-11-15 · **Steven Baterina** · When a posted video stays flat, change its title and thumbnail instead of writing it off, even weeks after launch. ([0:05](../../videos/steven-baterina/g6CyiKQjI6E.md) [▶](https://www.youtube.com/watch?v=g6CyiKQjI6E&t=5s))
+- 2026-11-05 · **Steven Baterina** · If a flat video is still getting impressions, replace its cluttered packaging with one or two focal points, a curiosity-building power word, and cues showing the audience and desired result. ([16:20](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=980s))
+- 2026-10-03 · **Steven Baterina** · On channels under about 10,000, launch with your most confident packaging instead of relying on A/B tests. Check after 24 to 48 hours and change the thumbnail if click-through is under roughly 6 to 7 percent or views trail your average. ([25:13](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=1513s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · Do not measure creative teams on hit rate; look at what it costs to produce winners at scale and how repeatable they are. ([1:24:45](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5085s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · Once an angle works, put more energy into remaking it with different people, settings, speeds and formats than into hunting for new angles; use other angles on your site and in email. ([7:34](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=454s))
 - 2024-12-06 · **Barry Hott (Hott Growth)** · Prioritize a compelling story over trying to predict which small visual detail will make an ad work before launch. ([25:08](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=1508s))

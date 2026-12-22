@@ -10,6 +10,8 @@ KPIs, dashboards, tracking, attribution and benchmarks · [Ed Lawrence (Film Boo
 
 ## Latest
 
+- 2026-09-05 · **Steven Baterina** · Size your addressable audience and compare your views against it before excusing low numbers as a high-quality audience. ([6:23](../../videos/steven-baterina/r8xsB9VCzAY.md) [▶](https://www.youtube.com/watch?v=r8xsB9VCzAY&t=383s))
+- 2025-11-10 · **Steven Baterina** · Judge a business channel by cash collected rather than views or subscriber count. ([2:28](../../videos/steven-baterina/nR7i0QTaEQk.md) [▶](https://www.youtube.com/watch?v=nR7i0QTaEQk&t=148s))
 - 2025-01-27 · **Barry Hott (Hott Growth)** · When optimizing for purchases, use add-to-carts and initiated checkouts as early guides, especially for colder audiences. Discount add-to-cart if it is the first button on your landing page. ([1:52:50](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6770s))
 - 2025-01-27 · **Barry Hott (Hott Growth)** · Define your existing customer and engaged audiences, then use the audience segments breakdown to see how each campaign splits budget between cold and warm people. ([1:49:20](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6560s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · Install the Meta pixel before running website lead or sales campaigns, and fall back on the traffic objective only when you cannot track the outcome, such as on third-party ticket sites. ([18:05](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=1085s))

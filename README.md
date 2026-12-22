@@ -1,8 +1,8 @@
 # Gurus Vault
 
-**Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 34 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
+**Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 35 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
 
-Notes on 2,189 public videos, 235 subjects and 3,411 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
+Notes on 2,209 public videos, 235 subjects and 3,423 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
 
 [gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 
@@ -59,7 +59,7 @@ A model already knows what famous people roughly say. It can't tell you where th
 **Business and sales:** Alex Hormozi, Leila Hormozi, Alex Beck, Ulrik Lehrskov-Schmidt, Elena Verna, Georgiana Laudi, Jacco van der Kooij, Ben Murray
 **Copy and email:** Joanna Wiebe, Josh Braun, Harry Dry, Peep Laja, Neville Medhora, Kyley Cheever
 **Ads:** Thisura Chandrarathna, Barry Hott, Jon Loomer, Ben Heath, Josh Steinberg, Graydon Ursel
-**Content:** Caleb Ralston, Ed Lawrence, Ava
+**Content:** Caleb Ralston, Ed Lawrence, Steven Baterina, Ava
 **Design:** Refactoring UI, Vitaly Friedman, Michal Malewicz, Talia Wolf, Jen Simmons
 **Search:** Kevin Indig, Lily Ray, Mike King, Aleyda Solis, Glenn Gabe, Neil Patel and Eric Siu
 **AI engineering:** Theo Browne, Lauren Tan, AI Engineer talks

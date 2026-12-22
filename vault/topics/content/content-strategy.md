@@ -12,8 +12,14 @@ What to publish, how often, formats, repurposing and content planning · [Ed Law
 
 ## Latest
 
-- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Stock your profile with recent before-and-afters, treatment demonstrations, testimonials and videos showing the team's personality, instead of stock photos and graphics. ([4:53](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=293s))
-- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Do the opposite of the scammer's playbook: share real case studies, examples and how-to guides before asking for money, not just the end benefits. ([8:03](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=483s))
+- 2026-11-14 · **Steven Baterina** · Build middle-of-funnel videos around the specific questions your ideal customer types into YouTube, and judge them on long-term search views rather than launch performance. ([0:18](../../videos/steven-baterina/ZLaJdmajOPE.md) [▶](https://www.youtube.com/watch?v=ZLaJdmajOPE&t=18s))
+- 2026-11-14 · **Steven Baterina** · Make top-of-funnel videos on broad topics, written for a cold audience that has never heard of you. ([0:06](../../videos/steven-baterina/ZLaJdmajOPE.md) [▶](https://www.youtube.com/watch?v=ZLaJdmajOPE&t=6s))
+- 2026-11-05 · **Steven Baterina** · Create a long free course covering your service from start to finish, including common questions and objections, and point your other videos to it. ([5:46](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=346s))
+- 2026-11-05 · **Steven Baterina** · Give each video a funnel job: broad topics or challenges to reach cold viewers, question-led videos to build trust, and case studies or client interviews to convert. ([3:10](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=190s))
+- 2026-10-23 · **Steven Baterina** · Make one long free course that teaches your subject from start to finish, then direct your other YouTube traffic to it. ([1:11](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=71s))
+- 2026-10-16 · **Steven Baterina** · Plan a mix of broad discovery videos, problem-specific how-to videos and case studies instead of making only bottom-of-funnel content. ([8:21](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=501s))
+- 2026-10-16 · **Steven Baterina** · Build evergreen videos around a painful, active and very specific problem that your offer helps solve. ([4:54](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=294s))
+- 2026-10-11 · **Steven Baterina** · Publish a long A-to-Z free course within the first month and funnel your other videos to it, including through end cards. ([40:40](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=2440s))
 
 ## December 2026 update
 

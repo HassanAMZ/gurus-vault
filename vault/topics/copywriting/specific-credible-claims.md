@@ -10,6 +10,7 @@ Support concrete promises with numbers, results, and evidence. · [Harry Dry (Ma
 
 ## Latest
 
+- 2026-11-05 · **Steven Baterina** · Put a credential, result or experience in the title that competitors cannot truthfully claim. ([21:06](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=1266s))
 - 2018-10-29 · **Neville Medhora (Copywriting Course)** · Give big numbers their context, including the time period and whether a sales figure is revenue or profit. The satire shows how leaving this out misleads buyers. ([6:28](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=388s))
 - 2018-10-29 · **Neville Medhora (Copywriting Course)** · Be wary of vague motivational quotes and business-sounding advice. Explain specifically how the result is achieved and the work it takes. ([5:14](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=314s))
 - 2018-01-14 · **Neville Medhora (Copywriting Course)** · Turn a technical feature into a real-life outcome: replace talk of server stability under load with a promise that the site stays up even at 300,000 visits per hour from a CNN feature. ([3:07](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=187s))
