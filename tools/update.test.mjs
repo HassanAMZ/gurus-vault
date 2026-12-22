@@ -4,7 +4,13 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { validate, latest, quoteError } from "./update.mjs";
+import { lookback, validate, latest, quoteError } from "./update.mjs";
+
+test("weekly retry window spans month and year boundaries", () => {
+  assert.equal(lookback("20270105"), "20261222");
+  assert.equal(lookback("20240314"), "20240229");
+  assert.equal(lookback(""), "");
+});
 
 const lines = [{ t: 5, text: "a useful phrase " + "one two three four five six seven eight nine ten ".repeat(100) }];
 const good = { t: 5, lesson: "Test the idea.", why: "It limits risk." };
@@ -70,7 +76,7 @@ test("offline update skips a failure, remembers empty videos and never duplicate
     "yt-dlp",
     `#!/usr/bin/env node
 const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11);
-if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape"])console.log(JSON.stringify({id}));
+if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape"])console.log(JSON.stringify({id,view_count:id.charCodeAt(0)}));
 else if(a.includes("--write-subs")){
  if(id.startsWith("a"))process.exit(1);
  fs.writeFileSync("track.en.json3",JSON.stringify({events:[{tStartMs:5000,segs:[{utf8:id+" text ".repeat(100)}]}]}));
@@ -90,10 +96,21 @@ console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,
       encoding: "utf8",
     });
   assert.match(run("update", "--dry-run"), /sam 3/);
+  assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ccccccccccc .*bbbbbbbbbbb/);
   assert.ok(!fs.existsSync(path.join(cwd, "calls")));
   assert.match(run("update"), /sam 1 added/);
   assert.match(run("update"), /sam 0 added/);
   assert.equal(read("calls"), "xx");
+  assert.match(run("update", "--backfill", "3", "--dry-run"), /sam 1 aaaaaaaaaaa/);
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs");
+if(process.argv.includes("--flat-playlist"))console.log('{"id":"ddddddddddd","view_count":10}\\n{"id":"eeeeeeeeeee","view_count":9}');
+else {fs.appendFileSync(${JSON.stringify(path.join(cwd, "attempts"))},"x"); console.error("HTTP 429"); process.exit(1)}`,
+  );
+  assert.match(run("update", "--backfill", "2"), /rate limited/);
+  assert.equal(read("attempts"), "x");
   assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 1);
   assert.ok(!read("vault/videos/sam/ccccccccccc.md").includes("<img>"));
   assert.match(read("vault/cases/sam/ccccccccccc-1.md"), /Gym/);

@@ -11,7 +11,7 @@ const at = (...p) => path.join(vault, ...p);
 const show = (file) => { const rel = path.relative(process.cwd(), file); return rel.startsWith("..") ? file : rel; };
 
 const USAGE = `usage:
-  node gurus.mjs update [--expert slug] [--limit N] [--dry-run]
+  node gurus.mjs update [--expert slug] [--limit N | --backfill N] [--dry-run]
   node gurus.mjs doctor
   node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10]
   node gurus.mjs seats "<question>" [--limit 7]   experts who talk most about a subject
