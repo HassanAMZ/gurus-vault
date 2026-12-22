@@ -73,6 +73,10 @@
         "EjEYTRD-W-M",
         "VfRE0ah3NxE",
         "hlI6xGfBjkQ"
+      ],
+      "shared": [
+        "Steve Schoger",
+        "Adam Wathan"
       ]
     },
     {
@@ -179,10 +183,15 @@
       "name": "Ulrik Lehrskov-Schmidt",
       "team": "business",
       "role": "SaaS pricing and packaging: customer segmentation, value metrics, pricing models, terms, renewals and expansion",
-      "channels": [],
+      "channels": [
+        "@SaaSPricing"
+      ],
       "videos": [
         "enTrSlo50zg",
         "McFoQctTXUQ"
+      ],
+      "shared": [
+        "Ulrik"
       ]
     },
     {
@@ -201,10 +210,16 @@
       "name": "Georgiana Laudi",
       "team": "business",
       "role": "Customer-led SaaS growth: customer research, value milestones, onboarding and conversion (shared framework with Claire Suellentrop)",
-      "channels": [],
+      "channels": [
+        "@forgetthefunnel"
+      ],
       "videos": [
         "0FgZ1VVxEBo",
         "Oz27Ui_ClDo"
+      ],
+      "shared": [
+        "Gia",
+        "Georgiana"
       ]
     },
     {
@@ -212,10 +227,15 @@
       "name": "Jacco van der Kooij",
       "team": "business",
       "role": "Recurring-revenue architecture: Bowtie, acquisition, onboarding, retention, expansion, conversion rates and velocity",
-      "channels": [],
+      "channels": [
+        "@WinningByDesign"
+      ],
       "videos": [
         "XCRtEVsTXsc",
         "Cb3k2xUzIBc"
+      ],
+      "shared": [
+        "Jacco"
       ]
     },
     {
@@ -223,7 +243,9 @@
       "name": "Ben Murray",
       "team": "business",
       "role": "SaaS economics and financial models: gross margin, CAC payback, retention, recurring revenue and forecasts",
-      "channels": [],
+      "channels": [
+        "@TheSaaSCFO"
+      ],
       "videos": [
         "y-eCFIVTMhM",
         "leixcaJqCRM"
@@ -244,7 +266,9 @@
       "name": "Mike King",
       "team": "search",
       "role": "Technical retrieval and agents: crawlability, query fan-out, retrieval, RAG and AI-search architecture",
-      "channels": [],
+      "channels": [
+        "@ipullrank"
+      ],
       "since": "2025-11-11",
       "videos": [
         "FBZ6Z0VsoXQ",
@@ -259,7 +283,9 @@
       "name": "Kevin Indig",
       "team": "search",
       "role": "Citation research and measurement: source selection, cross-engine studies, user behaviour and business outcomes",
-      "channels": [],
+      "channels": [
+        "@growth-memo"
+      ],
       "since": "2025-11-11",
       "videos": [
         "eMlXnMFMDcU",
@@ -274,7 +300,10 @@
       "name": "Aleyda Solis",
       "team": "search",
       "role": "Content strategy for AI answers: audience and prompt research, extractable content, authority and small-team workflows",
-      "channels": [],
+      "channels": [
+        "@CrawlingMondaysbyAleyda",
+        "@AleydaSolis"
+      ],
       "since": "2025-11-11",
       "videos": [
         "NFYAwIYV1Ao",
@@ -289,7 +318,9 @@
       "name": "Lily Ray",
       "team": "search",
       "role": "Google AI Overviews quality: reputation, E-E-A-T, algorithm dependencies and GEO-spam testing",
-      "channels": [],
+      "channels": [
+        "@lilyray"
+      ],
       "since": "2025-11-11",
       "videos": [
         "L5n5Gkg-QzM",
@@ -304,7 +335,9 @@
       "name": "Glenn Gabe",
       "team": "search",
       "role": "JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour",
-      "channels": [],
+      "channels": [
+        "@GlennGabe"
+      ],
       "since": "2025-11-11",
       "videos": [
         "HtFyE5C_A8c",
@@ -319,7 +352,10 @@
       "name": "Neil Patel and Eric Siu",
       "team": "search",
       "role": "AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue",
-      "channels": [],
+      "channels": [
+        "@neilpatel",
+        "@LevelingUpOfficial"
+      ],
       "since": "2025-11-11",
       "videos": [
         "y67yweh1GuQ",
@@ -327,6 +363,10 @@
         "Kj-tdb7w14U",
         "7qOP30htmNY",
         "c-vLAGKdi9k"
+      ],
+      "shared": [
+        "Neil Patel",
+        "Eric Siu"
       ]
     },
     {
@@ -345,7 +385,10 @@
       "name": "Lauren Tan (@poteto)",
       "team": "ai",
       "role": "Coding agents, behavior tests, domain models and verification across screens. Written sources in pstack and the Atlas example.",
-      "channels": []
+      "channels": [
+        "@laurentanpoteto",
+        "@potetotes"
+      ]
     },
     {
       "slug": "ai-engineer",
@@ -366,7 +409,9 @@
       "name": "Ben Heath (Heath Media)",
       "team": "paid",
       "role": "Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure",
-      "channels": [],
+      "channels": [
+        "@BenHeath"
+      ],
       "videos": [
         "XLagiyzYYpE",
         "ffT_eqy7CUc",
@@ -390,7 +435,9 @@
       "name": "Jon Loomer",
       "team": "paid",
       "role": "Meta ads tested with his own money: creative diversity and testing, lead quality over cost per lead, objectives and performance goals, small budgets, attribution, social proof",
-      "channels": [],
+      "channels": [
+        "@JonLoomer"
+      ],
       "videos": [
         "hOCXyTee_S4",
         "3_em_S9e780",
@@ -414,7 +461,9 @@
       "name": "Barry Hott (Hott Growth)",
       "team": "paid",
       "role": "Meta ads creative and testing: native 'ugly' ads, judging creative beyond hit rate, landing page tests on Meta, clicks that do not convert",
-      "channels": [],
+      "channels": [
+        "@BarryHott"
+      ],
       "videos": [
         "s4mLWmECoKI",
         "Hh4zkUdRVzg",
@@ -430,7 +479,9 @@
       "name": "Graydon Ursel (Forever Booked)",
       "team": "paid",
       "role": "Meta ads for med spas: med spa offers, lead follow-up speed, booking leads into consults, what med spa owners have been sold",
-      "channels": [],
+      "channels": [
+        "@graydonursel"
+      ],
       "videos": [
         "7kWx3RP62R4",
         "FIdumxFBs84",
@@ -451,7 +502,9 @@
       "name": "Josh Steinberg (WellnessLeads)",
       "team": "paid",
       "role": "Meta ads for med spas and wellness clinics: lead quality, leads to booked appointments, why med spa ads lose money, ad rules for health treatments",
-      "channels": [],
+      "channels": [
+        "@wellnessleads"
+      ],
       "videos": [
         "39khv4jbrK0",
         "jtIWPz-qw6M",
@@ -472,7 +525,9 @@
       "name": "Joanna Wiebe (Copyhackers)",
       "team": "copy",
       "role": "Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells",
-      "channels": [],
+      "channels": [
+        "@joanna-wiebe"
+      ],
       "videos": [
         "rS-yUz9I8qE",
         "5gPWZ5-w_yw",
@@ -495,7 +550,9 @@
       "name": "Neville Medhora (Copywriting Course)",
       "team": "copy",
       "role": "Plain, simple copy for small businesses: write like you talk, common copy fixes, short and long emails with results, headlines, social proof, website and sales page teardowns",
-      "channels": [],
+      "channels": [
+        "@kopywriting"
+      ],
       "videos": [
         "rKiFz0jeaM0",
         "pB8mKEfoqXY",
@@ -510,6 +567,9 @@
         "A9nVpDSP00M",
         "4oJ-Cbm-wGM",
         "oCrPS-g8kmQ"
+      ],
+      "shared": [
+        "Neville"
       ]
     },
     {
@@ -517,7 +577,9 @@
       "name": "Harry Dry (Marketing Examples)",
       "team": "copy",
       "role": "Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages",
-      "channels": [],
+      "channels": [
+        "@MarketingExamples"
+      ],
       "videos": [
         "TUMjnmfsPeM",
         "OkehiNcC5zw",
@@ -534,7 +596,9 @@
       "name": "Josh Braun",
       "team": "copy",
       "role": "B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages",
-      "channels": [],
+      "channels": [
+        "@joshbraunsales"
+      ],
       "videos": [
         "nih-QUoidBM",
         "9s-8XtRQEg8",
@@ -553,7 +617,10 @@
       "name": "Peep Laja (Wynter)",
       "team": "copy",
       "role": "B2B website messaging tested with real target buyers: clarity, relevance, homepage and landing page copy, differentiation, message testing results",
-      "channels": [],
+      "channels": [
+        "@peeplaja",
+        "@Wynterio"
+      ],
       "videos": [
         "QfDfhxRY2Xg",
         "bjHx7Ngnhj8",
@@ -567,6 +634,9 @@
         "UHoEHYGxHto",
         "adHTIuEFR8g",
         "I1X6kjptwWM"
+      ],
+      "shared": [
+        "Peep"
       ]
     },
     {
@@ -574,7 +644,9 @@
       "name": "Kyley Cheever (@kyleycheever)",
       "team": "copy",
       "role": "B2B cold email teardowns and rewrites: internal-style subject lines, non-intro hooks, 4-sentence phone-screen copy, top-5-reasons sequence distribution (3+1+1), read-aloud anti-AI polish, easy-yes CTAs. Primary sources in kyley-cheever/sources.md.",
-      "channels": []
+      "channels": [
+        "@kyleycheever"
+      ]
     }
   ]
 }
