@@ -195,6 +195,18 @@ fs.rmSync(dist, { recursive: true, force: true });
 fs.mkdirSync(dist, { recursive: true });
 fs.cpSync(path.join(here, "public"), dist, { recursive: true });
 fs.writeFileSync(path.join(dist, "index.html"), html);
+// The same facts as the page, in plain text for AI assistants.
+fs.writeFileSync(path.join(dist, "llms.txt"), [
+  "# Gurus Vault", "", `> ${description}`, "",
+  "A free, open-source plugin for Claude Code and Codex, made by [Crisper](https://crisper.io). The people named here have not reviewed or endorsed it and have no link to it. The notes are AI-written summaries of their public videos and can be wrong, so each point links to its moment in the video.", "",
+  "## Set it up", "", "Paste this into Claude Code, Codex or another coding agent:", "", `    ${SETUP}`, "",
+  "Or in a terminal, for Claude Code:", "", "    claude plugin marketplace add HassanAMZ/gurus-vault && claude plugin install gurus@gurus-vault", "",
+  "For Codex:", "", "    codex plugin marketplace add HassanAMZ/gurus-vault && codex plugin add gurus@gurus-vault", "",
+  "## Skills", "", ...skills.map((k) => `- \`/gurus:${k.name}\`: ${k.use}`), "",
+  "## Experts", "", ...FIELDS.map(([key, label]) => [label, experts.filter((e) => e.field === key || e.team === key).map((e) => e.name)]).filter(([, names]) => names.length).map(([label, names]) => `- ${label}: ${names.join(", ")}`), "",
+  "## Questions", "", ...faq.flatMap((f) => [`**${fill(f.q)}**`, strip(fill(f.a)), ""]),
+  "## Links", "", `- [Page](${SITE}/)`, `- [Repo](${REPO}): every note, by expert and by subject`, `- [All experts and subjects](${REPO}/blob/main/vault/README.md)`, "",
+].join("\n"));
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc></url></urlset>\n`);
 const search = buildSearch(path.join(dist, "search"));

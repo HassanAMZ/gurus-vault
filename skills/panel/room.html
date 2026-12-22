@@ -47,7 +47,7 @@
 
 /* The table, seen from above, and the pieces round it. */
 .gv-table { grid-area: table; position: relative; aspect-ratio: 1 / .95; }
-.gv-felt { position: absolute; inset: 31% 26% 28%; border-radius: 999px; background: var(--gv-blue); box-shadow: inset 0 0 0 .55rem rgba(255,255,255,.09), 0 1.6rem 2.5rem -1.2rem rgba(0,0,0,.7); display: grid; place-items: center; text-align: center; padding: .5rem 1rem; }
+.gv-felt { position: absolute; inset: 31% 29% 28%; border-radius: 999px; background: var(--gv-blue); box-shadow: inset 0 0 0 .55rem rgba(255,255,255,.09), 0 1.6rem 2.5rem -1.2rem rgba(0,0,0,.7); display: grid; place-items: center; text-align: center; padding: .5rem 1rem; }
 .gv-mid b { display: block; font-size: clamp(1.25rem, 4.6cqw, 2rem); line-height: 1; font-weight: 500; letter-spacing: -.04em; }
 .gv-tally { display: flex; flex-wrap: wrap; gap: .3rem .55rem; justify-content: center; margin-top: .5rem; font-size: .875rem; font-weight: 500; font-variant-numeric: tabular-nums; }
 .gv-tally span { display: inline-flex; align-items: center; gap: .3rem; }
@@ -258,7 +258,7 @@
     var seatEls = {}, pos = {};
     seats.forEach(function (s, i) {
       var a = (-90 + (360 / seats.length) * i) * Math.PI / 180, slug = str(s.slug);
-      pos[slug] = { x: 50 + 36 * Math.cos(a), y: 47 + 37 * Math.sin(a) };
+      pos[slug] = { x: 50 + 38 * Math.cos(a), y: 47 + 37 * Math.sin(a) };
       var first = -1;
       steps.forEach(function (st, n) { if (first < 0 && st.turn && str(st.turn.seat) === slug) first = n; });
       var el = h("button", { type: "button", class: "gv-seat", style: "left:" + pos[slug].x.toFixed(2) + "%;top:" + pos[slug].y.toFixed(2) + "%", "aria-label": seatOf[slug].name + ": go to their turn", on: { click: function () { if (first > 0) { stop(); go(first); } } } },
