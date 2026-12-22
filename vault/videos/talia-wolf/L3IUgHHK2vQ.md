@@ -1,0 +1,59 @@
+---
+guru: talia-wolf
+id: L3IUgHHK2vQ
+title: "How To Boost Social Media Conversions Using The Power of Emotions"
+date: 20200614
+kind: video
+format: teaching
+value: high
+channel: @TaliaWolf
+duration: 53:10
+url: https://www.youtube.com/watch?v=L3IUgHHK2vQ
+transcript: youtube-captions
+tags: [customer-research, b2b, positioning, emotional-targeting, segmentation, objections, activation, landing-pages, copywriting, visuals, social-media, creative, context, surveys, social-ads, messaging, outcomes, storytelling, audience, customer-focus, conversion, images, color, testing, social-proof, testimonials, video, budget, campaign-audits, optimization, retention, email, pricing-pages, saas, affinity, online-courses]
+---
+
+# How To Boost Social Media Conversions Using The Power of Emotions
+
+[Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · video · 20200614 · 53:10 · [watch](https://www.youtube.com/watch?v=L3IUgHHK2vQ)
+
+Talia shows how to improve social media conversions by focusing on customers’ emotional goals rather than leading with product features or discounts. Her four practical levers are emotional outcomes, customer-centered stories, images that express the desired feeling, and social proof that answers buying concerns. She illustrates these with brand ads and a landing-page case study, then recommends auditing existing campaigns before creating new ones.
+
+## Lessons
+
+- [11:03](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=663s) For B2B as well as B2C, identify how buyers want to feel or be perceived after using the product (*Emotional Targeting*). Why: She argues that goals such as recognition, belonging and confidence drive purchases, while buyers use rational explanations to justify them. #customer-research #b2b #positioning
+- [15:12](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=912s) Build customer understanding around the problems that trigger a search for help, not just demographics and device data (*Emotional Targeting*). Why: Age, income, location and browser information do not explain the underlying challenge customers want resolved. #customer-research #emotional-targeting #segmentation
+- [17:14](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1034s) Research both the outcome customers desire and the anxiety that could prevent them from adopting the product (*Emotional Targeting*). Why: The infographic tool’s prospects wanted professional recognition but also feared that creating polished work would require design skills. #customer-research #objections #activation
+- [18:17](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1097s) Pair an outcome-focused headline with a concrete effort or time reassurance and a preview of the finished result (*Emotional Targeting*). Why: The infographic page promised impressive work in under 10 minutes and showed the output; the broader redesign increased registrations and product creation. #landing-pages #copywriting #visuals #activation
+- [21:25](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1285s) Adapt an emotional message to the situation people are in on each traffic source. Why: Nike’s Facebook video used the experience of wasting time scrolling to make going for a run immediately relevant. #social-media #creative #context
+- [22:29](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1349s) Survey customers about pre-purchase concerns, then turn their actual questions into social ads. Why: The period-underwear brand addressed uncertainties about materials, hygiene and usage instead of leaving those objections unanswered. #surveys #objections #social-ads
+- [30:22](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1822s) Audit ads and organic posts for one clear promise about the customer's life after purchase. Why: She contrasts selling task completion with selling less mental clutter, lower stress or recognition from colleagues. #messaging #social-media #outcomes
+- [34:00](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2040s) Choose stories whose circumstances and struggles closely resemble those of the intended audience. Why: She says recognizable personal experiences create stronger emotional engagement and recall than isolated statistics or product facts. #storytelling #audience #copywriting
+- [34:32](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2072s) Make the customer the central character and position the company as the guide that helps them succeed. Why: Her story structure has an ordinary person face a challenge and receive guidance, rather than having the mentor solve everything for them. #storytelling #positioning #customer-focus
+- [39:44](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2384s) Do not reject long social ad copy solely because of its length; give readers a compelling story. Why: She reports that her longer Facebook ads repeatedly performed better, including one comparison with almost 200% more conversions. #copywriting #social-ads #conversion
+- [41:14](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2474s) Choose images and colors that express the intended emotional outcome, not merely attract attention (*Emotional Targeting*). Why: She explains that visuals influence both whether people notice an ad and how they feel about its promise. #images #color #creative
+- [44:21](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2661s) Test several visual interpretations of the customer outcome, informed by interviews or surveys. Why: She recommends exploring different images with the team, then grounding those choices in the value customers say they want. #testing #images #customer-research
+- [45:54](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2754s) Select testimonials that resolve a specific objection rather than merely praise the product. Why: A customer's account of receiving help at 2 a.m. is more convincing evidence of support availability than a company making the claim itself. #social-proof #objections #testimonials
+- [46:56](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2816s) Use genuine customer videos recorded on phones when polished production is unaffordable. Why: She highlights a challenge participant’s simple phone video as an authentic testimonial and says expensive branded video is unnecessary. #video #testimonials #budget
+- [49:01](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2941s) Start by auditing live campaigns for emotional outcomes, customer stories, aligned visuals and usable social proof. Why: She says these four changes can improve work already running without first creating an entirely new campaign. #campaign-audits #social-ads #optimization
+- [50:03](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=3003s) Carry the emotional promise into emails, pricing pages and ongoing communication, not just acquisition ads (*Emotional Targeting*). Why: She argues that continuing to deliver the feeling customers value strengthens their connection and gives them a reason to stay. #retention #email #pricing-pages
+
+## Cases
+
+- [16:13](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=973s) **Infographic and presentation SaaS**: The landing page emphasized features and a product tutorial, while the company wanted more registrations and more active creation. → Her team reframed the page around producing impressive work, reassured visitors they could create it in under 10 minutes, and showed finished results. She reports 24% more registrations and 76% more presentation and infographic creation for that variation; a separate magician-themed variation increased revenue by 74%. #saas #landing-pages #emotional-targeting #activation
+- [21:25](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1285s) **Nike sportswear**: A Facebook ad needed to connect with people in a distracting, repetitive feed. → She highlights a video that compresses familiar feed content and redirects the saved time toward a run. The message centers on the viewer’s experience rather than shoes, features or prices. #social-ads #video #context
+- [22:29](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1349s) **Thinx period underwear**: Potential customers had questions about skin sensitivity, hygiene, product use and replacement timing. → She praises the brand for surveying customers and using ads to answer their concerns directly, with visuals that make the unfamiliar product feel more comfortable. #surveys #objections #social-ads
+- [24:32](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1472s) **Shopify e-commerce platform**: Selling store-building functionality alone would miss the personal aspirations behind starting a business. → She highlights an ad built around greater freedom and life possibilities, with imagery supporting that promise rather than showing a storefront interface. #saas #positioning #images
+- [25:34](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1534s) **Lego construction toys**: Product descriptions alone do not capture why parents want to buy creative toys for their children. → She highlights ads that connect building with confidence, pride, creativity and future possibilities. Both the older print campaign and newer video make the child’s development more important than the particular model being assembled. #emotional-targeting #storytelling #images
+- [29:18](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1758s) **Duolingo language-learning app**: A language-course ad needed an emotional connection that would encourage people to click. → She praises the High Valyrian course promotion for drawing on shared enthusiasm for Game of Thrones, using familiar references to create affinity. #social-ads #affinity #messaging
+- [31:52](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=1912s) **Self-confidence online course**: Prospective students were struggling with self-doubt and holding themselves back. → She highlights a direct-to-camera ad that opens with the desired personal change and includes grateful customer footage, rather than leading with price, curriculum or enrollment steps. #online-courses #video #testimonials
+- [37:05](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2225s) **At-home fitness program for parents**: Parents with several children struggle to fit conventional gym workouts into daily life. → She highlights an ad describing short home workouts that can include children, paired with a realistic family photo. The situation makes the offer recognizable to the intended audience. #storytelling #audience #images
+- [38:06](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2286s) **GetUplift emotional marketing training**: An ad for an emotional-marketing masterclass needed to make emotion-driven behavior relatable. → She used her own prolonged attempt to buy theatre tickets as a story illustrating irrational decisions. She reports that the ad was successful and uses it to challenge the assumption that effective social ads must be short. #storytelling #copywriting #social-ads
+- [43:19](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2599s) **Slack workplace messaging SaaS**: A product screenshot would not directly communicate the feeling of escaping excessive meetings. → She highlights imagery that expresses relief and enjoyment when meetings stop consuming work time, rather than showing the interface. #saas #images #positioning
+- [46:56](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2816s) **BBX fitness challenge program**: Prospective participants needed evidence that the challenge attracted others and produced meaningful change. → She highlights an ad combining a claim of over 11,000 participants with a participant’s phone-recorded account of the program’s impact. #social-proof #video #testimonials
+
+## Quotes
+
+- [34:32](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2072s) "you are not the hero of the story your customer is"
+- [40:14](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=2414s) "people do read you just have to give them a reason to"
+- [52:08](https://www.youtube.com/watch?v=L3IUgHHK2vQ&t=3128s) "emotion doesn't only make you buy one time it keeps you coming back"

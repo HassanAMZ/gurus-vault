@@ -1,0 +1,60 @@
+---
+guru: alex-hormozi
+id: oUmxbNB6BH0
+title: "Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money"
+date: 20261129
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 20:45
+url: https://www.youtube.com/watch?v=oUmxbNB6BH0
+transcript: youtube-captions
+tags: [constraints, scaling, prioritization, founder-time, execution, delegation, time-study, productivity, ai, hiring, costs, sales, efficiency, conversion, pricing, close-rate, margins, competition, capacity, cash-flow, prepayment, retention, reactivation, offers, vsl, proof, sales-calls, profit, qualification, icp, lead-quality, diagnosis, business-model, unit-economics, growth, volume, goal-setting, thinking, strategy, iteration, home-services, quoting, decision-making, founder-mindset, advisors, b2b-sales, events]
+---
+
+# Give Me 21 Minutes and I'll Make You Disgustingly Good at Making Money
+
+[Alex Hormozi](../../cards/alex-hormozi.md) · video · 20261129 · 20:45 · [watch](https://www.youtube.com/watch?v=oUmxbNB6BH0)
+
+Hormozi condenses 500+ one-on-one consultations into a four-step scaling process. First free up the founder's time and decisions. Next, squeeze more out of the existing business through better sales, higher prices and fast cash plays. Then attack the main constraint with roughly 10x more volume, and finally apply small industry-specific tweaks. Along the way he gives a close-rate-based pricing rule, a sales playbook built on education and qualification, and a demand-versus-supply test for finding the constraint.
+
+## Lessons
+
+- [0:30](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=30s) Find the single bottleneck and relieve it, because effort spent on non-bottleneck parts adds potential but not throughput (*Theory of Constraints*). Why: A four-lane highway narrowing to one lane moves at one-lane speed no matter how many lanes you add elsewhere. #constraints #scaling #prioritization
+- [1:31](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=91s) Before attacking the business's constraint, free up the founder's two scarce resources: decision-making and time (*Deconstrain the entrepreneur*). Why: If every decision runs through an overworked founder, even a good plan can't be executed. #founder-time #execution #delegation
+- [2:02](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=122s) Use inversion to prioritize: ask what you would stop doing if you wanted to kill the business, which reveals the 1-2 activities that actually make money (*Rule of inversion (Charlie Munger)*). Why: The worst move is to stop doing what drives revenue (e.g. emails, content, ads, podcast), and inversion makes those obvious. #prioritization #founder-time
+- [3:03](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=183s) Run a one-week time study: set a 15-minute timer and log what you did in a Google Sheet each time it rings, or have AI watch your screen. Why: It shows exactly where time goes, and you'll work harder that week trying to prove you're always busy. #time-study #productivity #ai
+- [3:33](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=213s) Order of operations: eliminate non-priority tasks first, then delegate leftovers to existing staff with spare capacity (running the same process on them), and hire only as a last resort (*PEDs: Prioritization, Elimination, Delegation*). Why: Make the existing business more efficient before adding cost; most founders are fine after prioritization and elimination alone. #delegation #hiring #costs
+- [4:33](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=273s) When you do hire, consider hiring one level down so a capable person who is stuck on low-value work can take tasks off your plate (*PEDs*). Why: That person could do your work but can't because they're occupied with lower-value tasks. #hiring #delegation
+- [5:33](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=333s) Grow efficiency before spending more: improve the sales motion so more of the people you already reach buy. Why: Converting more of your current audience increases revenue at zero added cost. #sales #efficiency #conversion
+- [6:04](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=364s) Use close rate to judge price headroom: 80%+ means 2-3x, 70% means 1.5-2x, 60% means about 1.5x, 50% means about 1.25x, and around 40% is near ideal. Below 40%, fix sales before touching price (*Close-rate pricing rule of thumb*). Why: A very high close rate signals underpricing relative to demand. #pricing #close-rate #margins
+- [6:34](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=394s) If you lack supply to meet demand and close nearly everyone, raise prices even if competitors are cheaper. Why: At 80%+ close rates competitor pricing isn't hurting you, and the extra gross profit funds growth. #pricing #competition #capacity
+- [7:37](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=457s) Fast cash play #1: get existing customers to prepay for future services or bulk orders, even at a 10-20% discount (*Fast cash plays: future/present/past*). Why: If your business returns 2-3x on cash, a 10-20% discount for money now is still very profitable. #cash-flow #prepayment #retention
+- [8:07](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=487s) Fast cash play #2 and #3: reactivate past customers with a scarce offer (e.g. 5 slots) or an attraction offer, then work through every lead that never closed (*Money Models attraction offers*). Why: Offers like 'win your money back', giveaways and 'buy X get Y free' almost always work, per his experience. #reactivation #cash-flow #offers
+- [9:08](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=548s) Treat sales as education: add a video or written sales letter packed with proof of why you're better or different from competitors (*Sales = education + qualification*). Why: Education is changing behavior; more education makes people likelier to buy and at higher prices. #sales #vsl #proof
+- [9:38](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=578s) Place videos at every low-friction step (after opt-in, before the setter call, before the closer call) and enforce watching. Ask on the call whether they watched; if not, have them watch the 10-minute video then. Why: Framing it as '10 minutes saves 35 on the call' works because people want to save time. #sales #vsl #sales-calls
+- [10:38](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=638s) Sequence: lift close rate first (e.g. 35% to 60%), then raise price about 50% until close rate falls back to where it was. You get 50% more revenue on the same cost base. Why: This is how better sales efficiency can double or triple profit. #pricing #close-rate #profit
+- [11:08](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=668s) Define your ideal customer with quantitative yes/no criteria and disqualify aggressively, accepting a higher cost per lead. Why: Unqualified tire-kickers burn out the sales team and convert so poorly that more friction ends up making more money. #qualification #icp #lead-quality
+- [11:38](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=698s) Qualify with BANT (budget, authority, need, timing) plus one or two binary business-specific filters, e.g. 'must already have a Shopify store' (*BANT*). Why: Those filters pick out the customers who pay the most and stay the longest. #qualification #sales #icp
+- [12:09](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=729s) A sale happens when the right person gets the right amount of information with the right offer (*Sales equation*). Why: If all three are present, they will buy. #sales #offers
+- [12:40](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=760s) Diagnose the constraint: if leads doubled tomorrow and you could handle them, you're demand constrained. If doubling customers would break the business, you're supply constrained (*Demand vs supply constrained*). Why: You need to know which side to attack before pouring in resources. #constraints #capacity #diagnosis
+- [13:10](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=790s) If you're at capacity but lack cash to expand supply, it's a model problem; fix pricing, offer and sales to generate gross profit to reinvest. Why: Bouncing between demand and supply limits is normal in services, and only extra gross profit funds more supply. #business-model #cash-flow #pricing
+- [13:40](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=820s) For the constraint, define a clear input-output equation (money in, more money out) and design every growth play so it can produce a big win (*Don Shula frame*). Why: Coach Don Shula built every play in his playbook to be able to score a touchdown; ACQ uses this frame internally. #scaling #unit-economics #growth
+- [15:40](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=940s) Attack the constraint with volume by asking 'what would it take to do 10x more?' and planning backward from that unrealistic target (*What would it take (10x question)*). Why: Your brain solves the problems you pose, and a 24x input increase (one event a quarter to two a week) drives outsized output. #scaling #volume #goal-setting
+- [16:11](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=971s) In the AI era, invest in asking better questions rather than collecting answers. Why: How-to knowledge is commoditized and AI has the answers, so the advantage is asking the right question. #ai #thinking #strategy
+- [17:11](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1031s) After relieving one constraint, deliberately overload it to surface the next constraint quickly, then repeat the whole process (*Theory of Constraints*). Why: The constraint always moves, e.g. to salespeople or delivery capacity, once volume jumps. #constraints #scaling #iteration
+- [17:41](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1061s) Put the most education closest to the ask. In home services, show a video before arrival and hand the customer an iPad video to watch while you prepare the quote in the truck (*Industry-specific BBs (tiny hinges, big doors)*). Why: The frame matters most right before money is requested, and this friction costs nothing since they're already engaged. #sales #vsl #home-services
+- [18:11](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1091s) Never quote by email if you can quote live; build an instant-quote capability instead. Why: In-person quoting closes 3-4x more deals; a 50% close rate on emailed quotes likely means about 80% live and room to raise prices. #sales #quoting #close-rate
+- [18:42](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1122s) When stuck, write a chat-style coaching conversation with your future (about 85-year-old) self about your situation. Why: Time distance removes emotion and distills what matters, acting as a proxy for an outside advisor. #decision-making #thinking #founder-mindset
+- [19:42](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1182s) Get outside eyes with no emotional attachment, and make trade-offs like keeping an ineffective family member in a key role consciously. Why: Insiders can't see their own blind spots, and keeping that person is a legitimate choice only if you accept the growth cost. #advisors #hiring #decision-making
+
+## Cases
+
+- [14:40](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=880s) **Patient-recruitment company that enrolls participants for pharmaceutical trials**: Deals come from a small set of buyers at big pharma companies, and the founder ran only about one buyer dinner per quarter because other constraints ate his bandwidth. → First clear the founder's and the business's other constraints. Then scale the dinner strategy: announce you're flying into a city, invite every local buyer to a reserved buyers-only room, and run two a week instead of one a quarter (24x the input). #b2b-sales #events #scaling
+
+## Quotes
+
+- [4:33](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=273s) "if you have an entrepreneur who cannot execute, there is no point in giving a strategy."
+- [11:08](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=668s) "often you add more friction to make more money."
+- [17:41](https://www.youtube.com/watch?v=oUmxbNB6BH0&t=1061s) "the closer you are to asking for money is where you need the frame the most."

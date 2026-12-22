@@ -1,0 +1,58 @@
+---
+guru: alex-hormozi
+id: rhVxX5_8xUw
+title: "Business Owners, We Have a Problem"
+date: 20240709
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 34:19
+url: https://www.youtube.com/watch?v=rhVxX5_8xUw
+transcript: youtube-captions
+tags: [focus, strategy, time-management, leadership, meetings, opportunity-cost, productivity, skill-building, competition, decision-making, mindset, plateaus, marketing, agencies, experimentation, growth, hiring, sales, management, founder, content, documentation, podcast, call-recording, training, trust, reviews, youtube, quality, networking, boundaries, validation, risk, research, portfolio, persistence, product-strategy, real-estate, cpg, dtc, b2b]
+---
+
+# Business Owners, We Have a Problem
+
+[Alex Hormozi](../../cards/alex-hormozi.md) · video · 20240709 · 34:19 · [watch](https://www.youtube.com/watch?v=rhVxX5_8xUw)
+
+Hormozi argues that focus means saying no to everything except the one business you committed to. He uses his own history: running several companies at once stalled growth, and cutting back made it explode again. He covers why switching ventures resets your skill curve, how to reframe obstacles as skill gaps ("ignorance debt"), how to test opportunities with "need-to-beliefs," and why returns compound at the top of a winner-take-all market. He closes with Q&A where he tells callers which of their businesses to keep.
+
+## Lessons
+
+- [2:34](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=154s) Focus means saying no to anything outside the one thing you committed to. His company growth stalled every time he ran several businesses and resumed once he cut back to one. Why: Running 4 businesses at once went nowhere, and focusing on one made it explode. Starting Prestige stopped Gym Launch's growth. Gym Launch only grew again after he sold Allen. #focus #strategy
+- [3:05](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=185s) Focus is a matter of degree. Decide how many domains you say no to: new business deals, new friendships, networking and so on. Why: The more categories you refuse, the more focused you are. It is not a yes/no state. #focus #time-management
+- [4:38](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=278s) Don't chase a second big win before you have finished scaling the first one. Why: Founders get excited about their second million and forget to make the first. He uses this rule to turn down billion-dollar side deals. #focus #strategy
+- [5:40](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=340s) Open team meetings by asking "what have you said no to lately?" Only count no's to things people genuinely wanted (*Juicy no*). Why: Steve Jobs did this and rejected 'obvious' no's. Only meaningful sacrifices create real focus. #focus #leadership #meetings
+- [6:40](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=400s) Turn down good opportunities so you have time left for the great ones. Why: "Once-in-a-lifetime" opportunities show up about twice a year, so passing on one costs little. #focus #opportunity-cost
+- [7:10](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=430s) Output = volume × leverage. Doing high volume is what builds leverage, because reps improve quality (*Volume × Leverage*). Why: In the pottery-class story, the group graded on pot count made both the most pots and the best pots. #productivity #skill-building
+- [9:14](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=554s) Starting a new venture resets you to level one. You never accumulate the reps that would beat the hard 'level' you were stuck on. Why: Each new business is like restarting a game with a new character. You re-beat the easy levels and get stuck at the same wall. #focus #strategy
+- [9:46](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=586s) Assume a competitor who does only one thing will beat you if you split your attention across two. Why: Distraction comes from the delusion that you're good enough to beat single-focused rivals part-time. #competition #focus
+- [12:18](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=738s) Recognize that yes = reward now, pain later, and no = pain now, reward later. Label the urge to say yes as "wanting a cookie.". Why: The short-term good feeling of yes drives bad commitments, and simple labeling helps him resist. #decision-making #focus
+- [12:48](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=768s) When growth stalls and the business stops rewarding you, expect to be tempted by new ideas. Remind yourself the obstacle has to be beaten eventually anyway. Why: Switching only delays a confrontation you must have to reach the next level. #mindset #plateaus
+- [13:49](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=829s) Rephrase "X doesn't work" (ad agencies, TikTok) as "I don't know how to do X." That turns it into a skill gap you can fix. Why: Blame becomes something within your control. Other businesses in your space make those channels work. #mindset #marketing #agencies
+- [14:19](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=859s) When stuck, work through your best bad ideas until only good ones remain. It may take 5 failures to find the 6th that works. Why: Once you unlock a level you can repeat it every time. That's why his team now scales companies from $1M to $100M faster. #experimentation #growth
+- [14:51](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=891s) Don't promote your best closer to sales manager. Hire a sales director who loves people, understands sales, is organized, and enjoys 1:1s and training. Why: He went 0 for 2: the top closer hated managing, and a pure process guy was mediocre. The third hire, a people-person who trained reps, raised team performance. #hiring #sales #management
+- [16:23](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=983s) Treat the founder's not knowing what growth requires as a debt you must pay off before moving on. Each stage is a toll booth (*Ignorance debt*). Why: Every miss-hire cycle cost close rates and cash flow. The next toll usually costs more. #mindset #growth #founder
+- [17:25](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1045s) Document your journey (e.g., a podcast) for yourself rather than the audience. Ignore low download counts and mine the archive later to recognize repeating patterns. Why: His podcast started at ~200 downloads per episode. Archives let him replay the playbook. His biggest regret is not documenting earlier. #content #documentation #podcast
+- [18:57](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1137s) Record sales calls, especially when a rep feels 'on fire'. Build a playlist of the best calls and study pauses, question phrasing and tonality. Why: He regrets having zero recordings of his 4,000 in-person closes. Being on fire is a different, more effective way of doing things, and you can copy it. #sales #call-recording #training
+- [19:59](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1199s) Expect most returns to come at the end of the skill curve. Moving from top 10% to top 5% pays more than everything before it. Why: Markets are winner-take-all. The top Amazon book outsells the bottom 5.9M, and buyers pick the 2,000-review product over the 200-review one. #competition #trust #reviews
+- [21:30](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1290s) Small quality gains at the top produce outsized results. A video 10% better can get 5x views, and 20% better can get 50x. Why: This is his current experience with content. Those incremental gains only come from staying on one thing. #content #youtube #quality
+- [23:02](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1382s) Decline networking and 'synergy' calls that won't change your growth plan. Offer one fixed slot on your terms and let the person walk if they won't take it. Why: People reach out because of your success, so protecting it keeps doors open. Joe Rogan's past no's make people answer his calls now. #networking #focus #boundaries
+- [25:36](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1536s) Judge a big new deal by whether it lowers the chance your current, higher-probability plan succeeds. Do this even if the deal's risk-adjusted value looks huge. Why: He declined a billion-plus deal because it would pull his time away from Acquisition.com's more certain path. #opportunity-cost #strategy
+- [26:06](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1566s) List the 'need-to-beliefs' a venture requires (assumptions that must prove true). Use them to score how confident you are in any new action (*Need-to-beliefs*). Why: Acquisition.com had to prove business-owner content spreads and that giving away secrets increases deal demand. Both are now paid down, and a new venture would restart that risk. #validation #strategy #risk
+- [27:38](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1658s) Before chasing a new opportunity, talk to people who have been in that game 5+ years. They will list the problems you can't see. Why: A new opportunity is full of unknown unknowns, while your current business's problems are already known. #validation #research
+- [28:08](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1688s) To choose among businesses, keep the one that makes money with the least time and attention. Then put all your time into it. Why: This follows Drew Houston: focus means cutting things you love and could make work. #focus #portfolio
+- [31:51](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1911s) Stay with the business where you've already paid the ignorance tax. Assume any business can reach $1B if you stick with it. Why: Founders jump ship right as their skills turn the corner. Either choice works if you stick with it, and neither works if you split. #persistence #focus
+- [32:52](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1972s) When choosing between product lines, ask 'which problem would you rather have?' Play out each business to its end state (*Which problem would you rather have*). Why: Each path has different core problems, such as DTC marketing versus B2B price-matching and invoices. You can't win at both. #product-strategy #focus
+
+## Cases
+
+- [27:38](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1658s) **Owner of a construction company and a house-flipping business, about to build three houses**: Doesn't know which of several working businesses to focus on. → Pick the one that makes money with the least time (real estate) and imagine what it would do with all of your time. Cut the rest. #focus #real-estate #portfolio
+- [28:41](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1721s) **Premium canned-cocktail brand run by a high-end penthouse flipper/interior designer**: Burning money: the cans were too expensive with no brand, travel buyers wouldn't buy and passengers didn't care. Her real income came from flipping. → Drop the cocktails, because real estate is extremely scalable: you just add doors. If income falls short, fix the model with a bigger construction arm and bigger deals, since capital appears for good deals. #focus #real-estate #cpg
+- [32:52](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=1972s) **Company selling a $53 direct-to-consumer product plus B2B machines (~$20,000 orders)**: Unsure whether to pick one product group to scale. The B2B side is price-matched against competitors and involves buyers and invoices. → Choose the DTC-on-website business they prefer and that made their money. Tell inbound B2B buyers 'that's not the business we're in', because competitors are focused only on selling more of the $53 item. #product-strategy #dtc #b2b
+
+## Quotes
+
+- [2:34](https://www.youtube.com/watch?v=rhVxX5_8xUw&t=154s) "Focus just comes down to saying no to everything that is not what you said you would do"

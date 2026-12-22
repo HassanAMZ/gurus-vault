@@ -23,17 +23,17 @@ Run `node gurus.mjs add video <slug> <url> --title "..." --date YYYY-MM-DD`, the
 
 - a two or three sentence summary;
 - lessons, one line each: `- [12:34](url&t=754s) The advice. Why: the reason they give. #tag`
-- cases (optional): a real business they advised, described without personal names, as a file in `cases/<slug>/`. Copy the layout of any existing case.
+- cases (optional): a real business they advised, described without personal names, as a file in `vault/cases/<slug>/`. Copy the layout of any existing case.
 
 Then add what matters to the expert's card and to the topic pages it belongs to, each line ending with a link like the ones already there:
 
 ```
-([[videos/<slug>/<id>|12:34]] [▶](https://www.youtube.com/watch?v=<id>&t=754s))
+([12:34](../../videos/<slug>/<id>.md) [▶](https://www.youtube.com/watch?v=<id>&t=754s))
 ```
 
 ## Add a topic
 
-Create `topics/<topic>.md`. Follow an existing page: a title, one line on what it covers, "In short", then "By guru".
+Create `vault/topics/<folder>/<topic>.md`. Follow an existing page: a title, one line on what it covers, "In short", then "By guru".
 
 ## Check before a pull request
 
@@ -52,8 +52,8 @@ By contributing you agree that your code is under the [MIT licence](LICENSE) and
 
 Handle these before other work. To remove an expert:
 
-1. Delete `cards/<slug>*.md`, `videos/<slug>/` and `cases/<slug>/`.
-2. Remove their entry from `experts.json` and their row from `index.md`.
-3. Find the lines that still mention them: `grep -rnE "<slug>|<Full Name>" topics frameworks.md index.md`. Delete those lines, or rewrite them so only other experts remain.
+1. Delete `vault/cards/<slug>*.md`, `vault/videos/<slug>/` and `vault/cases/<slug>/`.
+2. Remove their entry from `vault/experts.json` and their row from `vault/README.md`.
+3. Find the lines that still mention them: `grep -rnE "<slug>|<Full Name>" vault/topics vault/frameworks.md vault/README.md`. Delete those lines, or rewrite them so only other experts remain.
 
 Files stay in git history after deletion. If a creator needs them gone from history too, rewrite the history.

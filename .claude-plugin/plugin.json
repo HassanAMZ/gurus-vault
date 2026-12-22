@@ -1,0 +1,10 @@
+{
+  "name": "gurus",
+  "description": "Ask 37 marketing, sales, design, search and AI experts anything. Answers come from notes on 2,165 of their public videos, with a link to the exact second. Includes a panel that debates your decision.",
+  "version": "1.0.0",
+  "author": { "name": "Crisper", "url": "https://crisper.io" },
+  "homepage": "https://gurus-vault.crisper.io",
+  "repository": "https://github.com/HassanAMZ/gurus-vault",
+  "license": "MIT",
+  "keywords": ["claude-code", "claude-skills", "marketing", "sales", "pricing", "copywriting", "cold-email", "landing-page", "advisory-board"]
+}

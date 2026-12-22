@@ -1,0 +1,57 @@
+---
+guru: leila-hormozi
+id: WlwZnI2PE8s
+title: "7 Million Dollar Lessons I Wish I Knew Earlier"
+date: 20231207
+kind: video
+format: teaching
+value: high
+channel: @LeilaHormozi
+duration: 24:52
+url: https://www.youtube.com/watch?v=WlwZnI2PE8s
+transcript: youtube-captions
+tags: [leadership, culture, retention, compensation, incentives, hiring, costs, sales, management, motivation, testimonials, churn, onboarding, expectations, customer-success, alignment, process, ltv, finance, communication, feedback, tools, operations, meetings, recruiting, scaling, strategy, metrics, kpis]
+---
+
+# 7 Million Dollar Lessons I Wish I Knew Earlier
+
+[Leila Hormozi](../../cards/leila-hormozi.md) · video · 20231207 · 24:52 · [watch](https://www.youtube.com/watch?v=WlwZnI2PE8s)
+
+Leila Hormozi shares seven leadership and operations lessons drawn from 24-Hour Fitness and Gym Launch. She covers leading with positive reinforcement instead of fear, reminding sales teams of customer impact, running cross-team call reviews so sales sets accurate expectations, and using 360 feedback and 60-day new-hire observations to surface problems early. She closes with selling the job to recruits the way you sell customers, and building a talent funnel as strong as your client acquisition funnel.
+
+## Lessons
+
+- [2:02](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=122s) Do not manage through threats. A fear-based manager can turn a top team into a bottom performer just by driving out the best people. Why: Her #1-in-region gym sales team fell to the bottom 30th percentile after a threatening boss replaced a supportive one, and the top performers left one by one. #leadership #culture #retention
+- [2:32](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=152s) Fear cultures carry hidden costs. You keep raising pay to retain people, they still leave for better offers, and you get no discretionary effort. Why: Stressed employees stay only for the money, so you overpay and still get minimum effort. #culture #retention #compensation
+- [3:03](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=183s) Reward the behaviors you want instead of punishing the ones you don't. Judge your culture by what people do when the boss is absent. Why: Punishment only works while the threat is present, like a swatted dog that jumps back on the couch once you leave. #leadership #culture #incentives
+- [4:04](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=244s) Use two reinforcement levers: remove a negative (e.g., overperformers come to the office 1 day a week instead of 3) or add a positive (e.g., two paid days off). Prioritize removing negatives first. Why: Work life improves most when the blockers to performing and enjoying work are removed; added perks reinforce more after that. #incentives #retention #culture
+- [5:05](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=305s) Count turnover as costing 90-200% of the person's annual salary. Why: The cost includes onboarding, training, time-to-productivity while they are not yet doing the job, and teammates' time spent training them. #retention #hiring #costs
+- [6:06](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=366s) When close rates drop, sit in on the sales team before rewriting scripts or KPIs. The usual cause is lost enthusiasm and conviction, not missing skill. Why: In a weak Q1 at Gym Launch, reps knew and followed the script; the manager had simply never told them about the product's impact on customers. #sales #management #motivation
+- [7:06](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=426s) Run a 'Three Rs' session. Remind reps of the post-sale pipeline and customer results, resell with a hard ROI stat, and reinforce with a short deck of recent testimonials and before/after numbers (*Three Rs (remind, resell, reinforce)*). Why: She showed that the average client made back their investment plus 50% in 30 days, plus 10 testimonial slides. Reps sold triple the units the next day and Q1 kept trending up. #sales #motivation #testimonials
+- [9:10](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=550s) Make reminding staff of customer impact a recurring CEO and manager duty, not a one-off. Why: Every employee eventually forgets the impact they have, and that impact is what keeps them excited to sell. #leadership #motivation #culture
+- [10:11](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=611s) When you change the product or customer journey, brief the sales team right away. Otherwise they keep setting the old expectations and churn spikes in the first weeks. Why: After a new Gym Launch program launched, sales grew but first-3-week churn spiked because reps were overselling based on the old product. #churn #sales #onboarding #expectations
+- [11:12](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=672s) Record every sales, onboarding and support call. Once a week, have marketing, sales and CS watch one call together for 60-90 minutes, rotating through the customer touchpoints (*Game Tape Review (four Rs: record, rewatch, respond, redirect)*). Why: CS learned what sales was promising, and sales discovered features they didn't know existed. Customers became a shared responsibility instead of siloed handoffs. #sales #onboarding #customer-success #alignment
+- [11:42](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=702s) In each call review, every department writes down the wins and the areas of opportunity, then commits to exactly one action item, not three or five (*Game Tape Review (four Rs: record, rewatch, respond, redirect)*). Why: Limiting each team to one change per week produces steady compounding improvement. It raised close rate, onboarding quality and lifetime value. #process #alignment #ltv
+- [14:18](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=858s) Fear makes people hide problems until the last minute, so build channels that surface bad news early. Why: Her finance director sat on a $9M tax miscalculation and only disclosed it days before payment, because he was scared to tell his boss. #culture #finance #communication
+- [14:50](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=890s) Run 360 feedback quarterly on each person from four sources: their manager, peers, direct reports and clients. Use a simple form or a tool like Lattice, Culture Amp or Officevibe (*360 feedback loop*). Why: Multiple perspectives show the common thread and the anomalies, so you catch fear and performance issues while they are small. #feedback #management #tools
+- [17:22](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1042s) Have every new hire take notes for 60 days, then answer four questions: what works well, what doesn't make sense, what drives ROI, and what slows us down (*60-day observations*). Why: Newcomers without context see the forest while insiders see trees. A new marketing manager exposed a meeting that had quietly become useless. #onboarding #hiring #feedback #process
+- [18:25](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1105s) In a fast-growing company, re-audit recurring meetings and activities every couple of months. Last quarter's value drivers often become this quarter's operational drag. Why: Teams fall into habits. A recent leadership hire's observations showed her she had to change a lot. #operations #process #meetings
+- [19:26](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1166s) Once you've delegated selling to customers, the founder's main job becomes selling the company to current and future teammates. Why: An entrepreneur worth roughly half a billion told her she no longer sells customers, she sells teammates. Recruiting uses the same marketing and sales skills. #hiring #recruiting #leadership
+- [20:29](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1229s) Run hiring conversations with the CLOSER sales script. Clarify why they're applying, label how you're different, overview their current pain, sell where the role leads, explain away concerns, and reinforce with proof by letting them talk to current staff (*CLOSER framework*). Why: Sales frameworks transfer directly to recruiting, since you're selling a job that helps the candidate reach their goals. #hiring #recruiting #sales
+- [22:01](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1321s) Build a talent funnel (generate applicants, nurture, interview) as strong as your client acquisition funnel, and give each funnel its own owner. Why: After product-market fit, Gym Launch's full calendars outpaced its 5-person delivery team. Alex took the external funnel and Leila the internal one. #hiring #scaling #operations
+- [23:02](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1382s) Treat rising churn and fewer testimonials during growth as signs that internal infrastructure hasn't scaled with acquisition. Why: She cites that 80% of companies' internal strategy doesn't support their go-to-market strategy, and the 20% whose does earn about 30% more profit. #scaling #churn #strategy
+- [24:02](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1442s) Measure the hiring funnel like a sales funnel. Track applications, screened, qualified, 1st/2nd/3rd interviews, offers, time to fill and quality of hire. Why: To improve any area, increase the measurement on it. Tracking both funnels equally keeps quality from dropping as you grow. #hiring #metrics #kpis
+
+## Cases
+
+- [1:01](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=61s) **24-Hour Fitness personal training sales team**: A new manager led with threats and profanity; top performers left and the team dropped from #1 in region to the bottom 30th percentile. → Her takeaway: lead with positive reinforcement. Reward desired behavior or remove negatives instead of punishing. #leadership #retention #culture
+- [6:06](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=366s) **Gym Launch sales team**: Close rate dropped during Q1, normally the peak season for fitness sales, even though reps followed the script. → She ran a 'Three Rs' pump-up: the post-sale customer journey, an ROI stat (investment back plus 50% in 30 days) and 10 testimonial slides. Units tripled the next day. #sales #motivation #testimonials
+- [9:40](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=580s) **Gym Launch new program rollout**: Sales rose but churn spiked in the first 3 weeks, because sales was setting expectations based on the old product. → She instituted weekly cross-team game tape reviews of recorded sales and onboarding calls, with one action item per department. #churn #onboarding #alignment
+- [13:47](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=827s) **Hormozi portfolio finance team**: The finance director hid a $9M tax miscalculation out of fear and disclosed it just before it was due. → She built a quarterly 360 feedback loop (manager, peers, reports, clients) to catch fear and problems early. #culture #finance #feedback
+- [22:01](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1321s) **Gym Launch after product-market fit**: Client demand outpaced the 5-person team's capacity to service clients. → They split ownership: Alex ran client acquisition, Leila built and tracked a talent acquisition funnel of equal strength. #hiring #scaling #operations
+
+## Quotes
+
+- [0:00](https://www.youtube.com/watch?v=WlwZnI2PE8s) "people work harder for leaders they love over leaders they fear"
+- [9:10](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=550s) "you can beat everybody if you simply meet expectations of the customer"
+- [18:56](https://www.youtube.com/watch?v=WlwZnI2PE8s&t=1136s) "as soon as you stop selling customers you start selling your team"

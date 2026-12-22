@@ -1,51 +1,127 @@
-# gurus-vault
+# Gurus Vault
 
-Searchable notes on public videos and talks by 37 marketing, sales, design, search and AI experts: what they advise, on which video, at which second.
+**Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 34 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
 
-- `cards/`: one page per expert (how they think, their frameworks).
-- `topics/`: 235 pages that compare experts on one subject, such as pricing or cold email.
-- `videos/`: 2,165 notes, one per video or talk.
-- `cases/`: 3,400 short "problem → advice" examples taken from those videos.
-- `index.md` and `frameworks.md`: the lists to browse from.
+Notes on 2,165 public videos, 235 subjects and 3,400 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
 
-The `[[double-bracket]]` links work when you open the folder in [Obsidian](https://obsidian.md). Timestamp links work anywhere.
+[gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 
-## Search
+## Start
+
+Paste this into Claude Code, Codex or any coding agent:
+
+```
+Set up https://github.com/HassanAMZ/gurus-vault for me, then show me what it can do for my business.
+```
+
+Your agent does the rest. Prefer to do it yourself? In Claude Code:
+
+```
+/plugin install gurus --marketplace HassanAMZ/gurus-vault
+```
+
+Then ask:
+
+```
+/gurus:ask Should I raise my prices? I close 6 of every 10 calls.
+/gurus:panel Hire a salesperson now, or keep selling myself for six more months?
+/gurus:landing-page https://yoursite.com
+```
+
+You can also just talk: "what would Hormozi say about this offer?" finds the right skill by itself.
+
+## What you can do
+
+| Skill | Use it to |
+| --- | --- |
+| `ask` | Get one clear answer to a business question, with the video moments behind it |
+| `panel` | Watch five experts argue over your decision, change their minds and vote |
+| `checkup` | Find the one thing holding the business back |
+| `offer` | Build an offer, or fix one that isn't selling |
+| `pricing` | Set a price, raise prices, design plans |
+| `landing-page` | Review or write a page |
+| `cold-email` | Write outreach that gets replies |
+| `ads` | Plan and write Facebook and Instagram ads |
+| `sales-call` | Prepare for a call, or find where one went wrong |
+| `youtube` | Ideas, titles, thumbnails, hooks and scripts |
+| `ui-review` | Make an app or site clearer and better looking |
+| `ai-search` | Get found in Google, ChatGPT and AI answers |
+| `add-expert` | Add someone you follow |
+
+## Why not just ask the AI?
+
+A model already knows what famous people roughly say. It can't tell you where they said it, and it blends everyone into the same safe advice. Here each point is tied to a person, a video and a second, so you can check it, and see where two experts flatly disagree.
+
+## Who is in it
+
+**Business and sales:** Alex Hormozi, Leila Hormozi, Alex Beck, Ulrik Lehrskov-Schmidt, Elena Verna, Georgiana Laudi, Jacco van der Kooij, Ben Murray
+**Copy and email:** Joanna Wiebe, Josh Braun, Harry Dry, Peep Laja, Neville Medhora, Kyley Cheever
+**Ads:** Thisura Chandrarathna, Barry Hott, Jon Loomer, Ben Heath, Josh Steinberg, Graydon Ursel
+**Content:** Caleb Ralston, Ed Lawrence, Ava
+**Design:** Refactoring UI, Vitaly Friedman, Michal Malewicz, Talia Wolf, Jen Simmons
+**Search:** Kevin Indig, Lily Ray, Mike King, Aleyda Solis, Glenn Gabe, Neil Patel and Eric Siu
+**AI engineering:** Theo Browne, Lauren Tan, AI Engineer talks
+
+[Browse all experts and subjects](vault/README.md)
+
+## How it stays fresh
+
+New videos are read and added every week. Claude Code picks them up when the plugin updates: turn on auto-update in `/plugin` → Marketplaces, or run `claude plugin marketplace update gurus-vault`.
+
+To add your own expert, ask your agent: "add @channel to my gurus". It reads the public captions and writes the notes on your own Claude plan.
+
+## Use it without an agent
 
 You need Node 18 or newer. There is nothing to install.
 
 ```sh
+git clone https://github.com/HassanAMZ/gurus-vault && cd gurus-vault
 node gurus.mjs search "raise prices"
 node gurus.mjs search "subject line" --expert josh-braun
-node gurus.mjs search "onboarding" --type topic --limit 20
-node gurus.mjs list                 # experts
+node gurus.mjs seats "hire a salesperson or keep selling myself"
 node gurus.mjs list topics
-node gurus.mjs list theo-browne     # one expert's videos
 ```
 
-## Add your own expert
+The notes are plain Markdown. Read them here on GitHub, or open the `vault` folder in [Obsidian](https://obsidian.md).
 
-```sh
-node gurus.mjs add expert jane-doe --name "Jane Doe" --role "What she teaches" --channel @janedoe
-node gurus.mjs add video jane-doe "https://www.youtube.com/watch?v=VIDEO_ID" --title "Video title" --date 2026-01-31
+```
+vault/cards/      one page per expert: how they decide, what they believe, their frameworks
+vault/topics/     one page per subject, in 9 folders: every expert's view and where they disagree
+vault/videos/     one note per video: each lesson, the reason, and the second it was said
+vault/cases/      a real business, its problem, and what it was told
+skills/           the 13 skills
+gurus.mjs         search and tools
 ```
 
-This creates a card and an empty note. Fill them in yourself, or with the AI tool you like, following [CONTRIBUTING.md](CONTRIBUTING.md). The tool does not download anything.
+## For AI agents
+
+If someone gave you this link, set it up for them:
+
+1. **Claude Code:** run `claude plugin marketplace add HassanAMZ/gurus-vault && claude plugin install gurus@gurus-vault`. Tell them to run `/reload-plugins` or open a new session.
+2. **Codex:** CODEX_INSTALL
+3. **Anything else:** clone the repo and read [docs/using-the-vault.md](docs/using-the-vault.md) and the skill you need. Every skill is a plain Markdown file in `skills/`.
+
+You can use it at once without waiting for a restart. Clone or open the installed folder, read `docs/using-the-vault.md`, and follow `skills/ask/SKILL.md`. If you can see what their business is, answer one real question about it, so they see it work.
 
 ## What these notes are
 
 - Each note is a **summary**, with credit to the speaker and a link to the original. It does not replace the video. Notes on videos of an hour or more hold selected points only.
-- The notes were written by AI models from captions or transcripts. They paraphrase, apart from a few short quotes (at most three per video note). They can be wrong, and captions can mishear words. **Check the original before you rely on or repeat anything.**
-- Numbers and results are the speakers' own claims. Nobody here has audited them.
-- Advice ages. Look at the date.
-- The people named here have not reviewed or endorsed this project. Their names, titles, videos and ideas belong to them.
+- AI models wrote the notes from captions or transcripts. They paraphrase, apart from a few short quotes (at most three per video). They can be wrong, and captions can mishear words. **Check the original before you rely on or repeat anything.**
+- Numbers and results are the speakers' own claims. Nobody here has audited them. Advice ages, so look at the date.
+- **The people named here have not reviewed or endorsed this project, and have no link to it.** Panel seats are simulations built from public videos. Names, titles, videos and ideas belong to their owners.
 
-## Removing a creator's material
+## Is this about you?
 
-If these notes are about your work and you want them corrected or removed, open a GitHub issue titled `Removal: <your name>` (or `Correction: <your name>`) and say which pages. You do not have to give a reason.
+If you want your notes corrected or removed, open an issue titled `Removal: <your name>` or `Correction: <your name>`. You don't have to give a reason.
+
+## Thanks
+
+These projects showed what works: [hormozi-skills](https://github.com/alexsmedile/hormozi-skills), [ask-hormozi](https://github.com/poseljacob/ask-hormozi), [Roast Room](https://github.com/nateherkai/roast-room), [founder-skill](https://github.com/Jakeschincariol/founder-skill) and [nuwa-skill](https://github.com/alchaincyf/nuwa-skill). The skills and code here are our own.
 
 ## Licence
 
-- **Code** (`gurus.mjs`): [MIT](LICENSE).
-- **Text written for this vault** (summaries, lessons, cards, topic pages, indexes): [CC BY 4.0](LICENSE-CONTENT.md).
-- **The experts' words** (quotes), and their names, titles, ideas and videos: **no rights granted**. They belong to them. Ask the owner before reusing them.
+- **Code and skills:** [MIT](LICENSE).
+- **Text in `vault/`** (summaries, lessons, cards, subject pages): [CC BY 4.0](LICENSE-CONTENT.md).
+- **The experts' words** (quotes), and their names, titles, ideas and videos: **no rights granted**. Ask the owner before reusing them.
+
+Made by [Crisper](https://crisper.io).

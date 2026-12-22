@@ -1,0 +1,3726 @@
+{
+ "topics": [
+  {
+   "slug": "founder-mindset",
+   "folder": "business",
+   "title": "Founder mindset and psychology",
+   "about": "Beliefs, resilience, confidence and long-term thinking for founders",
+   "tags": [
+    "mindset",
+    "motivation",
+    "resilience",
+    "compounding",
+    "persistence",
+    "patience",
+    "founder-mindset",
+    "confidence",
+    "identity",
+    "self-awareness",
+    "fear",
+    "founder-psychology",
+    "long-term",
+    "criticism",
+    "beliefs",
+    "entrepreneurship",
+    "conviction",
+    "failure",
+    "self-assessment",
+    "self-talk",
+    "reframing",
+    "ambition",
+    "purpose",
+    "perfectionism",
+    "sacrifice",
+    "self-audit",
+    "self-respect",
+    "adaptability",
+    "change",
+    "long-term-thinking",
+    "resourcefulness",
+    "meaning",
+    "humility",
+    "mental-toughness",
+    "comparison"
+   ]
+  },
+  {
+   "slug": "habits-discipline",
+   "folder": "business",
+   "title": "Habits and discipline",
+   "about": "Building routines, consistency and work ethic that compound",
+   "tags": [
+    "habits",
+    "consistency",
+    "volume",
+    "discipline",
+    "environment",
+    "work-ethic",
+    "commitment",
+    "preparation",
+    "routines",
+    "behavior-change",
+    "action",
+    "effort",
+    "routine",
+    "journaling",
+    "self-control",
+    "momentum"
+   ]
+  },
+  {
+   "slug": "health-burnout-lifestyle",
+   "folder": "business",
+   "title": "Health, stress and lifestyle",
+   "about": "Avoiding burnout, managing stress and emotions, sleep, fitness and work-life balance",
+   "tags": [
+    "burnout",
+    "emotions",
+    "stress",
+    "sleep",
+    "anxiety",
+    "fitness",
+    "nutrition",
+    "health",
+    "founder-wellbeing",
+    "work-life",
+    "happiness",
+    "sustainability",
+    "lifestyle",
+    "work-life-balance",
+    "emotional-regulation",
+    "emotional-control",
+    "recovery",
+    "longevity",
+    "protein",
+    "founder-life",
+    "overwhelm",
+    "relocation",
+    "travel",
+    "rest",
+    "exercise",
+    "founder-health",
+    "stress-management",
+    "calories",
+    "energy",
+    "boundaries"
+   ]
+  },
+  {
+   "slug": "focus-productivity",
+   "folder": "business",
+   "title": "Focus and productivity",
+   "about": "Time management, deep work, calendars and avoiding distraction",
+   "tags": [
+    "focus",
+    "productivity",
+    "execution",
+    "time-management",
+    "speed",
+    "scheduling",
+    "simplicity",
+    "batching",
+    "calendar",
+    "time",
+    "procrastination",
+    "deep-work",
+    "deadlines",
+    "self-management",
+    "simplification",
+    "workload",
+    "shiny-objects",
+    "avoidance",
+    "time-blocking",
+    "saying-no",
+    "implementation",
+    "availability"
+   ]
+  },
+  {
+   "slug": "decision-making-risk",
+   "folder": "business",
+   "title": "Decision making and risk",
+   "about": "Making good calls under uncertainty, tradeoffs and mental models",
+   "tags": [
+    "decision-making",
+    "risk",
+    "problem-solving",
+    "opportunity-cost",
+    "timing",
+    "tradeoffs",
+    "opportunity",
+    "sunk-cost",
+    "mental-models",
+    "decisions",
+    "bias",
+    "trade-offs",
+    "assumptions"
+   ]
+  },
+  {
+   "slug": "strategy-planning",
+   "folder": "business",
+   "title": "Strategy, goals and planning",
+   "about": "Setting goals, prioritizing and sequencing what to work on",
+   "tags": [
+    "strategy",
+    "prioritization",
+    "goals",
+    "planning",
+    "goal-setting",
+    "frameworks",
+    "priorities",
+    "seasonality",
+    "sequencing",
+    "resource-allocation"
+   ]
+  },
+  {
+   "slug": "hiring-firing",
+   "folder": "team",
+   "title": "Hiring and firing",
+   "about": "Recruiting, interviewing, job ads, vetting and letting people go",
+   "tags": [
+    "hiring",
+    "recruiting",
+    "firing",
+    "talent",
+    "interviews",
+    "interviewing",
+    "executives",
+    "employer-brand",
+    "hr",
+    "operators",
+    "layoffs",
+    "vetting",
+    "job-ads",
+    "resumes",
+    "job-descriptions",
+    "fit",
+    "job-posts",
+    "candidate-experience"
+   ]
+  },
+  {
+   "slug": "leadership-communication",
+   "folder": "team",
+   "title": "Leadership and communication",
+   "about": "Managing people, vision, meetings, conflict and hard conversations",
+   "tags": [
+    "leadership",
+    "management",
+    "ownership",
+    "change-management",
+    "vision",
+    "alignment",
+    "crisis",
+    "turnaround",
+    "communication",
+    "meetings",
+    "transparency",
+    "clarity",
+    "conflict",
+    "hard-conversations",
+    "managing-up",
+    "context",
+    "listening"
+   ]
+  },
+  {
+   "slug": "culture-values",
+   "folder": "team",
+   "title": "Culture and values",
+   "about": "Defining values, standards, mission and recognition on a team",
+   "tags": [
+    "culture",
+    "values",
+    "recognition",
+    "standards",
+    "mission",
+    "ethics",
+    "honesty",
+    "character",
+    "core-values",
+    "team-culture",
+    "integrity"
+   ]
+  },
+  {
+   "slug": "delegation-founder-role",
+   "folder": "team",
+   "title": "Delegation and the founder role",
+   "about": "Getting out of the way, outsourcing, assistants and removing founder dependence",
+   "tags": [
+    "delegation",
+    "founder",
+    "outsourcing",
+    "founder-time",
+    "founder-role",
+    "founders",
+    "ceo",
+    "founder-dependence",
+    "key-man-risk",
+    "autonomy",
+    "contractors",
+    "freelancers",
+    "founder-skills",
+    "ceo-role",
+    "executive-assistant",
+    "keyman-risk",
+    "founder-bottleneck",
+    "time-audit"
+   ]
+  },
+  {
+   "slug": "team-structure-compensation",
+   "folder": "team",
+   "title": "Team structure and compensation",
+   "about": "Org design, roles, cofounders, remote teams, pay, equity and incentives",
+   "tags": [
+    "team",
+    "compensation",
+    "incentives",
+    "org-design",
+    "roles",
+    "cofounders",
+    "structure",
+    "remote-work",
+    "co-founders",
+    "team-building",
+    "promotions",
+    "equity",
+    "benefits",
+    "team-structure",
+    "remote",
+    "founder-pay",
+    "gamification",
+    "headcount",
+    "remote-teams",
+    "rewards",
+    "team-size"
+   ]
+  },
+  {
+   "slug": "training-performance",
+   "folder": "team",
+   "title": "Training and performance management",
+   "about": "Coaching, feedback, one-on-ones and holding people accountable",
+   "tags": [
+    "training",
+    "feedback",
+    "accountability",
+    "coaching",
+    "performance",
+    "one-on-ones",
+    "reinforcement"
+   ]
+  },
+  {
+   "slug": "operations-systems",
+   "folder": "business",
+   "title": "Operations and systems",
+   "about": "SOPs, automation, workflows, vendors and project management",
+   "tags": [
+    "operations",
+    "automation",
+    "workflow",
+    "process",
+    "systems",
+    "capacity",
+    "sops",
+    "efficiency",
+    "templates",
+    "vendors",
+    "documentation",
+    "quality-control",
+    "project-management",
+    "timelines",
+    "supply-chain"
+   ]
+  },
+  {
+   "slug": "ai-tools",
+   "folder": "business",
+   "title": "AI and software tools",
+   "about": "Using AI, prompting, agents and software in the business",
+   "tags": [
+    "ai",
+    "tools",
+    "software",
+    "prompting",
+    "agents"
+   ]
+  },
+  {
+   "slug": "retention-churn",
+   "folder": "business",
+   "title": "Retention and churn",
+   "about": "Keeping customers longer, reducing churn and winning back lapsed users",
+   "tags": [
+    "retention",
+    "churn",
+    "cohorts",
+    "loyalty",
+    "reactivation",
+    "renewals"
+   ]
+  },
+  {
+   "slug": "customer-onboarding-success",
+   "folder": "business",
+   "title": "Customer onboarding and success",
+   "about": "Activation, delivery, support and getting customers to results fast",
+   "tags": [
+    "onboarding",
+    "customer-success",
+    "delivery",
+    "expectations",
+    "customer-experience",
+    "support",
+    "customer-service",
+    "fulfillment",
+    "activation",
+    "customer-support",
+    "time-to-value",
+    "results",
+    "customer-journey"
+   ]
+  },
+  {
+   "slug": "pricing",
+   "folder": "marketing-and-sales",
+   "title": "Pricing",
+   "about": "Setting prices, tiers, trials, discounts, anchoring and payment terms",
+   "tags": [
+    "pricing",
+    "high-ticket",
+    "anchoring",
+    "payments",
+    "tiers",
+    "discounts",
+    "billing",
+    "payment-plans",
+    "free-trials",
+    "premium-tier",
+    "payment-terms",
+    "low-ticket",
+    "premium",
+    "annual-plans",
+    "free-trial",
+    "prepay",
+    "freemium",
+    "prepayment"
+   ]
+  },
+  {
+   "slug": "offers",
+   "folder": "marketing-and-sales",
+   "title": "Offer design",
+   "about": "Building irresistible offers with guarantees, bonuses, urgency and scarcity",
+   "tags": [
+    "offers",
+    "offer-design",
+    "offer",
+    "value",
+    "productization",
+    "outcomes",
+    "convenience",
+    "guarantees",
+    "urgency",
+    "scarcity",
+    "refunds",
+    "bonuses",
+    "risk-reversal"
+   ]
+  },
+  {
+   "slug": "upsells-ascension",
+   "folder": "marketing-and-sales",
+   "title": "Upsells and product ladders",
+   "about": "Upsells, downsells, cross-sells and ascending customers to higher tiers",
+   "tags": [
+    "upsells",
+    "upsell",
+    "ascension",
+    "downsells",
+    "cross-sell",
+    "downsell",
+    "product-ladder"
+   ]
+  },
+  {
+   "slug": "positioning-niche",
+   "folder": "marketing-and-sales",
+   "title": "Positioning and niche",
+   "about": "Choosing a niche and a clear market position",
+   "tags": [
+    "positioning",
+    "niche",
+    "niching",
+    "contrarian",
+    "niche-selection"
+   ]
+  },
+  {
+   "slug": "competition-moats",
+   "folder": "business",
+   "title": "Competition and differentiation",
+   "about": "Studying competitors, standing out and building moats",
+   "tags": [
+    "competition",
+    "differentiation",
+    "competitors",
+    "moats",
+    "competitor-research",
+    "moat"
+   ]
+  },
+  {
+   "slug": "customer-research",
+   "folder": "marketing-and-sales",
+   "title": "Customer and audience research",
+   "about": "Defining the ICP, segmenting and learning customer pains",
+   "tags": [
+    "research",
+    "customer-research",
+    "icp",
+    "avatar",
+    "segmentation",
+    "audience-research",
+    "surveys",
+    "customers",
+    "ideal-customer",
+    "customer-feedback",
+    "pain-points",
+    "pain"
+   ]
+  },
+  {
+   "slug": "market-selection",
+   "folder": "business",
+   "title": "Market selection",
+   "about": "Picking markets by demand, size and founder-market fit",
+   "tags": [
+    "market-selection",
+    "demand",
+    "market-size",
+    "founder-fit",
+    "market-research",
+    "tam",
+    "market-sizing",
+    "market",
+    "founder-market-fit"
+   ]
+  },
+  {
+   "slug": "business-models-monetization",
+   "folder": "business",
+   "title": "Business models and monetization",
+   "about": "SaaS, subscriptions, services, agencies, info products and other revenue models",
+   "tags": [
+    "saas",
+    "b2b",
+    "business-model",
+    "recurring-revenue",
+    "ecommerce",
+    "courses",
+    "subscriptions",
+    "local-business",
+    "memberships",
+    "licensing",
+    "digital-products",
+    "business-models",
+    "small-business",
+    "continuity",
+    "brick-and-mortar",
+    "info-products",
+    "enterprise",
+    "arbitrage",
+    "gyms",
+    "location",
+    "membership",
+    "home-services",
+    "e-commerce",
+    "retail",
+    "dtc",
+    "smb",
+    "healthcare",
+    "monetization",
+    "sponsorships",
+    "ad-revenue",
+    "services",
+    "agencies",
+    "agency",
+    "consulting"
+   ]
+  },
+  {
+   "slug": "getting-started",
+   "folder": "business",
+   "title": "Starting a business",
+   "about": "Early-stage moves, picking an idea and landing first customers",
+   "tags": [
+    "early-stage",
+    "getting-started",
+    "beginners",
+    "starting",
+    "first-customers",
+    "side-hustle",
+    "startups",
+    "business-selection",
+    "side-business",
+    "new-ventures",
+    "idea-selection"
+   ]
+  },
+  {
+   "slug": "product-market-fit",
+   "folder": "business",
+   "title": "Product and product-market fit",
+   "about": "Validation, MVPs, product quality, pivots and new products",
+   "tags": [
+    "product",
+    "quality",
+    "validation",
+    "product-market-fit",
+    "innovation",
+    "pivot",
+    "product-quality",
+    "ux",
+    "products",
+    "product-strategy",
+    "mvp",
+    "pivoting",
+    "product-lines",
+    "pivots",
+    "product-design",
+    "product-development",
+    "new-products"
+   ]
+  },
+  {
+   "slug": "sales-process",
+   "folder": "marketing-and-sales",
+   "title": "Sales process and closing",
+   "about": "Discovery, qualification, sales calls, follow-up, pipeline and closing",
+   "tags": [
+    "sales",
+    "closing",
+    "negotiation",
+    "qualification",
+    "sales-calls",
+    "diagnosis",
+    "discovery",
+    "sales-process",
+    "show-rate",
+    "follow-up",
+    "rapport",
+    "sales-scripts",
+    "pitch",
+    "lead-qualification",
+    "speed-to-lead",
+    "tonality",
+    "selling",
+    "crm",
+    "pipeline",
+    "lead-follow-up",
+    "close-rate",
+    "booking",
+    "questioning",
+    "demonstration",
+    "show-rates",
+    "appointment-setting",
+    "pitching"
+   ]
+  },
+  {
+   "slug": "objections-persuasion",
+   "folder": "marketing-and-sales",
+   "title": "Objections and persuasion",
+   "about": "Handling objections and the psychology of buying",
+   "tags": [
+    "objections",
+    "objection-handling",
+    "persuasion",
+    "psychology",
+    "framing",
+    "behavior",
+    "reciprocity",
+    "buyer-psychology",
+    "influence",
+    "status"
+   ]
+  },
+  {
+   "slug": "sales-team",
+   "folder": "marketing-and-sales",
+   "title": "Building a sales team",
+   "about": "Training, managing and measuring salespeople",
+   "tags": [
+    "sales-team",
+    "sales-training",
+    "sales-management",
+    "sales-teams",
+    "call-review",
+    "role-play",
+    "sales-metrics",
+    "sales-culture"
+   ]
+  },
+  {
+   "slug": "outbound-lead-generation",
+   "folder": "marketing-and-sales",
+   "title": "Outbound and lead generation",
+   "about": "Cold email, cold calls, DMs and prospecting for leads",
+   "tags": [
+    "lead-generation",
+    "outreach",
+    "outbound",
+    "lead-gen",
+    "lead-quality",
+    "personalization",
+    "dms",
+    "cold-outreach",
+    "cold-email",
+    "cold-calling",
+    "prospecting"
+   ]
+  },
+  {
+   "slug": "marketing-channels",
+   "folder": "marketing-and-sales",
+   "title": "Marketing channels and distribution",
+   "about": "Choosing acquisition channels, organic vs inbound, PR and awareness",
+   "tags": [
+    "marketing",
+    "distribution",
+    "acquisition",
+    "promotion",
+    "channels",
+    "traffic",
+    "pr",
+    "acquisition-channels",
+    "media",
+    "organic",
+    "traffic-sources",
+    "awareness",
+    "inbound",
+    "exposure",
+    "local-marketing",
+    "customer-acquisition",
+    "visibility"
+   ]
+  },
+  {
+   "slug": "paid-ads",
+   "folder": "ads",
+   "title": "Paid ads",
+   "about": "Running ads, targeting, ad creative, retargeting and ROAS",
+   "tags": [
+    "paid-ads",
+    "ads",
+    "targeting",
+    "creative",
+    "advertising",
+    "ad-copy",
+    "ugc",
+    "ad-creative",
+    "audience-targeting",
+    "creative-testing",
+    "retargeting",
+    "meta",
+    "roas",
+    "ppc",
+    "ad-hooks",
+    "campaigns",
+    "google-ads",
+    "meta-ads",
+    "creative-strategy",
+    "ad-scripts",
+    "account-structure",
+    "budgets",
+    "audiences",
+    "lookalikes",
+    "video-ads",
+    "cpa",
+    "frequency"
+   ]
+  },
+  {
+   "slug": "funnels-conversion",
+   "folder": "marketing-and-sales",
+   "title": "Funnels and conversion",
+   "about": "Landing pages, sales pages, webinars, VSLs and conversion rate",
+   "tags": [
+    "conversion",
+    "funnels",
+    "landing-pages",
+    "sales-pages",
+    "funnel",
+    "webinars",
+    "vsl",
+    "friction",
+    "cro",
+    "checkout",
+    "sales-page",
+    "website",
+    "conversions"
+   ]
+  },
+  {
+   "slug": "email-list",
+   "folder": "marketing-and-sales",
+   "title": "Email list and nurture",
+   "about": "Building an owned audience, newsletters, nurture sequences and deliverability",
+   "tags": [
+    "email",
+    "email-list",
+    "nurture",
+    "list-building",
+    "email-marketing",
+    "deliverability",
+    "newsletter",
+    "sms",
+    "lead-nurture",
+    "owned-audience"
+   ]
+  },
+  {
+   "slug": "lead-magnets",
+   "folder": "marketing-and-sales",
+   "title": "Lead magnets",
+   "about": "Free offers and giveaways that capture leads",
+   "tags": [
+    "lead-magnets",
+    "giveaways",
+    "lead-capture",
+    "free-offers"
+   ]
+  },
+  {
+   "slug": "partnerships-referrals",
+   "folder": "marketing-and-sales",
+   "title": "Partnerships and referrals",
+   "about": "Referrals, word of mouth, affiliates, influencers and collaborations",
+   "tags": [
+    "partnerships",
+    "referrals",
+    "affiliates",
+    "word-of-mouth",
+    "influencers",
+    "affiliate",
+    "collaboration",
+    "partnership",
+    "collaborations",
+    "partners",
+    "cross-promotion"
+   ]
+  },
+  {
+   "slug": "social-proof-trust",
+   "folder": "marketing-and-sales",
+   "title": "Social proof and trust",
+   "about": "Testimonials, case studies, reviews and building credibility",
+   "tags": [
+    "trust",
+    "credibility",
+    "reputation",
+    "testimonials",
+    "social-proof",
+    "proof",
+    "case-studies",
+    "reviews",
+    "authority",
+    "expertise",
+    "goodwill"
+   ]
+  },
+  {
+   "slug": "branding",
+   "folder": "marketing-and-sales",
+   "title": "Brand and personal brand",
+   "about": "Building company and founder brands, naming and rebranding",
+   "tags": [
+    "branding",
+    "brand",
+    "personal-brand",
+    "design",
+    "authenticity",
+    "naming",
+    "rebranding",
+    "founder-brand",
+    "personality",
+    "rebrand",
+    "build-in-public"
+   ]
+  },
+  {
+   "slug": "content-strategy",
+   "folder": "content",
+   "title": "Content strategy and formats",
+   "about": "What to publish, how often, formats, repurposing and content planning",
+   "tags": [
+    "content",
+    "content-strategy",
+    "audience",
+    "repurposing",
+    "content-quality",
+    "evergreen",
+    "cadence",
+    "content-marketing",
+    "posting-frequency",
+    "free-content",
+    "content-mix",
+    "content-planning",
+    "channel-strategy",
+    "publishing",
+    "posting-cadence",
+    "evergreen-content",
+    "publishing-cadence",
+    "long-form",
+    "formats",
+    "content-formats",
+    "video-formats",
+    "video-length",
+    "series",
+    "educational-content",
+    "tutorials",
+    "format",
+    "how-to",
+    "video-format",
+    "q-a",
+    "content-format"
+   ]
+  },
+  {
+   "slug": "content-ideas",
+   "folder": "content",
+   "title": "Content ideas and topics",
+   "about": "Finding topics, trends and outlier ideas worth making",
+   "tags": [
+    "ideation",
+    "content-ideas",
+    "trends",
+    "topics",
+    "outliers",
+    "topic-selection",
+    "google-trends",
+    "creativity",
+    "topic-research",
+    "ideas",
+    "originality",
+    "news"
+   ]
+  },
+  {
+   "slug": "youtube-growth",
+   "folder": "content",
+   "title": "YouTube and audience growth",
+   "about": "Growing a channel, the algorithm, watch time, engagement and channel setup",
+   "tags": [
+    "youtube",
+    "engagement",
+    "algorithm",
+    "watch-time",
+    "virality",
+    "end-screens",
+    "comments",
+    "playlists",
+    "audience-growth",
+    "subscribers",
+    "views",
+    "small-channels",
+    "reach",
+    "channel-setup",
+    "youtube-studio",
+    "session-time",
+    "youtube-algorithm",
+    "channel-trailer",
+    "youtube-growth",
+    "audience-quality",
+    "settings",
+    "small-audience",
+    "new-channels",
+    "community-posts",
+    "recommendations",
+    "youtube-setup",
+    "audience-building"
+   ]
+  },
+  {
+   "slug": "titles-thumbnails",
+   "folder": "content",
+   "title": "Titles and thumbnails",
+   "about": "Packaging videos for click-through",
+   "tags": [
+    "thumbnails",
+    "titles",
+    "packaging",
+    "ctr",
+    "click-through-rate",
+    "clickbait"
+   ]
+  },
+  {
+   "slug": "hooks-scripting-storytelling",
+   "folder": "content",
+   "title": "Hooks, scripting and storytelling",
+   "about": "Writing intros, scripts and stories that hold attention",
+   "tags": [
+    "storytelling",
+    "scripting",
+    "hooks",
+    "intros",
+    "scripts",
+    "attention",
+    "pacing",
+    "humor",
+    "emotion",
+    "content-structure",
+    "vulnerability",
+    "scriptwriting",
+    "video-structure",
+    "stakes",
+    "relatability",
+    "first-impressions"
+   ]
+  },
+  {
+   "slug": "copywriting",
+   "folder": "copywriting",
+   "title": "Copywriting and messaging",
+   "about": "Writing headlines, CTAs and clear persuasive copy",
+   "tags": [
+    "copywriting",
+    "messaging",
+    "cta",
+    "headlines",
+    "writing",
+    "calls-to-action",
+    "readability",
+    "language",
+    "specificity",
+    "tone"
+   ]
+  },
+  {
+   "slug": "video-production",
+   "folder": "content",
+   "title": "Video production and editing",
+   "about": "Gear, lighting, audio, editing, b-roll and production workflow",
+   "tags": [
+    "editing",
+    "production",
+    "video-editing",
+    "video-production",
+    "equipment",
+    "b-roll",
+    "video",
+    "lighting",
+    "audio",
+    "music",
+    "filming",
+    "content-production",
+    "stock-footage",
+    "sound-design",
+    "set-design",
+    "hardware",
+    "gear",
+    "studio-setup",
+    "mobile",
+    "video-quality",
+    "video-gear",
+    "color-grading",
+    "transitions",
+    "setup",
+    "graphics",
+    "visuals",
+    "content-ops",
+    "photography",
+    "editors",
+    "production-quality",
+    "obs",
+    "text",
+    "green-screen",
+    "on-screen-text",
+    "storage"
+   ]
+  },
+  {
+   "slug": "on-camera-presenting",
+   "folder": "content",
+   "title": "On-camera presence and speaking",
+   "about": "Presenting, public speaking, teleprompters and body language",
+   "tags": [
+    "on-camera",
+    "presenting",
+    "presentations",
+    "public-speaking",
+    "teleprompter",
+    "speaking",
+    "body-language",
+    "talking-head"
+   ]
+  },
+  {
+   "slug": "short-form-social",
+   "folder": "content",
+   "title": "Short-form and social platforms",
+   "about": "Shorts, LinkedIn, Instagram, TikTok, podcasts and live streams",
+   "tags": [
+    "shorts",
+    "social-media",
+    "short-form",
+    "live-streaming",
+    "instagram",
+    "podcasts",
+    "platforms",
+    "live-streams",
+    "youtube-shorts",
+    "platform-risk",
+    "linkedin",
+    "tiktok",
+    "podcast",
+    "twitter",
+    "short-form-video",
+    "carousels",
+    "profile-optimization",
+    "livestreams"
+   ]
+  },
+  {
+   "slug": "seo-search",
+   "folder": "search",
+   "title": "SEO and search",
+   "about": "Keyword research, metadata and ranking in Google and YouTube search",
+   "tags": [
+    "seo",
+    "search",
+    "keyword-research",
+    "youtube-seo",
+    "keywords",
+    "links",
+    "chapters",
+    "descriptions",
+    "tags",
+    "google",
+    "hashtags",
+    "metadata",
+    "video-seo",
+    "description"
+   ]
+  },
+  {
+   "slug": "launches-community-events",
+   "folder": "marketing-and-sales",
+   "title": "Launches, community and events",
+   "about": "Product launches, waitlists, betas, workshops, masterminds and communities",
+   "tags": [
+    "launches",
+    "launch",
+    "events",
+    "community",
+    "product-launch",
+    "workshops",
+    "masterminds",
+    "communities",
+    "challenges",
+    "waitlist",
+    "beta"
+   ]
+  },
+  {
+   "slug": "metrics-analytics",
+   "folder": "business",
+   "title": "Metrics and analytics",
+   "about": "KPIs, dashboards, tracking, attribution and benchmarks",
+   "tags": [
+    "metrics",
+    "analytics",
+    "attribution",
+    "kpis",
+    "data",
+    "benchmarks",
+    "tracking",
+    "reporting",
+    "benchmarking",
+    "dashboards",
+    "measurement",
+    "diagnostics",
+    "audit"
+   ]
+  },
+  {
+   "slug": "unit-economics",
+   "folder": "business",
+   "title": "Unit economics",
+   "about": "LTV, CAC, margins, AOV and funnel math",
+   "tags": [
+    "unit-economics",
+    "ltv",
+    "margins",
+    "cac",
+    "roi",
+    "aov",
+    "gross-margin",
+    "ltv-cac",
+    "math",
+    "funnel-math"
+   ]
+  },
+  {
+   "slug": "testing-experimentation",
+   "folder": "business",
+   "title": "Testing and experimentation",
+   "about": "Split tests, iteration and feedback loops",
+   "tags": [
+    "testing",
+    "iteration",
+    "experimentation",
+    "split-testing",
+    "optimization",
+    "experiments",
+    "feedback-loops",
+    "ab-testing"
+   ]
+  },
+  {
+   "slug": "finance-cash-flow-legal",
+   "folder": "business",
+   "title": "Business finance, cash flow and legal",
+   "about": "Cash flow, profit, budgeting, taxes, debt, contracts and compliance",
+   "tags": [
+    "cash-flow",
+    "finance",
+    "profit",
+    "spending",
+    "taxes",
+    "revenue",
+    "debt",
+    "costs",
+    "budget",
+    "budgeting",
+    "forecasting",
+    "profitability",
+    "frugality",
+    "capital-allocation",
+    "reinvestment",
+    "cost",
+    "capex",
+    "recession",
+    "legal",
+    "contracts",
+    "compliance",
+    "copyright"
+   ]
+  },
+  {
+   "slug": "fundraising-exits",
+   "folder": "business",
+   "title": "Fundraising, valuation and exits",
+   "about": "Bootstrapping vs raising, valuation, M&A, due diligence and selling the company",
+   "tags": [
+    "exit",
+    "valuation",
+    "exits",
+    "due-diligence",
+    "acquisitions",
+    "m-a",
+    "fundraising",
+    "bootstrapping",
+    "capital",
+    "deals",
+    "deal-structure",
+    "succession",
+    "enterprise-value",
+    "lending",
+    "financing",
+    "investors",
+    "bankers",
+    "rollups",
+    "private-equity",
+    "deal-flow",
+    "consolidation"
+   ]
+  },
+  {
+   "slug": "personal-finance",
+   "folder": "business",
+   "title": "Personal finance and wealth",
+   "about": "Founder income, saving, investing and building wealth",
+   "tags": [
+    "investing",
+    "personal-finance",
+    "wealth",
+    "income",
+    "real-estate",
+    "money",
+    "portfolio",
+    "saving",
+    "passive-income",
+    "savings",
+    "investment",
+    "diversification",
+    "assets"
+   ]
+  },
+  {
+   "slug": "scaling-growth",
+   "folder": "business",
+   "title": "Scaling and growth",
+   "about": "Breaking plateaus, removing bottlenecks and expanding",
+   "tags": [
+    "scaling",
+    "growth",
+    "leverage",
+    "constraints",
+    "expansion",
+    "bottlenecks",
+    "franchising",
+    "growth-stages",
+    "scalability",
+    "multi-location",
+    "plateau",
+    "plateaus",
+    "scale"
+   ]
+  },
+  {
+   "slug": "learning-career",
+   "folder": "business",
+   "title": "Learning, skills and career",
+   "about": "Skill building, self-improvement, books and career paths",
+   "tags": [
+    "learning",
+    "skills",
+    "career",
+    "education",
+    "skill-building",
+    "careers",
+    "advice",
+    "practice",
+    "books",
+    "curiosity",
+    "career-growth",
+    "mistakes",
+    "self-improvement",
+    "fundamentals",
+    "career-paths",
+    "self-investment",
+    "teaching",
+    "experience",
+    "career-path",
+    "self-development"
+   ]
+  },
+  {
+   "slug": "relationships-mentors",
+   "folder": "business",
+   "title": "Relationships, networking and mentors",
+   "about": "Building a network and finding mentors and advisors",
+   "tags": [
+    "relationships",
+    "networking",
+    "mentorship",
+    "mentors",
+    "advisors",
+    "network"
+   ]
+  },
+  {
+   "slug": "product-strategy-and-value",
+   "folder": "design",
+   "title": "Define product strategy and customer value",
+   "about": "Decide what to build, which outcomes to deliver, and how the product will grow.",
+   "tags": [
+    "saas",
+    "b2b",
+    "strategy",
+    "value-proposition",
+    "product-strategy",
+    "benefits",
+    "goals",
+    "features",
+    "customer-outcomes",
+    "entrepreneurship",
+    "product-value",
+    "product-development",
+    "customer-value",
+    "product",
+    "business-value",
+    "growth",
+    "moat"
+   ]
+  },
+  {
+   "slug": "understand-your-customers",
+   "folder": "design",
+   "title": "Understand your customers",
+   "about": "Identify customer segments, needs, motivations, language, and buying intent.",
+   "tags": [
+    "customer-research",
+    "segmentation",
+    "audience",
+    "audience-research",
+    "context",
+    "personas",
+    "social-listening",
+    "voice-of-customer",
+    "user-intent",
+    "customer-insights",
+    "customer-pain",
+    "customer-motivation",
+    "pain-points",
+    "user-needs",
+    "review-mining",
+    "intent"
+   ]
+  },
+  {
+   "slug": "customer-interviews-and-surveys",
+   "folder": "design",
+   "title": "Run customer interviews and surveys",
+   "about": "Plan research, ask useful questions, and analyze evidence without misleading yourself.",
+   "tags": [
+    "research",
+    "surveys",
+    "interviews",
+    "user-research",
+    "research-bias",
+    "sample-size",
+    "evidence",
+    "research-planning",
+    "ux-research",
+    "survey-design",
+    "customer-interviews",
+    "questioning",
+    "question-design",
+    "sampling",
+    "survey-analysis",
+    "analysis",
+    "discovery"
+   ]
+  },
+  {
+   "slug": "usability-testing",
+   "folder": "design",
+   "title": "Test whether people can use your product",
+   "about": "Validate designs with realistic tasks and evaluate whether users can complete them.",
+   "tags": [
+    "usability-testing",
+    "user-testing",
+    "validation",
+    "task-design",
+    "task-analysis",
+    "task-success",
+    "evaluation"
+   ]
+  },
+  {
+   "slug": "positioning-and-competition",
+   "folder": "design",
+   "title": "Position your product against alternatives",
+   "about": "Research competitors and make your product's differentiation clear.",
+   "tags": [
+    "positioning",
+    "differentiation",
+    "competitor-research",
+    "competition",
+    "competitive-analysis",
+    "competitive-research",
+    "competitors",
+    "comparison",
+    "benchmarking"
+   ]
+  },
+  {
+   "slug": "copywriting-and-messaging",
+   "folder": "design",
+   "title": "Write clearer, more persuasive copy",
+   "about": "Develop messages, headlines, stories, and microcopy that address customer objections.",
+   "tags": [
+    "copywriting",
+    "messaging",
+    "headlines",
+    "storytelling",
+    "microcopy",
+    "writing",
+    "copy",
+    "customer-language",
+    "brand-voice",
+    "objections"
+   ]
+  },
+  {
+   "slug": "conversion-psychology",
+   "folder": "design",
+   "title": "Use customer psychology to improve conversion",
+   "about": "Understand emotions, motivations, perceived value, and the triggers behind buying decisions.",
+   "tags": [
+    "emotional-targeting",
+    "persuasion",
+    "emotions",
+    "psychology",
+    "emotion",
+    "scarcity",
+    "incentives",
+    "self-image",
+    "liking",
+    "urgency",
+    "motivation",
+    "purchase-triggers",
+    "social-image",
+    "customer-psychology",
+    "reciprocity",
+    "commitment",
+    "buyer-psychology",
+    "perceived-value",
+    "uncertainty",
+    "risk"
+   ]
+  },
+  {
+   "slug": "conversion-funnels",
+   "folder": "design",
+   "title": "Find and fix conversion friction",
+   "about": "Improve the customer journey from initial interest through successful conversion.",
+   "tags": [
+    "conversion",
+    "funnels",
+    "friction",
+    "optimization",
+    "cro",
+    "thank-you-pages",
+    "bounce-rate",
+    "buyer-journey",
+    "customer-journey"
+   ]
+  },
+  {
+   "slug": "ab-testing-and-experimentation",
+   "folder": "design",
+   "title": "Run useful conversion experiments",
+   "about": "Turn hypotheses into tests that reveal which changes actually improve results.",
+   "tags": [
+    "testing",
+    "experimentation",
+    "ab-testing",
+    "hypotheses"
+   ]
+  },
+  {
+   "slug": "analytics-and-ux-impact",
+   "folder": "design",
+   "title": "Measure product and UX impact",
+   "about": "Track behavior, attribute conversions, and connect interface changes to business results.",
+   "tags": [
+    "analytics",
+    "ux-metrics",
+    "measurement",
+    "events",
+    "attribution",
+    "reporting",
+    "metrics",
+    "heatmaps",
+    "tracking",
+    "business-impact",
+    "utm",
+    "conversion-tracking",
+    "session-recordings",
+    "ux-impact",
+    "scroll-depth",
+    "user-behavior",
+    "gtm"
+   ]
+  },
+  {
+   "slug": "lead-generation-and-sales",
+   "folder": "design",
+   "title": "Get and qualify sales leads",
+   "about": "Use outreach, referrals, partnerships, and lead magnets to attract suitable customers.",
+   "tags": [
+    "sales",
+    "outreach",
+    "lead-generation",
+    "lead-magnets",
+    "referrals",
+    "acquisition",
+    "client-acquisition",
+    "traffic",
+    "lead-quality",
+    "qualification",
+    "follow-up",
+    "partnerships"
+   ]
+  },
+  {
+   "slug": "content-and-audience-growth",
+   "folder": "design",
+   "title": "Grow an audience with content",
+   "about": "Plan, publish, distribute, and repurpose content across search and community channels.",
+   "tags": [
+    "content",
+    "distribution",
+    "content-strategy",
+    "seo",
+    "content-marketing",
+    "social-media",
+    "community",
+    "education",
+    "awareness",
+    "search-intent",
+    "communities",
+    "publishing",
+    "newsletters",
+    "keyword-research",
+    "repurposing",
+    "content-planning",
+    "reddit",
+    "content-promotion",
+    "channels",
+    "channel-strategy",
+    "audience-building",
+    "content-ideas",
+    "content-workflow"
+   ]
+  },
+  {
+   "slug": "email-and-ad-campaigns",
+   "folder": "design",
+   "title": "Plan email and advertising campaigns",
+   "about": "Choose targeting, personalization, and campaign formats for reaching the right audience.",
+   "tags": [
+    "email",
+    "personalization",
+    "advertising",
+    "campaigns",
+    "social-ads",
+    "email-design",
+    "ads",
+    "targeting",
+    "seasonality",
+    "marketing",
+    "facebook"
+   ]
+  },
+  {
+   "slug": "pricing-and-subscriptions",
+   "folder": "design",
+   "title": "Plan pricing and subscription offers",
+   "about": "Structure offers, subscriptions, and billing to support sustainable revenue.",
+   "tags": [
+    "pricing",
+    "subscriptions",
+    "revenue",
+    "offers",
+    "billing"
+   ]
+  },
+  {
+   "slug": "landing-pages-and-homepages",
+   "folder": "design",
+   "title": "Design landing pages and homepages",
+   "about": "Structure pages and hero sections so visitors quickly understand a relevant offer.",
+   "tags": [
+    "landing-pages",
+    "web-design",
+    "hero",
+    "page-structure",
+    "placement",
+    "above-the-fold",
+    "hero-sections",
+    "websites",
+    "homepages",
+    "first-impressions",
+    "relevance",
+    "message-match"
+   ]
+  },
+  {
+   "slug": "trust-and-social-proof",
+   "folder": "design",
+   "title": "Build trust with proof",
+   "about": "Use credible testimonials, case studies, reviews, and transparent answers to reduce doubt.",
+   "tags": [
+    "trust",
+    "social-proof",
+    "case-studies",
+    "testimonials",
+    "credibility",
+    "reviews",
+    "transparency",
+    "authority",
+    "reputation",
+    "authenticity",
+    "expertise",
+    "faq"
+   ]
+  },
+  {
+   "slug": "onboarding-and-retention",
+   "folder": "design",
+   "title": "Improve onboarding and retention",
+   "about": "Help new users reach value, adopt the product, and remain successful over time.",
+   "tags": [
+    "onboarding",
+    "retention",
+    "engagement",
+    "adoption",
+    "signup",
+    "activation",
+    "churn",
+    "customer-success",
+    "lifecycle",
+    "customer-experience"
+   ]
+  },
+  {
+   "slug": "customer-feedback-and-support",
+   "folder": "design",
+   "title": "Collect feedback and support customers",
+   "about": "Create feedback and support channels that reveal problems and improve customer satisfaction.",
+   "tags": [
+    "feedback",
+    "customer-feedback",
+    "user-feedback",
+    "support",
+    "live-chat",
+    "nps"
+   ]
+  },
+  {
+   "slug": "navigation-and-information-architecture",
+   "folder": "design",
+   "title": "Organize product navigation",
+   "about": "Structure information, links, menus, and user flows so people can find their way.",
+   "tags": [
+    "navigation",
+    "information-architecture",
+    "discoverability",
+    "links",
+    "menus",
+    "urls",
+    "taxonomy",
+    "user-flows"
+   ]
+  },
+  {
+   "slug": "product-search",
+   "folder": "design",
+   "title": "Design useful product search",
+   "about": "Help users find information through autocomplete, clear results, and query refinement.",
+   "tags": [
+    "search",
+    "autocomplete",
+    "search-results",
+    "query-refinement",
+    "findability"
+   ]
+  },
+  {
+   "slug": "tables-filters-and-sorting",
+   "folder": "design",
+   "title": "Design tables, filters, and sorting",
+   "about": "Make large collections easier to browse, narrow down, and navigate.",
+   "tags": [
+    "filters",
+    "tables",
+    "data-tables",
+    "sorting",
+    "pagination",
+    "infinite-scroll",
+    "clustering"
+   ]
+  },
+  {
+   "slug": "dashboards-and-data-visualization",
+   "folder": "design",
+   "title": "Lay out dashboards and visualize data",
+   "about": "Present accurate, appropriately dense data through dashboards, charts, maps, and annotations.",
+   "tags": [
+    "dashboards",
+    "data-visualization",
+    "charts",
+    "data",
+    "maps",
+    "data-quality",
+    "density",
+    "information-density",
+    "accuracy",
+    "annotations"
+   ]
+  },
+  {
+   "slug": "enterprise-workflows",
+   "folder": "design",
+   "title": "Improve complex enterprise workflows",
+   "about": "Make operational and legacy product workflows faster through better UX and automation.",
+   "tags": [
+    "workflow",
+    "enterprise",
+    "workflows",
+    "enterprise-ux",
+    "legacy-ux",
+    "efficiency",
+    "productivity",
+    "automation"
+   ]
+  },
+  {
+   "slug": "ai-product-interfaces",
+   "folder": "design",
+   "title": "Design AI product interfaces",
+   "about": "Plan AI search, conversations, agents, feedback, and safeguards around useful user workflows.",
+   "tags": [
+    "ai",
+    "ai-interfaces",
+    "ai-search",
+    "ai-workflow",
+    "prompting",
+    "guardrails",
+    "ai-design",
+    "ai-feedback",
+    "citations",
+    "agents",
+    "ai-tools",
+    "ai-workflows",
+    "conversation-design"
+   ]
+  },
+  {
+   "slug": "forms-and-inputs",
+   "folder": "design",
+   "title": "Design forms that are easy to complete",
+   "about": "Choose clear inputs and labels while preventing errors and supporting recovery.",
+   "tags": [
+    "forms",
+    "labels",
+    "input-design",
+    "input",
+    "file-uploads",
+    "error-prevention",
+    "error-recovery",
+    "errors"
+   ]
+  },
+  {
+   "slug": "buttons-and-calls-to-action",
+   "folder": "design",
+   "title": "Design effective buttons and calls to action",
+   "about": "Make the next action clear through deliberate button and call-to-action design.",
+   "tags": [
+    "buttons",
+    "cta",
+    "calls-to-action"
+   ]
+  },
+  {
+   "slug": "ui-components",
+   "folder": "design",
+   "title": "Choose and design UI components",
+   "about": "Build familiar interface elements such as cards, dialogs, tabs, and dropdowns.",
+   "tags": [
+    "components",
+    "cards",
+    "carousels",
+    "modals",
+    "accordions",
+    "controls",
+    "lists",
+    "headers",
+    "popups",
+    "badges",
+    "overlays",
+    "dropdowns",
+    "sliders",
+    "ui-controls",
+    "tabs",
+    "avatars"
+   ]
+  },
+  {
+   "slug": "interaction-and-interface-states",
+   "folder": "design",
+   "title": "Design interactions and interface states",
+   "about": "Make controls understandable and communicate selection, status, empty states, and notifications.",
+   "tags": [
+    "interaction",
+    "interaction-design",
+    "affordances",
+    "interaction-states",
+    "states",
+    "empty-states",
+    "status",
+    "selection",
+    "selection-states",
+    "direct-manipulation",
+    "hover",
+    "user-control",
+    "notifications",
+    "web-push"
+   ]
+  },
+  {
+   "slug": "accessible-interfaces",
+   "folder": "design",
+   "title": "Make interfaces accessible",
+   "about": "Support inclusive use with readable contrast, semantic structure, keyboard access, and usable targets.",
+   "tags": [
+    "accessibility",
+    "contrast",
+    "keyboard",
+    "focus",
+    "semantics",
+    "semantic-html",
+    "focus-states",
+    "touch-targets",
+    "source-order",
+    "inclusion",
+    "ergonomics"
+   ]
+  },
+  {
+   "slug": "responsive-and-mobile-design",
+   "folder": "design",
+   "title": "Adapt layouts for mobile and different screens",
+   "about": "Use responsive rules and sizing strategies that work across devices and containers.",
+   "tags": [
+    "responsive-design",
+    "mobile",
+    "responsive",
+    "mobile-layouts",
+    "viewport-units",
+    "breakpoints",
+    "viewport",
+    "containers",
+    "media-queries",
+    "container-queries",
+    "cross-platform"
+   ]
+  },
+  {
+   "slug": "layout-spacing-and-hierarchy",
+   "folder": "design",
+   "title": "Improve layout, spacing, and visual hierarchy",
+   "about": "Arrange, align, group, and size interface elements so their relative importance is clear.",
+   "tags": [
+    "layout",
+    "visual-hierarchy",
+    "spacing",
+    "alignment",
+    "sizing",
+    "composition",
+    "grouping",
+    "hierarchy",
+    "overlap",
+    "information-hierarchy",
+    "proportion",
+    "asymmetry",
+    "whitespace",
+    "overflow"
+   ]
+  },
+  {
+   "slug": "css-grid-and-intrinsic-layouts",
+   "folder": "design",
+   "title": "Build layouts with Grid and Flexbox",
+   "about": "Use modern layout primitives and intrinsic sizing instead of brittle positioning rules.",
+   "tags": [
+    "css-grid",
+    "flexbox",
+    "intrinsic-sizing",
+    "grids",
+    "intrinsic-layout",
+    "columns",
+    "minmax",
+    "auto-placement",
+    "grid-lines",
+    "grid",
+    "subgrid"
+   ]
+  },
+  {
+   "slug": "css-and-browser-compatibility",
+   "folder": "design",
+   "title": "Write CSS that works across browsers",
+   "about": "Apply modern CSS and web standards with sensible fallbacks and predictable styling rules.",
+   "tags": [
+    "css",
+    "browser-support",
+    "html",
+    "progressive-enhancement",
+    "fallbacks",
+    "feature-queries",
+    "web-standards",
+    "compatibility",
+    "modern-css",
+    "css-variables",
+    "css-units",
+    "browsers",
+    "specificity",
+    "selectors",
+    "safari",
+    "standards",
+    "styling"
+   ]
+  },
+  {
+   "slug": "typography-and-readability",
+   "folder": "design",
+   "title": "Choose readable typography",
+   "about": "Use fonts and headings that make interface text comfortable to read and scan.",
+   "tags": [
+    "typography",
+    "readability",
+    "fonts",
+    "headings",
+    "scanning"
+   ]
+  },
+  {
+   "slug": "color-and-themes",
+   "folder": "design",
+   "title": "Choose colors and build themes",
+   "about": "Create coherent palettes, backgrounds, gradients, and dark-mode treatments.",
+   "tags": [
+    "color",
+    "gradients",
+    "backgrounds",
+    "dark-mode",
+    "theming"
+   ]
+  },
+  {
+   "slug": "surfaces-depth-and-effects",
+   "folder": "design",
+   "title": "Add borders, depth, and visual effects",
+   "about": "Use surface treatments and dimensional cues to distinguish elements without unnecessary decoration.",
+   "tags": [
+    "shadows",
+    "borders",
+    "depth",
+    "lighting",
+    "css-shapes",
+    "glassmorphism",
+    "blur",
+    "decoration",
+    "shapes",
+    "masking",
+    "blend-modes",
+    "layers",
+    "skeuomorphism",
+    "neumorphism",
+    "geometry",
+    "layering",
+    "blending-modes",
+    "perspective",
+    "border-radius",
+    "inner-shadows",
+    "visual-effects",
+    "texture",
+    "shading",
+    "visual-depth",
+    "spatial-design",
+    "opacity"
+   ]
+  },
+  {
+   "slug": "images-icons-and-product-visuals",
+   "folder": "design",
+   "title": "Create and choose product visuals",
+   "about": "Use images, icons, illustrations, demos, and media that explain and support the product.",
+   "tags": [
+    "images",
+    "icons",
+    "imagery",
+    "photography",
+    "video",
+    "illustration",
+    "svg",
+    "audio",
+    "product-imagery",
+    "screenshots",
+    "product-illustration",
+    "thumbnails",
+    "hero-images",
+    "vector-editing",
+    "product-visuals",
+    "hero-visuals",
+    "cropping",
+    "product-demos",
+    "faces",
+    "spline",
+    "3d-modeling",
+    "aspect-ratios",
+    "aspect-ratio"
+   ]
+  },
+  {
+   "slug": "animation-and-scrolling",
+   "folder": "design",
+   "title": "Use animation and scrolling deliberately",
+   "about": "Add motion and microinteractions with appropriate timing and clear behavioral purpose.",
+   "tags": [
+    "animation",
+    "scrolling",
+    "scroll-animation",
+    "motion-design",
+    "microinteractions",
+    "timing",
+    "transforms",
+    "parallax"
+   ]
+  },
+  {
+   "slug": "brand-and-art-direction",
+   "folder": "design",
+   "title": "Set your brand's visual direction",
+   "about": "Develop a recognizable identity and choose a visual style appropriate to your product.",
+   "tags": [
+    "branding",
+    "art-direction",
+    "brand",
+    "visual-style",
+    "creative",
+    "editorial-design",
+    "logos",
+    "identity",
+    "brutalism"
+   ]
+  },
+  {
+   "slug": "design-systems-and-reuse",
+   "folder": "design",
+   "title": "Build a consistent design system",
+   "about": "Standardize tokens, patterns, variants, and reusable assets across the interface.",
+   "tags": [
+    "consistency",
+    "design-systems",
+    "design-tokens",
+    "visual-consistency",
+    "variants",
+    "reusability",
+    "reuse",
+    "templates",
+    "design-patterns"
+   ]
+  },
+  {
+   "slug": "tailwind-ui-development",
+   "folder": "design",
+   "title": "Build interfaces with Tailwind",
+   "about": "Use the Tailwind ecosystem and supporting tools to implement product interfaces.",
+   "tags": [
+    "tailwind",
+    "tailwind-css",
+    "headless-ui",
+    "postcss"
+   ]
+  },
+  {
+   "slug": "frontend-frameworks-and-state",
+   "folder": "design",
+   "title": "Implement the frontend and manage state",
+   "about": "Build web applications with frameworks, routing, rendering, and state management.",
+   "tags": [
+    "vue",
+    "react",
+    "state",
+    "javascript",
+    "vue-js",
+    "front-end",
+    "web-apps",
+    "development",
+    "frameworks",
+    "state-management",
+    "routing",
+    "server-rendering",
+    "elixir"
+   ]
+  },
+  {
+   "slug": "software-architecture-and-maintenance",
+   "folder": "design",
+   "title": "Keep product code maintainable",
+   "about": "Structure models, APIs, integrations, and dependencies so the product can evolve reliably.",
+   "tags": [
+    "architecture",
+    "maintainability",
+    "api-design",
+    "domain-modeling",
+    "data-modeling",
+    "dependencies",
+    "encapsulation",
+    "slots",
+    "abstraction",
+    "interoperability",
+    "code-organization",
+    "integrations",
+    "algorithms",
+    "pattern-matching",
+    "functions",
+    "dependency-injection",
+    "coupling",
+    "graphql",
+    "controllers",
+    "imports",
+    "integration",
+    "portability",
+    "refactoring",
+    "maintenance",
+    "migration",
+    "self-hosting"
+   ]
+  },
+  {
+   "slug": "performance-debugging-and-quality-assurance",
+   "folder": "design",
+   "title": "Improve performance and prevent bugs",
+   "about": "Diagnose issues, test edge cases, and keep production interfaces fast and reliable.",
+   "tags": [
+    "performance",
+    "debugging",
+    "reliability",
+    "resilience",
+    "tdd",
+    "quality-control",
+    "quality-assurance",
+    "production",
+    "verification",
+    "latency",
+    "diagnostics",
+    "diagnosis",
+    "bug-reporting",
+    "page-speed",
+    "layout-shift",
+    "edge-cases"
+   ]
+  },
+  {
+   "slug": "wireframes-and-prototypes",
+   "folder": "design",
+   "title": "Explore ideas with wireframes and prototypes",
+   "about": "Use sketches, mockups, and design tools to work through interface ideas before implementation.",
+   "tags": [
+    "prototyping",
+    "figma",
+    "mockups",
+    "design-tools",
+    "wireframes",
+    "prototypes",
+    "sketching"
+   ]
+  },
+  {
+   "slug": "design-process-and-redesigns",
+   "folder": "design",
+   "title": "Plan and execute design changes",
+   "about": "Move from ideas and audits through iteration, implementation, and launch.",
+   "tags": [
+    "design-process",
+    "iteration",
+    "redesign",
+    "ideation",
+    "process",
+    "design-workflow",
+    "refinement",
+    "audits",
+    "execution",
+    "design-implementation",
+    "implementation",
+    "shipping",
+    "launch"
+   ]
+  },
+  {
+   "slug": "prioritization-and-project-planning",
+   "folder": "design",
+   "title": "Prioritize and scope product work",
+   "about": "Frame problems, weigh tradeoffs, and plan work within available time, budget, and capacity.",
+   "tags": [
+    "prioritization",
+    "planning",
+    "decision-making",
+    "scope",
+    "requirements",
+    "tradeoffs",
+    "problem-framing",
+    "project-scope",
+    "resources",
+    "capacity",
+    "budgeting",
+    "scheduling",
+    "organization",
+    "operations"
+   ]
+  },
+  {
+   "slug": "team-collaboration-and-handoff",
+   "folder": "design",
+   "title": "Align the team and hand off designs",
+   "about": "Coordinate stakeholders, clarify ownership, and communicate design decisions through delivery.",
+   "tags": [
+    "collaboration",
+    "communication",
+    "stakeholders",
+    "team-alignment",
+    "teams",
+    "delegation",
+    "teamwork",
+    "leadership",
+    "handoff",
+    "design-handoff",
+    "developer-handoff",
+    "developer-feedback",
+    "ownership",
+    "meetings",
+    "relationships",
+    "clarification"
+   ]
+  },
+  {
+   "slug": "hiring-and-design-careers",
+   "folder": "design",
+   "title": "Hire designers and understand design careers",
+   "about": "Navigate recruiting, candidate presentation, and career paths in design and UX.",
+   "tags": [
+    "hiring",
+    "recruitment",
+    "careers",
+    "ux-careers",
+    "career",
+    "resumes"
+   ]
+  },
+  {
+   "slug": "portfolios-and-consulting",
+   "folder": "design",
+   "title": "Evaluate portfolios and manage consulting work",
+   "about": "Present expertise and manage freelance or consulting relationships and deliverables.",
+   "tags": [
+    "portfolios",
+    "portfolio",
+    "freelancing",
+    "personal-branding",
+    "client-work",
+    "client-feedback",
+    "consulting",
+    "contracts",
+    "networking",
+    "presentation"
+   ]
+  },
+  {
+   "slug": "privacy-access-and-ethics",
+   "folder": "design",
+   "title": "Handle privacy, access, and ethical risks",
+   "about": "Design responsible experiences around consent, identity, permissions, and harmful behavior.",
+   "tags": [
+    "privacy",
+    "ethics",
+    "bias",
+    "consent",
+    "authentication",
+    "login",
+    "permissions",
+    "moderation"
+   ]
+  },
+  {
+   "slug": "localization-and-internationalization",
+   "folder": "design",
+   "title": "Prepare the interface for different languages",
+   "about": "Adapt content and layout for international audiences and writing directions.",
+   "tags": [
+    "localization",
+    "internationalization",
+    "writing-modes"
+   ]
+  },
+  {
+   "slug": "interface-content-and-structure",
+   "folder": "design",
+   "title": "Structure and manage interface content",
+   "about": "Organize, name, edit, and format content so users can understand and navigate it.",
+   "tags": [
+    "content-design",
+    "content-structure",
+    "content-hierarchy",
+    "content-priority",
+    "editing",
+    "naming",
+    "formatting",
+    "user-content",
+    "cms",
+    "wordpress",
+    "metadata"
+   ]
+  },
+  {
+   "slug": "settings-and-configuration",
+   "folder": "design",
+   "title": "Design settings and configuration",
+   "about": "Choose sensible defaults and make product customization understandable.",
+   "tags": [
+    "configuration",
+    "settings",
+    "customization",
+    "defaults",
+    "configurators"
+   ]
+  },
+  {
+   "slug": "simplify-the-user-experience",
+   "folder": "design",
+   "title": "Simplify the user experience",
+   "about": "Reduce cognitive effort and complexity while keeping important information and actions visible.",
+   "tags": [
+    "usability",
+    "ux",
+    "user-experience",
+    "cognitive-load",
+    "clarity",
+    "attention",
+    "progressive-disclosure",
+    "simplicity",
+    "complexity",
+    "simplification",
+    "expectations",
+    "memory",
+    "visual-clarity",
+    "visibility"
+   ]
+  },
+  {
+   "slug": "checkout-and-purchase-experiences",
+   "folder": "design",
+   "title": "Improve checkout and purchase experiences",
+   "about": "Design product pages, payment steps, and promotions that help customers complete purchases.",
+   "tags": [
+    "checkout",
+    "e-commerce",
+    "ecommerce",
+    "product-pages",
+    "payments",
+    "coupons"
+   ]
+  },
+  {
+   "slug": "design-skills-and-quality",
+   "folder": "design",
+   "title": "Build design skills and judge UI quality",
+   "about": "Develop practical design judgment through learning, critique, and deliberate practice.",
+   "tags": [
+    "visual-design",
+    "ui-design",
+    "design",
+    "product-design",
+    "learning",
+    "practice",
+    "design-skills",
+    "skills",
+    "courses",
+    "creativity",
+    "design-critique",
+    "design-rationale",
+    "quality",
+    "design-practice",
+    "design-quality",
+    "design-judgment",
+    "experience",
+    "design-decisions",
+    "problem-solving",
+    "interfaces",
+    "interface-design",
+    "ui",
+    "perceived-quality"
+   ]
+  },
+  {
+   "slug": "developer-tools-and-documentation",
+   "folder": "design",
+   "title": "Choose developer tools and document the work",
+   "about": "Improve development workflows with appropriate tooling, plugins, and documentation.",
+   "tags": [
+    "tooling",
+    "developer-tools",
+    "devtools",
+    "tools",
+    "developer-experience",
+    "plugins",
+    "documentation",
+    "vite"
+   ]
+  },
+  {
+   "slug": "plan-for-ai-search",
+   "folder": "search",
+   "title": "Plan for AI search",
+   "about": "Understand how AI answers change discovery and where AI-search optimization fits in your marketing.",
+   "tags": [
+    "ai-search",
+    "geo",
+    "aeo",
+    "chatgpt"
+   ]
+  },
+  {
+   "slug": "prioritize-seo-work",
+   "folder": "search",
+   "title": "Prioritize SEO work",
+   "about": "Choose which search improvements to implement first with limited founder time and resources.",
+   "tags": [
+    "seo",
+    "prioritization",
+    "implementation"
+   ]
+  },
+  {
+   "slug": "track-ai-search-visibility",
+   "folder": "search",
+   "title": "Track AI-search visibility",
+   "about": "Monitor relevant prompts and search results to see where your product appears over time.",
+   "tags": [
+    "search-measurement",
+    "prompt-tracking",
+    "ai-visibility",
+    "rank-tracking"
+   ]
+  },
+  {
+   "slug": "track-citations-and-brand-mentions",
+   "folder": "search",
+   "title": "Track citations and brand mentions",
+   "about": "Distinguish linked citations from unlinked mentions when checking whether AI answers reference your business.",
+   "tags": [
+    "citations",
+    "brand-mentions"
+   ]
+  },
+  {
+   "slug": "attribute-results-from-ai-search",
+   "folder": "search",
+   "title": "Attribute results from AI search",
+   "about": "Measure visits and downstream actions while accounting for discovery that happens without a click.",
+   "tags": [
+    "attribution",
+    "analytics",
+    "measurement",
+    "zero-click"
+   ]
+  },
+  {
+   "slug": "connect-search-work-to-revenue",
+   "folder": "search",
+   "title": "Connect search work to revenue",
+   "about": "Judge search investments by business outcomes rather than visibility alone.",
+   "tags": [
+    "business-outcomes",
+    "revenue"
+   ]
+  },
+  {
+   "slug": "generate-b2b-leads",
+   "folder": "search",
+   "title": "Generate B2B leads",
+   "about": "Use search discovery and AI recommendations to attract qualified prospects for your SaaS.",
+   "tags": [
+    "lead-generation",
+    "b2b"
+   ]
+  },
+  {
+   "slug": "improve-visitor-conversion",
+   "folder": "search",
+   "title": "Improve visitor conversion",
+   "about": "Make the experience after discovery more likely to produce a signup, demo request, or enquiry.",
+   "tags": [
+    "conversion",
+    "conversions",
+    "user-experience"
+   ]
+  },
+  {
+   "slug": "research-your-audience",
+   "folder": "search",
+   "title": "Research your audience",
+   "about": "Learn who your customers are, what they need, and which questions they want answered.",
+   "tags": [
+    "customer-research",
+    "audience-research",
+    "user-research"
+   ]
+  },
+  {
+   "slug": "map-the-customer-discovery-journey",
+   "folder": "search",
+   "title": "Map the customer discovery journey",
+   "about": "Understand how buyers move between AI answers, search results, and other touchpoints before deciding.",
+   "tags": [
+    "user-behaviour",
+    "customer-journey"
+   ]
+  },
+  {
+   "slug": "clarify-product-positioning",
+   "folder": "search",
+   "title": "Clarify product positioning",
+   "about": "Make your product's value and differentiation consistent wherever buyers encounter your brand.",
+   "tags": [
+    "positioning",
+    "brand-consistency"
+   ]
+  },
+  {
+   "slug": "research-search-competitors",
+   "folder": "search",
+   "title": "Research search competitors",
+   "about": "Compare competing products and sources to find weaknesses and opportunities in your search presence.",
+   "tags": [
+    "competitive-research",
+    "competitive-analysis"
+   ]
+  },
+  {
+   "slug": "research-prompts-and-related-queries",
+   "folder": "search",
+   "title": "Research prompts and related queries",
+   "about": "Identify buyer prompts and the additional queries AI systems may use to assemble an answer.",
+   "tags": [
+    "prompt-research",
+    "query-fan-out",
+    "query-fanout"
+   ]
+  },
+  {
+   "slug": "plan-and-audit-content",
+   "folder": "search",
+   "title": "Plan and audit content",
+   "about": "Review existing content, identify missing coverage, and decide what to create or update.",
+   "tags": [
+    "content-strategy",
+    "content",
+    "content-gaps",
+    "content-audits"
+   ]
+  },
+  {
+   "slug": "write-content-ai-can-extract",
+   "folder": "search",
+   "title": "Write content AI can extract",
+   "about": "Structure clear, self-contained explanations that search and AI systems can readily reuse.",
+   "tags": [
+    "content-writing",
+    "content-structure",
+    "extractability"
+   ]
+  },
+  {
+   "slug": "use-ai-for-content-production",
+   "folder": "search",
+   "title": "Use AI for content production",
+   "about": "Use AI to assist content creation while retaining human editorial review.",
+   "tags": [
+    "ai-content",
+    "human-review"
+   ]
+  },
+  {
+   "slug": "set-content-quality-checks",
+   "folder": "search",
+   "title": "Set content quality checks",
+   "about": "Establish repeatable checks for accuracy, usefulness, and publishing quality.",
+   "tags": [
+    "content-quality",
+    "quality-control",
+    "quality-assurance"
+   ]
+  },
+  {
+   "slug": "demonstrate-expertise-and-experience",
+   "folder": "search",
+   "title": "Demonstrate expertise and experience",
+   "about": "Show credible subject knowledge and firsthand experience, especially on high-stakes topics.",
+   "tags": [
+    "expertise",
+    "eeat",
+    "firsthand-experience",
+    "ymyl"
+   ]
+  },
+  {
+   "slug": "build-authority-with-digital-pr",
+   "folder": "search",
+   "title": "Build authority with digital PR",
+   "about": "Earn relevant third-party coverage that strengthens your standing as a source.",
+   "tags": [
+    "digital-pr",
+    "authority"
+   ]
+  },
+  {
+   "slug": "build-brand-trust-and-reputation",
+   "folder": "search",
+   "title": "Build brand trust and reputation",
+   "about": "Strengthen the reviews and credibility signals buyers and search systems encounter about your company.",
+   "tags": [
+    "reputation",
+    "reviews",
+    "brand-trust",
+    "trust",
+    "credibility"
+   ]
+  },
+  {
+   "slug": "publish-original-research",
+   "folder": "search",
+   "title": "Publish original research",
+   "about": "Create defensible findings and explain your methods so others have a reason to reference your work.",
+   "tags": [
+    "original-research",
+    "research-methods"
+   ]
+  },
+  {
+   "slug": "distribute-content-beyond-your-site",
+   "folder": "search",
+   "title": "Distribute content beyond your site",
+   "about": "Get useful content in front of relevant audiences through external channels and communities.",
+   "tags": [
+    "distribution",
+    "content-distribution",
+    "community"
+   ]
+  },
+  {
+   "slug": "use-video-for-search-discovery",
+   "folder": "search",
+   "title": "Use video for search discovery",
+   "about": "Use YouTube and other video content to answer audience questions and expand discovery.",
+   "tags": [
+    "youtube",
+    "video"
+   ]
+  },
+  {
+   "slug": "scale-pages-with-programmatic-seo",
+   "folder": "search",
+   "title": "Scale pages with programmatic SEO",
+   "about": "Plan repeatable page creation around useful data and distinct search needs.",
+   "tags": [
+    "programmatic-seo"
+   ]
+  },
+  {
+   "slug": "make-your-site-crawlable-and-indexable",
+   "folder": "search",
+   "title": "Make your site crawlable and indexable",
+   "about": "Help search systems discover, access, and index important pages through sound technical foundations.",
+   "tags": [
+    "technical-seo",
+    "crawling",
+    "indexing",
+    "internal-links"
+   ]
+  },
+  {
+   "slug": "check-javascript-content-accessibility",
+   "folder": "search",
+   "title": "Check JavaScript content accessibility",
+   "about": "Verify that important content is available to crawlers rather than depending entirely on browser rendering.",
+   "tags": [
+    "javascript"
+   ]
+  },
+  {
+   "slug": "add-structured-data-and-clear-entities",
+   "folder": "search",
+   "title": "Add structured data and clear entities",
+   "about": "Describe your company, products, and content in ways that machines can interpret consistently.",
+   "tags": [
+    "structured-data",
+    "entities"
+   ]
+  },
+  {
+   "slug": "understand-ai-content-retrieval",
+   "folder": "search",
+   "title": "Understand AI content retrieval",
+   "about": "Learn how retrieval, embeddings, and RAG affect which information reaches an AI answer.",
+   "tags": [
+    "retrieval",
+    "rag",
+    "embeddings"
+   ]
+  },
+  {
+   "slug": "prepare-your-site-for-ai-agents",
+   "folder": "search",
+   "title": "Prepare your site for AI agents",
+   "about": "Understand how autonomous agents access information and interact with websites.",
+   "tags": [
+    "agents"
+   ]
+  },
+  {
+   "slug": "get-products-discovered-in-ai-shopping",
+   "folder": "search",
+   "title": "Get products discovered in AI shopping",
+   "about": "Understand how shopping assistants discover, compare, and recommend products.",
+   "tags": [
+    "ecommerce",
+    "agentic-commerce",
+    "ai-shopping"
+   ]
+  },
+  {
+   "slug": "maintain-product-data-and-feeds",
+   "folder": "search",
+   "title": "Maintain product data and feeds",
+   "about": "Keep product information accurate and accessible for discovery and recommendation systems.",
+   "tags": [
+    "product-feeds",
+    "product-data"
+   ]
+  },
+  {
+   "slug": "respond-to-search-algorithm-updates",
+   "folder": "search",
+   "title": "Respond to search algorithm updates",
+   "about": "Assess visibility changes and decide whether algorithm updates warrant changes to your site.",
+   "tags": [
+    "algorithm-updates",
+    "core-updates"
+   ]
+  },
+  {
+   "slug": "avoid-search-spam-tactics",
+   "folder": "search",
+   "title": "Avoid search spam tactics",
+   "about": "Recognize manipulative optimization approaches and evaluate their policy and reputation risks.",
+   "tags": [
+    "spam",
+    "spam-policies"
+   ]
+  },
+  {
+   "slug": "run-search-experiments",
+   "folder": "search",
+   "title": "Run search experiments",
+   "about": "Test changes systematically before treating search or AI-visibility claims as reliable.",
+   "tags": [
+    "testing",
+    "experimentation"
+   ]
+  },
+  {
+   "slug": "automate-repeatable-marketing-work",
+   "folder": "search",
+   "title": "Automate repeatable marketing work",
+   "about": "Use AI-assisted automation for recurring tasks that otherwise consume a small team's time.",
+   "tags": [
+    "automation",
+    "ai-workflows"
+   ]
+  },
+  {
+   "slug": "organize-small-team-marketing-work",
+   "folder": "search",
+   "title": "Organize small-team marketing work",
+   "about": "Define workflows, responsibilities, and handoffs so research, publishing, and measurement stay coordinated.",
+   "tags": [
+    "workflows",
+    "marketing-operations",
+    "operations",
+    "team-alignment"
+   ]
+  },
+  {
+   "slug": "control-ai-and-search-costs",
+   "folder": "search",
+   "title": "Control AI and search costs",
+   "about": "Keep the costs of AI-assisted search and marketing work within a sustainable budget.",
+   "tags": [
+    "cost-control"
+   ]
+  },
+  {
+   "slug": "using-coding-agents",
+   "folder": "ai-engineering",
+   "title": "Using coding agents",
+   "about": "How to get real work done with AI coding agents, including agents that operate a computer",
+   "tags": [
+    "coding-agents",
+    "computer-use"
+   ]
+  },
+  {
+   "slug": "choosing-ai-models",
+   "folder": "ai-engineering",
+   "title": "Choosing an AI model",
+   "about": "Picking the right model and provider for a task",
+   "tags": [
+    "model-choice",
+    "ai-providers"
+   ]
+  },
+  {
+   "slug": "ai-model-costs",
+   "folder": "ai-engineering",
+   "title": "AI model costs",
+   "about": "What models really cost to run, including reasoning-token spend",
+   "tags": [
+    "model-cost",
+    "reasoning-tokens"
+   ]
+  },
+  {
+   "slug": "agent-harnesses",
+   "folder": "ai-engineering",
+   "title": "Agent harnesses",
+   "about": "The tools and wrappers that run coding agents and how they compare",
+   "tags": [
+    "agent-harnesses"
+   ]
+  },
+  {
+   "slug": "sub-agents-and-agent-loops",
+   "folder": "ai-engineering",
+   "title": "Sub-agents and agent loops",
+   "about": "Splitting work across sub-agents and running agents in long loops",
+   "tags": [
+    "sub-agents",
+    "agent-loops"
+   ]
+  },
+  {
+   "slug": "agent-skills-and-mcp",
+   "folder": "ai-engineering",
+   "title": "Agent skills and MCP",
+   "about": "Giving agents reusable skills and tool access through MCP",
+   "tags": [
+    "skills",
+    "agent-skills",
+    "mcp"
+   ]
+  },
+  {
+   "slug": "agents-md-and-documentation",
+   "folder": "ai-engineering",
+   "title": "AGENTS.md and documentation",
+   "about": "Writing docs and instruction files that agents and humans can follow",
+   "tags": [
+    "agents-md",
+    "documentation"
+   ]
+  },
+  {
+   "slug": "context-and-agent-memory",
+   "folder": "ai-engineering",
+   "title": "Context and agent memory",
+   "about": "Managing context windows and what agents remember between sessions",
+   "tags": [
+    "context-management",
+    "context",
+    "agent-memory"
+   ]
+  },
+  {
+   "slug": "prompting-and-reasoning-effort",
+   "folder": "ai-engineering",
+   "title": "Prompting and reasoning effort",
+   "about": "How to write prompts and set reasoning effort for better output",
+   "tags": [
+    "prompting",
+    "reasoning-effort"
+   ]
+  },
+  {
+   "slug": "developer-tools",
+   "folder": "ai-engineering",
+   "title": "Developer tools",
+   "about": "Which dev tools are worth adopting and how to evaluate them",
+   "tags": [
+    "developer-tools"
+   ]
+  },
+  {
+   "slug": "usage-limits-and-subscriptions",
+   "folder": "ai-engineering",
+   "title": "Usage limits and subscriptions",
+   "about": "Working within AI plan limits and choosing subscriptions",
+   "tags": [
+    "usage-limits",
+    "subscriptions"
+   ]
+  },
+  {
+   "slug": "building-ai-products",
+   "folder": "ai-engineering",
+   "title": "Building AI products",
+   "about": "Shipping products that are built on AI models",
+   "tags": [
+    "ai-products"
+   ]
+  },
+  {
+   "slug": "product-design",
+   "folder": "ai-engineering",
+   "title": "Product design",
+   "about": "Designing product experiences that users understand",
+   "tags": [
+    "product-design"
+   ]
+  },
+  {
+   "slug": "business-and-product-strategy",
+   "folder": "ai-engineering",
+   "title": "Business and product strategy",
+   "about": "Where to compete and what to build next",
+   "tags": [
+    "strategy",
+    "product-strategy"
+   ]
+  },
+  {
+   "slug": "ai-pricing",
+   "folder": "ai-engineering",
+   "title": "Pricing",
+   "about": "How to set prices and communicate pricing changes",
+   "tags": [
+    "pricing",
+    "pricing-communication"
+   ]
+  },
+  {
+   "slug": "customer-trust-and-communication",
+   "folder": "ai-engineering",
+   "title": "Customer trust and communication",
+   "about": "Keeping customers' trust through clear communication",
+   "tags": [
+    "customer-trust",
+    "communication"
+   ]
+  },
+  {
+   "slug": "selling-to-enterprise",
+   "folder": "ai-engineering",
+   "title": "Selling to enterprise",
+   "about": "What enterprise buyers need and expect",
+   "tags": [
+    "enterprise"
+   ]
+  },
+  {
+   "slug": "vendor-risk",
+   "folder": "ai-engineering",
+   "title": "Vendor risk",
+   "about": "Managing dependence on AI and platform vendors",
+   "tags": [
+    "vendor-risk"
+   ]
+  },
+  {
+   "slug": "ai-industry-trends",
+   "folder": "ai-engineering",
+   "title": "AI industry trends",
+   "about": "Where the AI industry is heading and what it means for builders",
+   "tags": [
+    "ai-industry"
+   ]
+  },
+  {
+   "slug": "ai-regulation-and-watermarking",
+   "folder": "ai-engineering",
+   "title": "AI regulation and watermarking",
+   "about": "Rules on AI and marking AI-generated content",
+   "tags": [
+    "ai-regulation",
+    "watermarking"
+   ]
+  },
+  {
+   "slug": "ai-safety-and-hallucination",
+   "folder": "ai-engineering",
+   "title": "AI safety and hallucination",
+   "about": "Preventing unsafe agent behavior, AI-specific attacks and made-up answers",
+   "tags": [
+    "ai-safety",
+    "ai-security",
+    "hallucination"
+   ]
+  },
+  {
+   "slug": "benchmarks-and-evals",
+   "folder": "ai-engineering",
+   "title": "Benchmarks and evals",
+   "about": "Measuring model and system quality with benchmarks and evals",
+   "tags": [
+    "benchmarks",
+    "evals",
+    "evaluation",
+    "measurement"
+   ]
+  },
+  {
+   "slug": "local-and-open-weight-models",
+   "folder": "ai-engineering",
+   "title": "Local and open-weight models",
+   "about": "Running open-weight models on your own machines",
+   "tags": [
+    "local-models",
+    "local-inference",
+    "open-weights",
+    "open-weight-models"
+   ]
+  },
+  {
+   "slug": "open-source",
+   "folder": "ai-engineering",
+   "title": "Open source",
+   "about": "Using, contributing to and releasing open source",
+   "tags": [
+    "open-source"
+   ]
+  },
+  {
+   "slug": "hardware-and-gpus",
+   "folder": "ai-engineering",
+   "title": "Hardware and GPUs",
+   "about": "Machines, GPUs and the supply of compute",
+   "tags": [
+    "hardware",
+    "gpu-hardware",
+    "compute-supply"
+   ]
+  },
+  {
+   "slug": "infrastructure-and-hosting-costs",
+   "folder": "ai-engineering",
+   "title": "Infrastructure and hosting costs",
+   "about": "Setting up infrastructure, AI infrastructure and platform work, and keeping it affordable",
+   "tags": [
+    "infrastructure",
+    "ai-infrastructure",
+    "infrastructure-cost",
+    "platform-work"
+   ]
+  },
+  {
+   "slug": "deployment-and-ci",
+   "folder": "ai-engineering",
+   "title": "Deployment and CI",
+   "about": "Shipping code safely with CI pipelines and deploys",
+   "tags": [
+    "deployment",
+    "ci"
+   ]
+  },
+  {
+   "slug": "application-security",
+   "folder": "ai-engineering",
+   "title": "Application security",
+   "about": "Securing code, secrets and API keys",
+   "tags": [
+    "security",
+    "code-security",
+    "api-keys"
+   ]
+  },
+  {
+   "slug": "supply-chain-and-dependencies",
+   "folder": "ai-engineering",
+   "title": "Supply chain and dependencies",
+   "about": "Managing npm packages, updates and patches without getting compromised",
+   "tags": [
+    "supply-chain-security",
+    "dependencies",
+    "npm",
+    "auto-update",
+    "patching"
+   ]
+  },
+  {
+   "slug": "vulnerabilities-and-incident-response",
+   "folder": "ai-engineering",
+   "title": "Vulnerabilities and incident response",
+   "about": "Disclosing vulnerabilities and handling incidents",
+   "tags": [
+    "vulnerability-disclosure",
+    "incident-response"
+   ]
+  },
+  {
+   "slug": "testing-and-debugging",
+   "folder": "ai-engineering",
+   "title": "Testing and debugging",
+   "about": "Verifying that code works and finding bugs",
+   "tags": [
+    "testing",
+    "verification",
+    "debugging"
+   ]
+  },
+  {
+   "slug": "code-review",
+   "folder": "ai-engineering",
+   "title": "Code review",
+   "about": "Reviewing human-written and AI-written code",
+   "tags": [
+    "code-review"
+   ]
+  },
+  {
+   "slug": "code-quality-and-tech-debt",
+   "folder": "ai-engineering",
+   "title": "Code quality and tech debt",
+   "about": "Keeping a codebase maintainable and paying down tech debt",
+   "tags": [
+    "code-quality",
+    "technical-debt",
+    "codebase-quality",
+    "maintainability"
+   ]
+  },
+  {
+   "slug": "rewrites",
+   "folder": "ai-engineering",
+   "title": "Rewrites",
+   "about": "When and how to rewrite a system",
+   "tags": [
+    "rewrites"
+   ]
+  },
+  {
+   "slug": "architecture-and-software-design",
+   "folder": "ai-engineering",
+   "title": "Architecture and software design",
+   "about": "Structuring systems so they stay simple",
+   "tags": [
+    "architecture",
+    "software-design"
+   ]
+  },
+  {
+   "slug": "typescript-and-rust",
+   "folder": "ai-engineering",
+   "title": "TypeScript and Rust",
+   "about": "Using TypeScript and Rust in real projects",
+   "tags": [
+    "typescript",
+    "rust"
+   ]
+  },
+  {
+   "slug": "frontend-and-web-stacks",
+   "folder": "ai-engineering",
+   "title": "Frontend and web stacks",
+   "about": "Choosing web stacks and building frontends, including 3D",
+   "tags": [
+    "frontend",
+    "web-stacks",
+    "web-stack",
+    "3d"
+   ]
+  },
+  {
+   "slug": "web-performance-and-caching",
+   "folder": "ai-engineering",
+   "title": "Web performance and caching",
+   "about": "Making apps fast, including through caching",
+   "tags": [
+    "web-performance",
+    "performance",
+    "caching"
+   ]
+  },
+  {
+   "slug": "linux-and-file-systems",
+   "folder": "ai-engineering",
+   "title": "Linux and file systems",
+   "about": "Working with Linux environments and file systems",
+   "tags": [
+    "linux",
+    "file-systems"
+   ]
+  },
+  {
+   "slug": "productivity-and-automation",
+   "folder": "ai-engineering",
+   "title": "Productivity and automation",
+   "about": "Automating work and improving daily workflows",
+   "tags": [
+    "productivity",
+    "workflow",
+    "automation"
+   ]
+  },
+  {
+   "slug": "team-management-and-engineering-culture",
+   "folder": "ai-engineering",
+   "title": "Team management and engineering culture",
+   "about": "Running an engineering team, planning work and setting good practices",
+   "tags": [
+    "team-management",
+    "engineering-culture",
+    "engineering-practice",
+    "planning"
+   ]
+  },
+  {
+   "slug": "hiring",
+   "folder": "ai-engineering",
+   "title": "Hiring",
+   "about": "How to hire engineers",
+   "tags": [
+    "hiring"
+   ]
+  },
+  {
+   "slug": "developer-careers",
+   "folder": "ai-engineering",
+   "title": "Developer careers",
+   "about": "How engineering careers are changing",
+   "tags": [
+    "career"
+   ]
+  },
+  {
+   "slug": "product-positioning",
+   "folder": "copywriting",
+   "title": "Position your product",
+   "about": "Define what your SaaS does, why it matters, and the core message buyers should remember.",
+   "tags": [
+    "positioning",
+    "messaging",
+    "value-proposition",
+    "strategy",
+    "saas"
+   ]
+  },
+  {
+   "slug": "competitive-differentiation",
+   "folder": "copywriting",
+   "title": "Stand out from competitors",
+   "about": "Explain meaningful differences and give buyers a clear reason to choose your product.",
+   "tags": [
+    "differentiation",
+    "competitors",
+    "competitive-advantage",
+    "specialization",
+    "contrast",
+    "comparisons"
+   ]
+  },
+  {
+   "slug": "target-audience",
+   "folder": "copywriting",
+   "title": "Choose who your copy is for",
+   "about": "Identify target buyers and tailor messages to the segments that matter.",
+   "tags": [
+    "audience",
+    "target-audience",
+    "target-buyers",
+    "relevance",
+    "segmentation"
+   ]
+  },
+  {
+   "slug": "copy-customer-research",
+   "folder": "copywriting",
+   "title": "Research your customers",
+   "about": "Use research and interviews to understand how buyers think and decide.",
+   "tags": [
+    "customer-research",
+    "buyer-research",
+    "research",
+    "customer-interviews"
+   ]
+  },
+  {
+   "slug": "customer-language",
+   "folder": "copywriting",
+   "title": "Use your customers' words",
+   "about": "Find and reuse the language customers naturally use to describe their needs.",
+   "tags": [
+    "voice-of-customer",
+    "customer-language"
+   ]
+  },
+  {
+   "slug": "buyer-problems-and-triggers",
+   "folder": "copywriting",
+   "title": "Find the problems that drive purchases",
+   "about": "Frame buyer problems around their awareness and the events that prompt action.",
+   "tags": [
+    "buyer-problems",
+    "problem-framing",
+    "buying-triggers",
+    "awareness"
+   ]
+  },
+  {
+   "slug": "sales-discovery",
+   "folder": "copywriting",
+   "title": "Run better sales discovery",
+   "about": "Use consultative questions to uncover buyer needs and qualify opportunities.",
+   "tags": [
+    "discovery",
+    "qualification",
+    "questions",
+    "buyer-questions",
+    "consulting"
+   ]
+  },
+  {
+   "slug": "clear-writing",
+   "folder": "copywriting",
+   "title": "Make your copy easy to understand",
+   "about": "Replace jargon and complicated language with clear, readable explanations.",
+   "tags": [
+    "clarity",
+    "plain-language",
+    "jargon",
+    "readability"
+   ]
+  },
+  {
+   "slug": "specific-credible-claims",
+   "folder": "copywriting",
+   "title": "Make claims specific and believable",
+   "about": "Support concrete promises with numbers, results, and evidence.",
+   "tags": [
+    "specificity",
+    "claims",
+    "numbers",
+    "results",
+    "proof"
+   ]
+  },
+  {
+   "slug": "features-to-benefits",
+   "folder": "copywriting",
+   "title": "Turn features into buyer benefits",
+   "about": "Connect capabilities, integrations, and use cases to outcomes buyers value.",
+   "tags": [
+    "benefits",
+    "features",
+    "use-cases",
+    "integrations"
+   ]
+  },
+  {
+   "slug": "headlines-and-hooks",
+   "folder": "copywriting",
+   "title": "Write headlines and hooks",
+   "about": "Capture attention with headlines that create interest without sacrificing meaning.",
+   "tags": [
+    "headlines",
+    "hooks",
+    "attention",
+    "curiosity"
+   ]
+  },
+  {
+   "slug": "opening-lines",
+   "folder": "copywriting",
+   "title": "Write a strong opening",
+   "about": "Start messages and pages with an opening that gives readers a reason to continue.",
+   "tags": [
+    "openings"
+   ]
+  },
+  {
+   "slug": "editing-and-rewriting",
+   "folder": "copywriting",
+   "title": "Edit and tighten your copy",
+   "about": "Improve drafts through focused rewrites, sharper word choices, and before-and-after comparisons.",
+   "tags": [
+    "editing",
+    "rewriting",
+    "word-choice",
+    "focus",
+    "before-and-after"
+   ]
+  },
+  {
+   "slug": "copywriting-workflow",
+   "folder": "copywriting",
+   "title": "Build a copywriting workflow",
+   "about": "Organize drafting, feedback, and stakeholder approval so copy gets finished.",
+   "tags": [
+    "copywriting",
+    "writing-process",
+    "feedback",
+    "stakeholder-approval"
+   ]
+  },
+  {
+   "slug": "brand-voice",
+   "folder": "copywriting",
+   "title": "Develop a recognizable brand voice",
+   "about": "Choose a consistent tone and personality that make your writing memorable.",
+   "tags": [
+    "brand",
+    "brand-voice",
+    "tone",
+    "humor",
+    "memorability"
+   ]
+  },
+  {
+   "slug": "website-and-homepage-copy",
+   "folder": "copywriting",
+   "title": "Write your website and homepage",
+   "about": "Explain your product and its value clearly across your main website pages.",
+   "tags": [
+    "website-copy",
+    "homepage-copy",
+    "homepage"
+   ]
+  },
+  {
+   "slug": "landing-and-sales-pages",
+   "folder": "copywriting",
+   "title": "Write landing pages and sales pages",
+   "about": "Build focused page copy around a particular offer and desired action.",
+   "tags": [
+    "landing-page-copy",
+    "sales-pages"
+   ]
+  },
+  {
+   "slug": "page-structure-and-layout",
+   "folder": "copywriting",
+   "title": "Organize the information on a page",
+   "about": "Arrange messages and design elements in an order that helps buyers understand and act.",
+   "tags": [
+    "page-structure",
+    "page-layout",
+    "message-hierarchy",
+    "design"
+   ]
+  },
+  {
+   "slug": "visual-communication",
+   "folder": "copywriting",
+   "title": "Make your message visual",
+   "about": "Use images and visual language to make ideas easier to grasp.",
+   "tags": [
+    "visuals",
+    "visual-copy",
+    "visual-language"
+   ]
+  },
+  {
+   "slug": "product-demonstrations",
+   "folder": "copywriting",
+   "title": "Show how your product works",
+   "about": "Use demonstrations and visual evidence to make product value tangible.",
+   "tags": [
+    "product-demos",
+    "demonstrations",
+    "visual-proof"
+   ]
+  },
+  {
+   "slug": "calls-to-action",
+   "folder": "copywriting",
+   "title": "Write calls to action",
+   "about": "Ask readers to take a clear next step while emphasizing what they will get.",
+   "tags": [
+    "calls-to-action",
+    "calls-to-value"
+   ]
+  },
+  {
+   "slug": "button-copy-and-design",
+   "folder": "copywriting",
+   "title": "Improve your buttons",
+   "about": "Write, design, and test buttons that make the next action easy to understand.",
+   "tags": [
+    "button-copy",
+    "button-design",
+    "button-testing"
+   ]
+  },
+  {
+   "slug": "testimonials-and-social-proof",
+   "folder": "copywriting",
+   "title": "Use testimonials and social proof",
+   "about": "Show customer endorsements that help prospective buyers feel confident.",
+   "tags": [
+    "testimonials",
+    "social-proof"
+   ]
+  },
+  {
+   "slug": "customer-success-stories",
+   "folder": "copywriting",
+   "title": "Write customer success stories",
+   "about": "Turn customer experiences into persuasive case studies with a clear narrative.",
+   "tags": [
+    "case-studies",
+    "storytelling"
+   ]
+  },
+  {
+   "slug": "trust-and-credibility",
+   "folder": "copywriting",
+   "title": "Build buyer trust",
+   "about": "Make your business more credible through transparent, trustworthy communication.",
+   "tags": [
+    "trust",
+    "credibility",
+    "transparency"
+   ]
+  },
+  {
+   "slug": "objections-and-friction",
+   "folder": "copywriting",
+   "title": "Address objections and reduce hesitation",
+   "about": "Answer concerns and remove friction that keeps buyers from taking the next step.",
+   "tags": [
+    "objections",
+    "customer-anxiety",
+    "friction"
+   ]
+  },
+  {
+   "slug": "pricing-and-offers",
+   "folder": "copywriting",
+   "title": "Present your pricing and offer",
+   "about": "Explain what buyers get and what it costs in a compelling offer.",
+   "tags": [
+    "pricing",
+    "offers"
+   ]
+  },
+  {
+   "slug": "cold-email",
+   "folder": "copywriting",
+   "title": "Write cold emails that start conversations",
+   "about": "Send relevant, personalized outreach with low-pressure requests.",
+   "tags": [
+    "cold-email",
+    "personalization",
+    "low-pressure"
+   ]
+  },
+  {
+   "slug": "email-subject-lines",
+   "folder": "copywriting",
+   "title": "Write email subject lines",
+   "about": "Create subject lines that give the right readers a reason to open.",
+   "tags": [
+    "subject-lines"
+   ]
+  },
+  {
+   "slug": "email-structure",
+   "folder": "copywriting",
+   "title": "Structure an email",
+   "about": "Organize an email so its message and next step are easy to follow.",
+   "tags": [
+    "email",
+    "email-structure"
+   ]
+  },
+  {
+   "slug": "lead-nurture-and-lifecycle-emails",
+   "folder": "copywriting",
+   "title": "Build nurture and lifecycle email sequences",
+   "about": "Plan connected emails that support buyers through the customer journey.",
+   "tags": [
+    "email-sequences",
+    "lead-nurture",
+    "customer-journey"
+   ]
+  },
+  {
+   "slug": "newsletters",
+   "folder": "copywriting",
+   "title": "Write newsletters people learn from",
+   "about": "Create useful newsletter content that educates readers and keeps them engaged.",
+   "tags": [
+    "newsletters",
+    "education"
+   ]
+  },
+  {
+   "slug": "email-marketing-strategy",
+   "folder": "copywriting",
+   "title": "Plan and improve your email marketing",
+   "about": "Set an email strategy and use testing to improve campaign performance.",
+   "tags": [
+    "email-strategy",
+    "email-marketing",
+    "email-testing"
+   ]
+  },
+  {
+   "slug": "ad-copy",
+   "folder": "copywriting",
+   "title": "Write better ads",
+   "about": "Create advertising copy that communicates a compelling message in limited space.",
+   "tags": [
+    "ad-copy",
+    "ads"
+   ]
+  },
+  {
+   "slug": "content-planning",
+   "folder": "copywriting",
+   "title": "Plan your marketing content",
+   "about": "Choose and organize content that supports your marketing goals.",
+   "tags": [
+    "content-marketing",
+    "content-planning"
+   ]
+  },
+  {
+   "slug": "content-distribution",
+   "folder": "copywriting",
+   "title": "Get your content in front of buyers",
+   "about": "Distribute content through social channels, LinkedIn, and relevant communities.",
+   "tags": [
+    "distribution",
+    "social-media",
+    "linkedin",
+    "communities"
+   ]
+  },
+  {
+   "slug": "outreach-beyond-email",
+   "folder": "copywriting",
+   "title": "Reach prospects beyond email",
+   "about": "Use cold calls and direct mail as alternative ways to reach potential customers.",
+   "tags": [
+    "cold-calling",
+    "direct-mail"
+   ]
+  },
+  {
+   "slug": "message-testing",
+   "folder": "copywriting",
+   "title": "Test your messaging",
+   "about": "Validate copy with target buyers and compare alternatives through structured tests.",
+   "tags": [
+    "message-testing",
+    "testing",
+    "split-testing"
+   ]
+  },
+  {
+   "slug": "conversion-measurement",
+   "folder": "copywriting",
+   "title": "Measure and improve conversions",
+   "about": "Use analytics to assess whether copy changes produce more conversions and growth.",
+   "tags": [
+    "analytics",
+    "conversion",
+    "conversions",
+    "growth"
+   ]
+  }
+ ]
+}
