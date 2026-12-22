@@ -1,0 +1,64 @@
+---
+guru: vitaly-friedman
+id: 2hlQqMigGZg
+title: "Designing for Complex UIs with VITALY FRIEDMAN - SmashingConf San Francisco 2022"
+date: 20230126
+kind: talk
+format: teaching
+value: high
+channel: other
+duration: 51:40
+url: https://www.youtube.com/watch?v=2hlQqMigGZg
+transcript: youtube-captions
+tags: [dashboards, data-visualization, interaction, ux-metrics, usability-testing, task-success, support, performance, navigation, menus, mobile, accordions, breadcrumbs, information-architecture, search, user-intent, filters, state-management, query-building, enterprise-ux, user-research, information-density, progressive-disclosure, forms, affordances, carousels, accessibility, animation, labels, discoverability, responsive-design, controls, infinite-scroll, layout, pagination, sorting, localization, language-selection, internationalization, stakeholder-alignment, design-strategy, links, design-systems, content-operations]
+---
+
+# Designing for Complex UIs with VITALY FRIEDMAN - SmashingConf San Francisco 2022
+
+[[cards/vitaly-friedman|Vitaly Friedman (Smashing Magazine)]] · talk · 20230126 · 51:40 · [watch](https://www.youtube.com/watch?v=2hlQqMigGZg)
+
+Vitaly explains how to make complex interfaces easier to use without removing the capabilities experts need. He covers measurable design goals, deep navigation, intent-based queries, filtering, carousels, and long result lists, emphasizing predictable interactions and testing over personal preferences.
+
+## Lessons
+
+- [3:35](https://www.youtube.com/watch?v=2hlQqMigGZg&t=215s) Design dashboards to help users interpret and explore data, not merely display it. Why: Showing data alone does not create understanding; users need ways to change perspectives and investigate what matters. #dashboards #data-visualization #interaction
+- [7:24](https://www.youtube.com/watch?v=2hlQqMigGZg&t=444s) Measure success on users' main tasks, including completion rate, completion time, and recovery from errors (*Design KPIs*). Why: Knowing what users attempt is insufficient without knowing whether they succeed and how much effort success requires. #ux-metrics #usability-testing #task-success
+- [7:59](https://www.youtube.com/watch?v=2hlQqMigGZg&t=479s) Include operational and environmental outcomes in design goals, such as fewer support requests and faster publishing (*Design KPIs*). Why: Interface decisions affect service costs, content production, and resource use, not just what happens on screen. #ux-metrics #support #performance
+- [9:01](https://www.youtube.com/watch?v=2hlQqMigGZg&t=541s) Track design performance over time using 30–40 representative tasks, with an explicit success target for each (*Design KPIs*). Why: The European Parliament project targeted 80–90% task success, making design decisions accountable to evidence rather than taste. #usability-testing #task-success #ux-metrics
+- [13:21](https://www.youtube.com/watch?v=2hlQqMigGZg&t=801s) Prefer click-to-toggle navigation menus over hover menus, especially for multilevel navigation. Why: Hover menus introduce accidental closures and timing problems; click menus also translate directly to mobile. #navigation #menus #mobile
+- [15:02](https://www.youtube.com/watch?v=2hlQqMigGZg&t=902s) Use nested accordions for deep mobile navigation when users need to move between levels quickly. Why: Users can revisit parent levels without repeatedly backing out of sliding panels; he reports roughly 20–25% faster navigation in his experience. #navigation #accordions #mobile
+- [19:01](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1141s) Add sibling-page selectors to breadcrumbs so users can move sideways within a category. Why: Users can reach related pages directly instead of returning to a parent page or reopening a separate navigation menu. #breadcrumbs #navigation #information-architecture
+- [21:15](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1275s) Offer a short sequence of intent questions that constructs a route to the right page or result. Why: Asking what users want to accomplish can reduce time to a relevant result compared with browsing navigation or formulating a search. #navigation #search #user-intent
+- [24:29](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1469s) Update results independently of filter controls, preserving scroll position, open sections, and ongoing interaction. Why: Refreshing or freezing the whole interface interrupts selection and forces users to recover their place. #filters #state-management #interaction
+- [25:33](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1533s) Consider an explicit apply action when users need to set several filters before seeing results. Why: Immediate updates after every selection are not always necessary; letting users finish their query can avoid interruptions. #filters #query-building #interaction
+- [26:11](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1571s) Test dense interfaces with trained domain users before deciding that the density is a usability failure. Why: People familiar with a complex domain may navigate an interface comfortably even when outsiders find it overwhelming. #enterprise-ux #user-research #information-density
+- [27:14](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1634s) Let users add the filter attributes they need instead of displaying every available filter immediately. Why: The Financial Times screener supports extensive filtering while exposing only the attributes users choose. #filters #progressive-disclosure #query-building
+- [28:49](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1729s) Use directly accessible buttons or tabs instead of repeated dropdown opening where the choices allow it. Why: Direct selection reduces interaction overhead, and layered controls can adapt more naturally to mobile. #forms #filters #mobile
+- [32:40](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1960s) Make a control's appearance accurately signal how it works, and avoid unexplained interaction variants. Why: A carousel indicator that looks clickable but only responds to swiping violates users' expectations. #affordances #carousels #interaction
+- [34:23](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2063s) Evaluate carousels by users' motivation and content type rather than dismissing them universally. Why: Many users never advance beyond the first slide, but people evaluating hotels or travel experiences may inspect many or all photos. #carousels #user-intent #usability-testing
+- [35:26](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2126s) Provide a pause control whenever a carousel advances automatically. Why: Users need control over moving content; automatic rotation without a way to stop it creates accessibility problems. #carousels #accessibility #animation
+- [35:59](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2159s) Test descriptive labels or content previews in place of anonymous carousel dots. Why: Labels and previews explain what users will find before they commit to navigating to another slide. #carousels #labels #discoverability
+- [37:07](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2227s) Place carousel arrows where they remain visible on desktop and do not put fingers over content on mobile. Why: Top-positioned controls avoid being missed below the viewport on large screens, while bottom controls can prevent hand occlusion on phones. #carousels #responsive-design #mobile
+- [38:12](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2292s) Consider grouping previous and next carousel controls together rather than placing them at opposite edges. Why: Adjacent controls reduce the need to repeatedly shift attention and pointer position when moving backward and forward. #carousels #controls #interaction
+- [39:49](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2389s) Give long result lists a shareable or bookmarkable location so users can resume browsing later. Why: Without a persistent location, returning users and people switching devices must repeat the scrolling they already completed. #infinite-scroll #state-management #navigation
+- [40:22](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2422s) Keep footer navigation reachable when using infinite scroll, for example through a sticky footer. Why: Continually appended content otherwise pushes the footer away whenever users approach it. #infinite-scroll #navigation #layout
+- [40:57](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2457s) Combine continuous scrolling with changing page URLs and a page-jump control when users need both browsing and precise navigation. Why: Users retain the convenience of scrolling while gaining a sense of location and the ability to jump directly to another page. #infinite-scroll #pagination #navigation
+- [41:27](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2487s) For product lists, start testing with 10 items on mobile or 30 on desktop, load one more similar batch, then offer load more. Why: He proposes these as starting quantities for combining manageable initial batches with deliberate continuation and resumable browsing. #pagination #infinite-scroll #mobile
+- [42:32](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2552s) Add jump labels based on the active sort order, such as price intervals beside a long scrolling list. Why: Users can move directly to a meaningful range instead of scrolling through every preceding result; the implementation still needs testing. #sorting #infinite-scroll #navigation
+- [44:12](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2652s) Use flags for countries, not for language selection. Why: A language may be shared across multiple countries, so assigning it one national flag can misrepresent or alienate users. #localization #language-selection #internationalization
+- [46:54](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2814s) Define design KPIs with other departments by connecting their recurring problems to outcomes design can influence (*Design KPIs*). Why: Shared goals around publishing, support, search, and navigation build organizational backing before proposals reach senior management. #ux-metrics #stakeholder-alignment #design-strategy
+- [50:08](https://www.youtube.com/watch?v=2hlQqMigGZg&t=3008s) Underline navigational text when users need a clear signal that it is a link, even if that requires a guideline exception. Why: Established conventions help people distinguish navigation from other actions without learning a new interaction rule. #links #navigation #affordances
+
+## Cases
+
+- [5:45](https://www.youtube.com/watch?v=2hlQqMigGZg&t=345s) **European Parliament website network**: A seemingly simple interface concealed 138 sites, deep cross-site navigation, 24 languages, and accessibility and privacy requirements. → Establish measurable design goals and evaluate representative tasks over time. The project used 30–40 tasks and targeted 80–90% success rather than judging interface changes by preference. #enterprise-ux #navigation #ux-metrics #usability-testing
+- [21:15](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1275s) **Düsseldorf municipal services website**: Residents need a direct route to a service such as booking an appointment without decoding the full site structure. → Use an intent-based sequence that asks what the person wants to do and where, then routes them to the relevant destination. #navigation #user-intent #forms
+- [26:43](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1603s) **Financial Times company screener**: A large set of financial screening attributes could overwhelm users if every filter appeared at once. → Expose filters as users select the countries, sectors, industries, and other attributes relevant to their query, while retaining the underlying filtering capability. #filters #progressive-disclosure #query-building
+- [37:07](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2227s) **Ritual website**: Carousel controls can disappear below the visible desktop area or cause users' fingers to cover content on mobile. → Use its responsive control placement as a reference: arrows at the top on large screens and below the content on smaller screens. #carousels #responsive-design #mobile
+- [46:54](https://www.youtube.com/watch?v=2hlQqMigGZg&t=2814s) **European Parliament publishing teams**: Multiple legacy content systems made preparing and publishing content slow. → Start with shared guidelines and even five or six reusable components rather than requiring a complete design system. Connect that work to publishing speed and other departmental goals to build support. #design-systems #content-operations #stakeholder-alignment
+
+## Quotes
+
+- [3:35](https://www.youtube.com/watch?v=2hlQqMigGZg&t=215s) "We need to be able to help people create understanding out of that data."
+- [6:50](https://www.youtube.com/watch?v=2hlQqMigGZg&t=410s) "Design is supposed to solve a problem."
+- [23:25](https://www.youtube.com/watch?v=2hlQqMigGZg&t=1405s) "But every check box which is marked indicates a promise."

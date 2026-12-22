@@ -1,0 +1,57 @@
+---
+guru: alex-hormozi
+id: hnmBXTyMFKI
+title: "You can make way more money than you think"
+date: 20251024
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 26:53
+url: https://www.youtube.com/watch?v=hnmBXTyMFKI
+transcript: youtube-captions
+tags: [advertising, market-size, awareness, scaling, local-business, tam, channels, omnipresence, outbound, content, social-media, volume, competition, market-selection, strategy, niching, positioning, growth-stages, pricing, margins, market-expansion, segmentation, icp, messaging, lead-gen, ads, capacity, operations, focus, expansion, replication, shiny-object, mindset, business-models, retention, hiring, saas, ecommerce, growth, cash-flow, supply-chain, profitability, patience, info-products, churn, industry-analysis, diagnostics, ownership, decision-making]
+---
+
+# You can make way more money than you think
+
+[[cards/alex-hormozi|Alex Hormozi]] · video · 20251024 · 26:53 · [watch](https://www.youtube.com/watch?v=hnmBXTyMFKI)
+
+Hormozi argues that most founders who blame a saturated or small market have actually captured under 1% of it. Their real limit is their skill at reaching people across more platforms, formats, ads and outreach. He covers how to start niched and then expand in five directions, how local businesses can grow past one location, why switching businesses resets your head start, and why each business model has a built-in hard part that is a 'feature, not a bug'.
+
+## Lessons
+
+- [1:01](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=61s) If ads stall around $1,000/day, assume weak advertising before market saturation. Learn to write for prospects at earlier awareness levels, not only those who already know the solution (*levels of awareness*). Why: Most advertisers only reach solution-aware buyers. A much larger market sits above that level, and you can't reach it without better ads. #advertising #market-size #awareness #scaling
+- [2:02](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=122s) Sanity-check market size with numbers. A city of 400k-1M people easily supports a business that needs 200 customers, and non-local founders can look up total industry revenue. Why: Only truly tiny markets, like 140 people in a desert, are real constraints. Elsewhere it is almost impossible to have tapped the market. #market-size #local-business #tam
+- [4:35](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=275s) Map every channel you aren't using: content platforms (IG, FB, TikTok, YouTube, X, radio, TV, Taboola, Google, email, direct mail), paid ads on each, and 1:1 outreach (DMs, calls, mail) (*content / ads / outreach*). Why: One medium on one platform is a barely visible slice of total attention. A few new competitors don't shrink what's available to you. #channels #omnipresence #outbound #content
+- [6:06](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=366s) Before adding platforms, max out formats and volume on your current one, e.g., IG stories, images and carousels, or YouTube long-form and community posts alongside Shorts. Why: Most people post a couple of times in one format and assume they've exhausted the platform. #content #social-media #volume
+- [6:39](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=399s) Treat a crowded, competitive market as evidence of demand, not a reason to avoid it (*red ocean*). Why: The bloodiest water has the most fish. He entered business advice, a very red ocean, and the biggest rewards sit where competition is fiercest. #competition #market-selection #strategy
+- [7:09](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=429s) Start by artificially constraining your market so you're the biggest player in a small niche. Then step out to bigger arenas as your skill grows (*puddle → pond → lake → ocean*). Why: Early on you can't beat the sharks, so you compete where they aren't. He went from training to nutrition to gyms to general business. #niching #positioning #growth-stages
+- [8:43](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=523s) Use a niche to charge premium prices, accepting that its upside is capped (usually far higher than you think) (*riches are in the niches*). Why: Fewer competitors means fewer things to compare you against, which gives you pricing power and higher margins. #pricing #niching #margins
+- [9:14](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=554s) When you're ready to expand, pick one of five moves: up-market (franchisors), down-market (trainers), adjacent (chiropractors), broader (health & wellness), or narrower (spin studios) (*five directions of market movement*). Why: Each direction changes market size and buying power in a predictable way. Buyers form a pyramid: fewer high-power buyers at the top, many low-power buyers below. #market-expansion #positioning #segmentation
+- [11:16](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=676s) Explicitly define who you serve instead of taking anyone with a credit card. Why: Without a defined market, customers get confused about what you're really about. #positioning #icp #messaging
+- [11:47](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=707s) Treat 'my market is too small' as a lead problem. Make content in more places, make more of it and make it better, then layer on ads and outreach, consistently for a long time (*omnipresence*). Why: Lead shortage and market size are different issues, and you've almost certainly not capped the market. You're just not yet skilled enough to capture more of it. #lead-gen #content #ads #outbound
+- [13:50](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=830s) For a single location, squeeze capacity first: add seats or knock down walls, shorten sessions, remove gaps between them, and extend opening hours. Why: Cutting class length from 45 to 30 minutes gave his gym about 1.5x more classes from the same four walls. #local-business #capacity #operations
+- [14:20](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=860s) Follow one avatar, one product, one channel until $1M/yr. The exception is local businesses in markets under ~50k people within 10 miles, which need multiple channels sooner (*one avatar, one product, one channel*). Why: Small local markets have too few people, so you must saturate them by appearing in more places. A/B markets can reach $1M on one channel. #focus #channels #local-business
+- [15:21](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=921s) Once a location is maxed, nail the model and open new locations or markets. Judge the opportunity by the replicable model, not the single store. Why: One store isn't $100M, but a duplicated model can be. $10M/yr is reachable in almost any business by expanding into new markets. #expansion #replication #scaling
+- [16:53](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1013s) Before switching ventures, compare year 1 of the new thing against year 4 of the current one, not year 3 (*cost of switching*). Why: Switching forfeits your head start, and growth is easier when you're already bigger. Most goals are reachable in the current vehicle with patience. #focus #shiny-object #strategy
+- [17:55](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1075s) Identify the inherent hard part of your business and accept it as the job: cleaning is hard on talent, fitness is hard on acquisition and retention (*features, not bugs*). Why: Every business has a painful element. That difficulty is what you're compensated for, so it's not a sign something is broken. #mindset #business-models #retention #hiring
+- [18:58](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1138s) Know your model's growth curve. Info starts fast and is hard to scale, SaaS starts slow and scales fast, e-com scales fast with cash-flow pain, and service is slowest but steady (*business model shapes*). Why: Founders quit when they hit their model's normal rough patch, mistaking its shape for failure. #business-models #saas #ecommerce #growth
+- [19:28](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1168s) In e-commerce, plan for cash tied up in inventory and for having to switch suppliers and 3PLs as volume grows. Why: These are recurring growing pains built into e-com scaling, not one-off problems. #ecommerce #cash-flow #supply-chain
+- [19:58](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1198s) In SaaS, expect hard engineering hiring, low ticket prices, and years of burning time and money before the product is good enough to scale. Why: Software takes a long time to get good. Many founders lack the tolerance for that long unprofitable stretch before it scales. #saas #hiring #profitability #patience
+- [20:28](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1228s) Expect info/coaching businesses to plateau because they have almost no revenue retention. Why: Once customers learn the material, they leave, like graduating school. #info-products #retention #churn
+- [21:29](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1289s) Decide whether your industry is demand-constrained or supply-constrained. Popular work means cheap talent but low barriers and high churn, while scarce skills mean sticky clients but hard hiring (*demand vs supply constraints*). Why: Fitness coaches are easy to hire but clients cancel constantly. Accounting firms keep clients for years but struggle to find accountants. #hiring #retention #industry-analysis
+- [21:59](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1319s) Compare your constraint to your industry's. If yours is the inverse, you're doing something unusually right (about to hyperscale) or wrong (or you're just starting) (*demand vs supply constraints*). Why: Most businesses share their industry's constraint, so a mismatch is a diagnostic signal. #diagnostics #strategy #industry-analysis
+- [24:01](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1441s) Rewrite external excuses as skill gaps you own, e.g., 'it's crowded' becomes 'I don't have the skill to get more leads at an acceptable cost.'. Why: 'Crowded' usually means 'not enough leads' or 'leads cost too much'. Framing it as your skill puts the outcome under your control. #mindset #ownership #lead-gen
+- [26:03](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1563s) When torn between two choices, pick the one that makes the better story at 85, which is usually the harder one (*cooler story razor*). Why: If the easy option were right you wouldn't be hesitating, because you'd already have done it. #decision-making #mindset
+
+## Cases
+
+- [2:32](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=152s) **Gym software company selling to gym owners**: Alex believed outbound couldn't generate meaningful demand and resisted adding it at Gym Launch. → The company was doing about $10M/month (5x Gym Launch at the time) almost entirely from outbound. This convinced him outbound can drive huge demand and to add it. #outbound #lead-gen #saas
+- [13:50](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=830s) **Alex's first gym**: Classes became too crowded for the existing space. → He cut class length from 45 to 30 minutes, removed breaks between classes and extended hours, fitting about 1.5x more classes into the same location. #capacity #local-business #operations
+
+## Quotes
+
+- [1:01](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=61s) "You haven't saturated your market. You haven't saturated Facebook. Your ads suck."
+- [19:28](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1168s) "This is a feature, not a bug."
+- [26:33](https://www.youtube.com/watch?v=hnmBXTyMFKI&t=1593s) "if the easy thing were the right thing, you wouldn't have had to make this decision"

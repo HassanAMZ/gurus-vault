@@ -1,0 +1,56 @@
+---
+guru: alex-hormozi
+id: VBoRLJimVzc
+title: "If I Wanted to Become a Millionaire In 2024, This is What I'd Do [FULL BLUEPRINT]"
+date: 20231108
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 1:03:41
+url: https://www.youtube.com/watch?v=VBoRLJimVzc
+transcript: youtube-captions
+tags: [equity, wealth, exits, focus, diversification, strategy, mindset, persistence, product, referrals, retention, growth, hiring, team, market-selection, offers, sales, icp, acquisition, paid-ads, content, outreach, pricing, value, onboarding, time-to-value, profit, lead-gen, advertising, affiliates, founder-led-sales, process, scripts, founder-pay, cash-flow, risk, reinvestment, goals, productivity, consistency, experiments, conversion, investing, marketing, enterprise-value, systems, brand, reputation, monetization, compounding, long-term, patience, skills, personal-finance, longevity, purpose, purchasing-power]
+---
+
+# If I Wanted to Become a Millionaire In 2024, This is What I'd Do [FULL BLUEPRINT]
+
+[[cards/alex-hormozi|Alex Hormozi]] · video · 20231108 · 1:03:41 · [watch](https://www.youtube.com/watch?v=VBoRLJimVzc)
+
+A full roadmap from zero to a $1M net worth and beyond. It covers why owning equity beats earning a salary, focusing on one thing, picking a market, building offers with the value equation, and the core four advertising methods. It also covers paying yourself, activity-based goals, building enterprise value, reputation and goodwill, compounding, and defining what 'enough' wealth means.
+
+This is a 1:03:41 video. These are selected points only; watch it for the full teaching.
+
+## Lessons
+
+- [1:31](https://www.youtube.com/watch?v=VBoRLJimVzc&t=91s) Own your way to $1M instead of earning it: an automated business making $250k/yr profit can sell at about 4x for $1M, while earning takes $2M pre-tax, roughly 10 years at $200k saving everything. Why: Owned assets get a multiple and time works for you; earned income loses to taxes and living costs every year. #equity #wealth #exits
+- [4:37](https://www.youtube.com/watch?v=VBoRLJimVzc&t=277s) Put all your time and attention into one income stream until it overflows, and only diversify after that. Why: Ten percent effort spread across many bets can't beat someone all-in on one; the wealthy built on one stream and diversify only to preserve wealth. #focus #diversification #strategy
+- [6:40](https://www.youtube.com/watch?v=VBoRLJimVzc&t=400s) Expect five phases on any new venture: uninformed optimism, informed pessimism, valley of despair, informed optimism, achievement. Push through the valley instead of switching (*Five stages of a new opportunity*). Why: Most people quit in the valley and start over on a 'greener' opportunity that has the same hidden problems, so they never progress. #mindset #focus #persistence
+- [11:14](https://www.youtube.com/watch?v=VBoRLJimVzc&t=674s) Don't scale marketing on a mediocre product. Keep improving it until customers refer friends, then turn up promotion. Why: More marketing on a weak product spreads bad word of mouth and raises acquisition costs; businesses built 'vertically' stall, e.g. stuck at $1M unable to reach $10M. #product #referrals #retention #growth
+- [12:45](https://www.youtube.com/watch?v=VBoRLJimVzc&t=765s) Hire for talent rather than filling seats; interview around 20 candidates per role instead of 3. Why: The right people are part of building a foundation that lasts. #hiring #team
+- [13:45](https://www.youtube.com/watch?v=VBoRLJimVzc&t=825s) Choosing the market matters most, then the offer, then persuasion skill (*Starving crowd*). Why: A starving crowd buys even a bad offer (toilet paper in COVID); a market shrinking 25% a year, like newspapers, sinks even a great offer. #market-selection #offers #sales
+- [15:46](https://www.youtube.com/watch?v=VBoRLJimVzc&t=946s) Pick a market that meets all four criteria: acute pain, purchasing power, easy to target, and growing. Missing any one breaks it (*Four market criteria*). Why: Examples: a resume service for broke unemployed people couldn't grow, and a strong newspaper vendor shrank with its market. #market-selection #icp #strategy
+- [17:20](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1040s) Until about $1M, run one avatar, one product and one channel. Grow by selling 3x more of the same thing to the same person, not by adding products (*One avatar, one product, one channel*). Why: Extra products and channels add complexity before you have enough customers; channel diversity only matters to a future acquirer. #focus #product #acquisition
+- [18:51](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1131s) Scale the one channel you have: more outreach volume, more and better content, or more ad spend. If paid ads can't profitably pass $1M/yr, fix the business or pricing rather than adding a channel. Why: Any single channel can carry a business past $1M; failing to scale points to an offer or pricing problem. #paid-ads #content #outreach #pricing
+- [20:21](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1221s) Raise dream outcome and perceived likelihood of achievement; cut time delay (daily and total) and effort and sacrifice toward zero (*Value Equation*). Why: This explains why a $5,000 trainer can be underpriced while a $50 weight-loss ebook is overpriced for the same outcome. #offers #pricing #value
+- [24:25](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1465s) Strip hidden costs from your offer. Example: a done-for-you service that starts today with no client calls, versus a 60-day ramp with two weekly calls and studio travel (*Hidden costs*). Why: The non-money costs are often the most expensive part for the buyer; repackaging the same service can make it about 10x more valuable. #offers #onboarding #time-to-value
+- [26:56](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1616s) There are eight ways to advertise. Core four: warm outreach, content, cold outreach, paid ads. Lead getters: referrals, employees, agencies, affiliates. Pick one core method for your first million (*Core Four + Lead Getters*). Why: If nobody is buying, you aren't doing enough of the core four; lead getters add leverage only once you know the core method yourself. #lead-gen #advertising #outreach #affiliates
+- [28:28](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1708s) The founder should personally run lead generation and sales at the start. Why: It's cheaper, the skills are needed long-term, and it lets you train hires, agencies and affiliates and spot who's legit. #founder-led-sales #lead-gen #hiring
+- [32:35](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1955s) Split profit about 33% to you and 30% to growth, with the rest kept as reserves. Or use a watermark: keep the monthly cost of planned growth (e.g. two more hires) and distribute everything above it (*Watermark*). Why: Balances reinvestment against living your life; the watermark protects a target growth rate and suits more aggressive risk tolerance. #founder-pay #cash-flow #reinvestment
+- [34:07](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2047s) Set goals on activities you control, not on revenue outcomes. Why: A founder who hit $10k-30k months kept easing off once the money goal was met; input goals keep effort constant and drive outputs. #goals #productivity #consistency
+- [35:08](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2108s) Do 100 primary actions a day for 100 days and count in hundreds: 100 warm reach-outs, 100 cold reach-outs, 100 minutes of content, or $100/day in ads (*Rule of 100*). Why: That volume usually produces the first result you want; you do the inputs even on days with no sale. #lead-gen #outreach #goals #consistency
+- [36:08](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2168s) Set company goals with the scientific method: name the constraint, write an 'if X then Y' hypothesis, define how to measure X and Y, then check whether you did it and whether it worked (*Scientific method goal-setting*). Why: It stops projects that don't address a real constraint, like a logo redesign when homepage conversion isn't the problem, and separates bad execution from a wrong hypothesis. #goals #experiments #conversion
+- [40:12](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2412s) Market in four directions: prospects into customers, customers into repeat buyers, candidates into employees, and employees into engaged, upskilled staff (*Quad marketing calendar*). Why: Founders who only market to prospects become a 'genius with 1,000 hands' with no one to deliver. #retention #hiring #marketing
+- [42:45](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2565s) Remove yourself from delivery so the business runs on people and systems. That creates enterprise value, e.g. $10M at a 7x multiple, on top of profit. Why: A founder-dependent $2M-profit business adds only about $1M a year after tax to net worth; matching a $10M sale would take $20M of income. #enterprise-value #systems #exits
+- [46:22](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2782s) Treat your brand as deliberate associations: choose which experiences, people and partners to tie to your name, and avoid ones that taint it. Why: A brand links something people know to something they don't; one negative association, like a celebrity scandal, colors everything else. #brand #reputation
+- [49:00](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2940s) Give value well beyond what people pay and keep reinvesting that goodwill before you monetize (*Customer surplus / Goodwill*). Why: Goodwill compounds faster than revenue; celebrity brands like Teremana reached billions by investing in goodwill first. #brand #content #monetization
+- [51:05](https://www.youtube.com/watch?v=VBoRLJimVzc&t=3065s) Never risk your reputation for short-term money. Why: Any amount of goodwill multiplied by zero is zero; one bad move can undo decades. #reputation #risk #brand
+- [55:08](https://www.youtube.com/watch?v=VBoRLJimVzc&t=3308s) Be patient by having productive things to do while plans compound, and keep building skills. Why: In the marshmallow test, kids who waited succeeded by distracting themselves, not by willpower. #patience #skills #mindset
+- [57:40](https://www.youtube.com/watch?v=VBoRLJimVzc&t=3460s) Price out your actual lifestyle (food, travel, clothes, experiences, health) to know what 'enough' is. Why: A full 1% lifestyle costs about $150k/month (roughly $4M/yr pre-tax), and $50k/month is very comfortable, so 'enough' is lower than people assume. #personal-finance #goals #wealth
+- [1:02:21](https://www.youtube.com/watch?v=VBoRLJimVzc&t=3741s) Treat business as an infinite game where the aim is to stay in business, not to win and exit (*Infinite game*). Why: Finite finish lines leave you feeling empty; people do best with ongoing challenge and purpose. #mindset #longevity #purpose
+
+## Quotes
+
+- [3:03](https://www.youtube.com/watch?v=VBoRLJimVzc&t=183s) "diversification is for weenies"
+- [26:56](https://www.youtube.com/watch?v=VBoRLJimVzc&t=1616s) "no one's buying my thing I can guarantee you that you're not doing enough of these core four"
+- [39:42](https://www.youtube.com/watch?v=VBoRLJimVzc&t=2382s) "fortunes are created through taking huge risk with small amounts of money"

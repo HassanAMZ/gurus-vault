@@ -1,0 +1,60 @@
+---
+guru: leila-hormozi
+id: dXQZUTqz99I
+title: "Give me 26 minutes, and I'll Make You A Dangerous Entrepreneur"
+date: 20261105
+kind: video
+format: teaching
+value: high
+channel: @LeilaHormozi
+duration: 26:09
+url: https://www.youtube.com/watch?v=dXQZUTqz99I
+transcript: youtube-captions
+tags: [business-model, founder-fit, strategy, retention, recurring-revenue, churn, offers, pricing, ltv, upsells, agencies, margins, unit-economics, services, commoditization, positioning, bundling, niching, tiers, market, timing, paid-ads, research, growth, hiring, operations, scaling, simplicity, culture, leadership, fitness]
+---
+
+# Give me 26 minutes, and I'll Make You A Dangerous Entrepreneur
+
+[[cards/leila-hormozi|Leila Hormozi]] · video · 20261105 · 26:09 · [watch](https://www.youtube.com/watch?v=dXQZUTqz99I)
+
+Leila Hormozi gives five questions for judging whether a business is a good vehicle for your skills: do customers pay again, how much of each dollar you keep, whether the market is growing or shrinking, whether the jobs you need are attractive enough to hire for, and whether you are the person the business will need. For each question she adds fixes for weak businesses, such as raising prices, adding recurring offers or higher tiers, bundling, niching down, simplifying operations, and making jobs more appealing.
+
+## Lessons
+
+- [0:31](https://www.youtube.com/watch?v=dXQZUTqz99I&t=31s) Judge the business model as hard as you judge your own skills. A great operator on a bad model loses to an average operator on a good one (*Jockey vs. horse*). Why: She has watched many talented founders fight uphill for years because they were in the wrong vehicle. First-time founders are the most exposed. #business-model #founder-fit #strategy
+- [1:34](https://www.youtube.com/watch?v=dXQZUTqz99I&t=94s) First test: will customers pay you again? Recurring revenue compounds. One-off revenue shrinks unless you keep replacing customers (*Five questions: Will customers pay me again?*). Why: Costco runs very thin margins on goods and makes its profit on membership fees, which renew at 92% a year. #retention #recurring-revenue #business-model
+- [2:35](https://www.youtube.com/watch?v=dXQZUTqz99I&t=155s) Look for a problem that keeps coming back, so renewal happens naturally. Why: Pest control renews at about 75% a year because the bugs return if the service stops. #retention #recurring-revenue
+- [4:05](https://www.youtube.com/watch?v=dXQZUTqz99I&t=245s) Results-based offers lose customers once the result is reached. You need reasons to stay, like community and habit, and very low friction. Why: Planet Fitness keeps people with membership perks (tanning, massages, free food) and doesn't promise results. Small results-based gyms struggle because a result is finite. #retention #churn #offers
+- [5:06](https://www.youtube.com/watch?v=dXQZUTqz99I&t=306s) If your lifetime value is low by nature, charge a much bigger price for the finite result. Why: Nobody pays $10,000 for a Costco membership, but people pay $3,000 for a six-month program to lose 20 lbs. #pricing #ltv #offers
+- [5:36](https://www.youtube.com/watch?v=dXQZUTqz99I&t=336s) Add a cheaper recurring follow-on that customers can keep after they get the main result. Why: Examples: a low-fee maintenance membership after a gym program, or an annual family session sold after wedding photos. #recurring-revenue #ltv #offers
+- [6:06](https://www.youtube.com/watch?v=dXQZUTqz99I&t=366s) If customers won't stay long on product one, sell them into a pricier second product they keep for at least as long (*Upsell / higher tier*). Why: Without a higher tier, margins stay thin and there is nothing to grow into. Gym Launch gyms kept members by running one themed six-week challenge after another. #upsells #ltv #retention
+- [7:06](https://www.youtube.com/watch?v=dXQZUTqz99I&t=426s) Agencies serving SMBs churn fast, so add a done-for-you tier. Placing a media buyer inside the client works better than working their leads. Why: From running a business that served agencies, she saw low agency LTV. Clients complain when you work their leads for them. #agencies #upsells #ltv
+- [7:36](https://www.youtube.com/watch?v=dXQZUTqz99I&t=456s) Second test: how much of every dollar do you keep? Thin gross margins make every mistake and every hire harder to afford (*Five questions: How much of every dollar do I keep?*). Why: Growing marketing without funding delivery breaks the business. Hermès keeps about 71 cents per dollar, Costco about 11 cents, and Costco only survives on membership fees. #margins #unit-economics
+- [9:08](https://www.youtube.com/watch?v=dXQZUTqz99I&t=548s) People-based service businesses usually run 25–40% margins and drift into commodity pricing. Tech and remote businesses control margins more easily. Why: You are reselling staff time at a markup, so buyers compare you with the next provider who is $5/hour cheaper. #margins #services #commoditization
+- [10:10](https://www.youtube.com/watch?v=dXQZUTqz99I&t=610s) In a commodity market, raise your prices. Matching everyone's price signals that you are no different. Why: At Allen, agencies serving the same end customers were much healthier when they charged more. #pricing #positioning #commoditization
+- [11:11](https://www.youtube.com/watch?v=dXQZUTqz99I&t=671s) Bundle related services into one offer to escape price comparison and justify a higher price. Why: Examples: cleaners who also organize, label and restock, or one pest plan covering the top 20 local insects instead of paying per pest. #bundling #pricing #offers
+- [11:42](https://www.youtube.com/watch?v=dXQZUTqz99I&t=702s) Niche down to a specific customer and problem. It attracts more of the right buyers and lets you charge more. Why: Specialists feel like a surer outcome. Her nose-job quotes were $8–10k from generalists and $35–40k from specialists. Dan Kennedy: 'riches are in the niches.'. #niching #pricing #positioning
+- [13:45](https://www.youtube.com/watch?v=dXQZUTqz99I&t=825s) Build service tiers on good/fast/cheap. The base tier delivers one, higher tiers deliver two or three at higher prices (*Good-fast-cheap tiers*). Why: Some customers will pay more for good and fast. Think Southwest vs. JSX vs. flying private. #pricing #tiers #services
+- [14:17](https://www.youtube.com/watch?v=dXQZUTqz99I&t=857s) Third test: is the market working for or against you? Outside shifts like taxes or regulation can wipe out an excellent operator's edge (*Five questions: Is the market working for or against me?*). Why: A strong tanning-salon operator suddenly had to absorb a new 20% tax on tanning salons. #market #timing #strategy
+- [15:51](https://www.youtube.com/watch?v=dXQZUTqz99I&t=951s) Much early success is market timing. Being first to solve a new acquisition problem for a booming segment creates outsized growth. Why: Gym Launch went from 0 to $27M in 18 months as the first to crack Facebook ads for small gyms during a fitness boom. She credits timing over skill. #timing #market #paid-ads
+- [16:52](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1012s) Check your industry's growth rate before entering or doubling down. Market growth alone separates identical businesses. Why: $1M at constant share becomes about $1.47M in 5 years in an 8%/yr market, and about $775k in a market shrinking 5%/yr. #market #research #growth
+- [17:53](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1073s) If your market is shrinking, find what is taking your customers' money and adapt your offer to serve them that way. Why: Fitness coaches aren't losing to other gyms. They're losing to GLP-1s and peptides, an easier path. #market #positioning #strategy
+- [18:24](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1104s) Fourth test: how hard is it to grow? If the business is more complex than its jobs are appealing, you can't hire or keep talent, and the founder does everything (*Five questions: How hard is this to grow? (complexity vs. job appeal)*). Why: Software combines high complexity with high appeal (pay, equity, status, remote). Restaurants combine high complexity with low appeal (nights, in person, low pay) and churn staff. #hiring #operations #scaling
+- [20:57](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1257s) Close the hiring gap by keeping infrastructure as simple as possible: fewer handoffs, fewer products, fewer systems. Why: Complexity has to match the skill level of the people you can actually attract, or they leave and things break. Hiring got about 10x easier at Acquisition.com than at Gym Launch. #operations #hiring #simplicity
+- [21:27](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1287s) Or make the job more appealing with unique pay, equity, a career path, and a mission and culture people believe in. Why: A nail-salon chain at 6–8 locations kept techs and quality by paying for speed and new skills, which made going solo less attractive. #hiring #retention #culture
+- [22:30](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1350s) Fifth test: are you the founder this business needs? Can you hire people smarter than you and grow through each stage of your role? (*Five questions: Am I the person this business needs?*). Why: The business can only go as far as its leader. Stages run from scrappy 0→1, to hiring and systems, to professionalizing, culture, and finally deals and capital allocation. #founder-fit #leadership #scaling
+- [24:02](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1442s) Run a 3-year and a 10-year test: would you want to be the person who runs this business at that stage, and stick with it for a decade?. Why: She played out every stage before starting Acquisition.com and answered yes. If you're already thinking about your next business, it's the wrong one. #founder-fit #strategy
+- [25:02](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1502s) Match the business to your personality. Culture-heavy businesses need a people person, and some founders shouldn't run tech businesses. Why: That kind of leadership is hard to hire in. She ran a tech business and chose people-heavy businesses because they suit her natural skills. #founder-fit #culture #leadership
+
+## Cases
+
+- [2:35](https://www.youtube.com/watch?v=dXQZUTqz99I&t=155s) **Employee leaving to start a wedding photography business**: Weddings are one-time events, so customers almost never come back and the best case is referrals. → She called it one of the worst businesses to start. Her fix for this type of business: charge more and add recurring offers like annual family sessions. #retention #ltv #business-model
+- [6:36](https://www.youtube.com/watch?v=dXQZUTqz99I&t=396s) **Small results-based gyms (Gym Launch clients)**: Members leave once they hit their goal, so lifetime value is low. → Run back-to-back themed six-week challenges (booty, back-to-school, summer) to give members a reason to return. Raise prices and add a lower-fee ongoing membership. #retention #offers #fitness
+- [10:10](https://www.youtube.com/watch?v=dXQZUTqz99I&t=610s) **Marketing agencies using the Allen lead-handling software**: Low-priced agencies serving the same end customers were in much worse financial shape. → Have the nerve to raise prices to escape commodity status. Bundle, niche down, and add premium good/fast tiers. #pricing #agencies #margins
+- [17:53](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1073s) **Online fitness coaches seeing a slowing market**: Demand is shrinking as customers' money moves elsewhere. → Follow the money: competitors aren't the threat, GLP-1s and peptides are. Serve customers where they are now. #market #positioning #fitness
+
+## Quotes
+
+- [15:19](https://www.youtube.com/watch?v=dXQZUTqz99I&t=919s) "in a dying market a fantastic CEO or entrepreneur is still going to struggle and have a hard time."
+- [22:30](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1350s) "A business can only go so far as the person that is running it."
+- [24:32](https://www.youtube.com/watch?v=dXQZUTqz99I&t=1472s) "Would I run this business for 10 years?"

@@ -1,0 +1,14 @@
+---
+guru: leila-hormozi
+video: SiyAANZhrJ4
+date: 20240608
+tags: [churn, retention, prioritization]
+---
+
+# Portfolio company with strong marketing
+
+**Problem:** Customer acquisition was easy, but roughly 10% monthly churn prevented growth.
+
+**Advice (Leila Hormozi):** Make churn the single problem to solve. Cutting churn by 50% was estimated to add $4-6M in annual profit.
+
+Source: [[videos/leila-hormozi/SiyAANZhrJ4|How to beat 97% of Businesses]] at [6:06](https://www.youtube.com/watch?v=SiyAANZhrJ4&t=366s)

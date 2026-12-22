@@ -1,0 +1,57 @@
+---
+guru: alex-beck
+id: RuFeuEsG7jo
+title: "Every High Ticket Sales Technique Explained in 26 Minutes"
+date: 20260515
+kind: video
+format: teaching
+value: high
+channel: @alex1beck
+duration: 26:59
+url: https://www.youtube.com/watch?v=RuFeuEsG7jo
+transcript: youtube-captions
+tags: [pre-call, lead-quality, show-rate, follow-up, personalization, content, paid-ads, sales-enablement, close-rate, frame-control, pricing, objections, call-opening, b2b, agenda, authority, discovery, talk-ratio, call-recording, qualification, composure, call-structure, beliefs, psychology, closing, think-about-it, conviction, mindset, tonality, commitment, stalls, offer, testing, questions, post-pitch, alignment, onboarding, pattern-interrupt]
+---
+
+# Every High Ticket Sales Technique Explained in 26 Minutes
+
+[[cards/alex-beck|Alex Beck]] · video · 20260515 · 26:59 · [watch](https://www.youtube.com/watch?v=RuFeuEsG7jo)
+
+Alex Beck walks through eight techniques he uses across a whole high-ticket sales call. They are personalized pre-call content to warm leads, frame control, a 'roller coaster' call order that ends on current pain, and identity/belief-based objection handling. The rest cover the trusted-advisor stance, four closing questions, restacking the offer before stating price (and where to place price), and a four-step post-pitch close.
+
+## Lessons
+
+- [1:34](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=94s) Most booked prospects arrive only 'curious' or 'generally interested', but deals close at 'highly interested' or 'convicted'. Each day before the call without relevant content lowers their interest (*Prospect buy box / interest level stacking*). Why: He blames 99% of no-shows on low interest rather than bad luck, and says education-style calls are the hardest to close. #pre-call #lead-quality #show-rate
+- [4:10](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=250s) The day before the call, personally message every booked prospect and end with a call to action, like asking whether they got the meeting link, so they reply. Why: A plain 'excited to speak' statement gives them no reason to respond and opens no conversation. #pre-call #follow-up #show-rate
+- [4:40](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=280s) Once they reply, ask what question or concern might stop them showing up. Then send one piece of content that answers that concern and ask them to consume it before the call. Why: Generic pre-call email sequences and videos are 'spray and pray'. Content matched to the prospect's own question stacks interest more. #pre-call #personalization #content
+- [5:11](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=311s) Expect ad-sourced leads to be much colder than organic ones and work harder to get them consuming material before the call. Why: He repeats a claim from an unnamed source that people need about 8 hours of material before they buy. Ad leads may have discovered you only a day earlier. #paid-ads #lead-quality #pre-call
+- [5:41](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=341s) Build a shared doc of existing marketing assets, such as case studies and explainers, that reps can send to answer common pre-call questions. Why: He says this removes education calls and raises close rate without changing objection handling or discovery. #sales-enablement #pre-call #close-rate
+- [7:43](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=463s) If a prospect cuts in early demanding the price, don't answer. Acknowledge the questions, promise to cover them, explain you need to go through the process first, then ask what motivated them to book (*Frame control*). Why: Answering early sets off a chain of 'how does it work, why that price' questions. It usually ends with 'send me a summary email' and no deal. #frame-control #pricing #objections
+- [9:15](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=555s) Take control from the first second with quick small-talk questions, then move straight into the call ('we have 45 minutes, mind if we get into things?') (*Frame control*). Why: The prospect should sense immediately that you run the process and ask the questions. He says B2B owners arrive with stronger frames. #frame-control #call-opening #b2b
+- [9:46](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=586s) Set the agenda up front: confirm the time, say you'll ask questions to check fit, then explain how it works, and that if they like it they can start today (*Frame control*). Why: Stating the process and the expected outcome early positions you as the authority and pre-frames a same-day decision. #agenda #frame-control #authority
+- [10:17](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=617s) Aim for about 30% rep talk time and 70% prospect talk time, and check it with a call recorder like Fathom (*Frame control*). Why: Asking more questions than you answer is part of holding frame. #discovery #talk-ratio #call-recording
+- [10:47](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=647s) Qualify the prospect as hard as they qualify you. Ask about budget, timeline and commitment before pitching, as if it were an interview (*Frame control*). Why: Conveys that you don't work with everybody, which keeps frame. #qualification #discovery #frame-control
+- [11:17](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=677s) When pushback comes, stay calm. Let silence sit, don't justify the price and don't flinch (*Frame control*). Why: He expects pushback on most calls, and reacting anxiously loses frame. #objections #pricing #composure
+- [12:18](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=738s) Reorder discovery: brief intro and main problem, then future-state goals first, then a deep dive into current struggles, and pitch right after discussing the pain (*Roller coaster framework*). Why: With high earners he couldn't build a gap when the call ended on excitement. After moving pain questions to the end, his close rate went from about 28% to about 40%. #discovery #call-structure #close-rate
+- [14:51](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=891s) Treat stated objections as surface-level. Identify whether the real block is an identity, capability or possibility belief (*Belief pyramid (identity-based selling)*). Why: He used to handle each objection literally and missed what prospects actually meant. #objections #beliefs #psychology
+- [15:22](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=922s) For 'I need to think about it': sidestep it, then ask if the offer gets them to their stated goal. Ask why they feel that way, then revisit 'think about it' to surface the real objection. Affirm it, attack it, reframe it and go back for the close (*Affirm, attack, reframe*). Why: Having them explain why it fits makes them sell themselves, and the follow-up brings out the true objection. #objections #closing #think-about-it
+- [16:53](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1013s) Show conviction that the offer is the best next step for their current situation, not hype that it will change their life (*Trusted advisor identity*). Why: He estimates 60-70% of closed deals depend on who you are on the call, more than what you say. #conviction #mindset #authority
+- [17:24](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1044s) Be willing to walk away and tell poor-fit prospects early rather than forcing the close. Watch tone, pacing and reactions for desperation (*Trusted advisor identity*). Why: Once a prospect senses you need the deal ('commission breath'), you lose it. #qualification #mindset #tonality
+- [18:26](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1106s) Ask four closing questions before revealing price. First, would they commit to the goal with or without you. Second, would they be ready to start today if you can help. Third, the yes/no frame. Fourth, an alignment check (*Closing questions*). Why: Four prior yeses make the price expected rather than a surprise, and prospects start asking for next steps. #closing #commitment #pricing
+- [18:57](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1137s) Right before pitching, say that 'yes' and 'no' are both fine but in-between answers like 'let me talk to someone' are out, and get their agreement (*Yes, no or maybe frame*). Why: Both of you know the maybe answers are a polite no, so ruling them out in advance blocks the stall. #closing #stalls #objections
+- [20:29](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1229s) Don't just state the price and go silent. Restate the goal and every key deliverable first, then attach the price at the end (*Restacking the offer*). Why: Reminding them of the value right before the number makes the price feel more justified. #pricing #offer #closing
+- [20:59](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1259s) State price at one of three planned points, never when they ask mid-call. The options are the end of the call, right after the yes/no frame at the top of the pitch, or at the very start for very high-ticket, sophisticated buyers. Test which works best. Why: Price stated early gets buried under the value in the pitch. For buyers who take many sales calls, upfront price is a pattern interrupt. #pricing #call-structure #testing
+- [24:02](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1442s) After the pitch, exhaust questions. Answer each briefly, ask 'did that answer it?', then 'what other questions do you have?' until there are none (*Post-pitch process*). Why: A great call can still be lost if the post-pitch process is weak. #closing #questions #post-pitch
+- [24:32](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1472s) Before the price, confirm alignment: ask whether this is what they need to reach their goal. If they say no, ask what won't work and re-explain the pitch (*Post-pitch process*). Why: It reminds them why they booked and catches a misunderstanding before the price comes up. #closing #alignment #post-pitch
+- [25:32](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1532s) After stating the price, assume the close by laying out concrete next steps (get logged in, schedule onboarding) instead of asking 'what are your thoughts?' (*Assuming the close*). Why: It leads them into paying. Any remaining objection then comes out and can be handled. #closing #onboarding #post-pitch
+
+## Cases
+
+- [13:50](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=830s) **Real estate investing coaching offer selling to high earners**: Prospects earned $150k-300k a year, so it was hard to build a gap. Calls ended with prospects excited about the future, and his close rate was about 28%. → He moved future-state goals to the start of the call and current-state struggles to the end, just before the pitch. His close rate rose to about 40%. #discovery #call-structure #close-rate
+- [22:30](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=1350s) **$12k year-long organic content program for online business owners and coaches**: Sophisticated buyers who take many sales calls themselves were hard to stand out to. → After setting the agenda, he stated the $12k price and year-long scope at the very start of the call. He says it worked remarkably well on that offer. #pricing #b2b #pattern-interrupt
+
+## Quotes
+
+- [2:36](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=156s) "we want buying leads, not window shopping leads."
+- [12:18](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=738s) "I like to begin with the end in mind."
+- [14:51](https://www.youtube.com/watch?v=RuFeuEsG7jo&t=891s) "your job as a salesperson isn't to listen to what a prospect says, it's to understand what they mean"

@@ -1,0 +1,56 @@
+---
+guru: alex-hormozi
+id: Jmkq5RLjm0U
+title: "If I Wanted To Grow An Audience In 2026, I'd Do This"
+date: 20260314
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 2:40:34
+url: https://www.youtube.com/watch?v=Jmkq5RLjm0U
+transcript: youtube-captions
+tags: [branding, positioning, advertising, metrics, partnerships, pricing, retention, niche, content-strategy, reputation, crisis, product, experimentation, audience, funnels, thumbnails, headlines, packaging, hooks, intros, video, production, data-visualization, efficiency, content-ops, analytics, kpis, management, long-form, shorts, audience-growth, repurposing, execution, agencies, outsourcing, hiring, training, vendor-management, influence, personal-brand, trust, education, proof, credibility, launches, live-streaming, volume, lead-generation, algorithms, targeting, customer-research, feedback, market-sizing, monetization, affiliates, influencer-marketing, paid-ads, equity, deal-structure, contracts, differentiation, customer-focus, team, conversion, topic-selection, high-value-buyers, mindset, consistency, process, retargeting]
+---
+
+# If I Wanted To Grow An Audience In 2026, I'd Do This
+
+[[cards/alex-hormozi|Alex Hormozi]] · video · 20260314 · 2:40:34 · [watch](https://www.youtube.com/watch?v=Jmkq5RLjm0U)
+
+A compilation of keynotes on building and monetizing a personal brand. It defines branding as deliberately pairing your product with outcomes your ideal customer likes, then covers the six content shifts his team made (education over entertainment, narrow business topics, ad revenue over views, longs over shorts, assuming no prior familiarity), with before/after metrics. It also covers his agency-to-in-house playbook, the SPCL influence framework, and four ways to monetize an audience.
+
+This is a 2:40:34 video. These are selected points only; watch it for the full teaching.
+
+## Lessons
+
+- [5:38](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=338s) Treat branding as the deliberate pairing of your product with an outcome or association the customer wants. Advertising is just making people aware (*Branding = deliberate pairing through an outcome*). Why: Bud Light got huge awareness from a campaign its core buyers disliked: good advertising, bad branding, lost sales. #branding #positioning #advertising
+- [8:10](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=490s) Judge each brand pairing by whether it netted more money from your ideal customers, not by whether everyone liked it. Why: Every pairing attracts some people and repels others. Only the net revenue impact among your target buyers is objective. #branding #metrics #positioning
+- [18:51](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=1131s) A strong brand pays off three ways: premium prices, higher ad response, and repeat buying that resists competitors (*Buffett pricing-power test*). Why: He cites a commodity tee selling at 12x the price, CTR rising from 0.5% to roughly 6x that, and Apple-style lifetime loyalty. #pricing #branding #retention #advertising
+- [22:56](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=1376s) Go narrow by repeating one topic. Widen only into adjacent topics, and avoid random, distant associations (*Bouquet / garden of brand elements*). Why: Unrelated pairings are hard for people to connect, so the brand never coheres. Most brands form by accident. #niche #branding #content-strategy
+- [31:08](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=1868s) You don't need controversy to build a strong brand. A large, positive, non-polarizing brand is achievable. Why: Controversy gets recognition, but some brands are widely known and mostly liked, such as Apple. #branding #reputation #content-strategy
+- [34:09](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=2049s) Treat every new content type or topic as a bet that more ideal customers will like it than leave. Don't let a few complaints veto it. Why: Like a local band going big, you lose some old fans but can net a much larger audience. #content-strategy #experimentation #audience
+- [49:28](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=2968s) Make thumbnails and titles say exactly what the video delivers, not vague curiosity bait. Why: When clickers know what they're getting and receive it, a higher share are satisfied. His vague thumbnails underperformed. #thumbnails #headlines #packaging
+- [54:04](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=3244s) Open educational videos with proof, promise and plan. Business educators should usually lead with proof (*Proof, Promise, Plan*). Why: Proof answers why the viewer should listen, the promise states what they'll get, and the plan sets expectations. All his top 35 education videos had all three. #hooks #intros #video
+- [57:36](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=3456s) Emphasize the message and on-screen words over effects and high production. Why: In 30 days of reels, 9 of the top 12 were language-led, while 8 of the bottom 12 were effects-heavy. One of his best long videos is 70-80% words on screen. #video #production #content-strategy
+- [59:40](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=3580s) Use production only to clarify, such as charts showing scale or change over time, never as decoration. Why: Changing backgrounds and pop-ups distract learners, while data visuals help understanding. #video #production #data-visualization
+- [1:00:40](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=3640s) Shift effort from editing to upfront research and scripting (*Post-production to pre-search*). Why: Spending about a quarter of the old post-production time on prep cut 90-95% of editing hours. That allowed roughly 4x output, and those videos performed better. #production #efficiency #content-ops
+- [1:06:45](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=4005s) Pair every quantity KPI with a quality KPI in each department (*Paired metrics*). Why: Examples: support tickets resolved paired with resolution rating, cleans per day paired with customer reviews. One metric alone gets gamed. #metrics #kpis #management
+- [1:11:23](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=4283s) Put more weight on long-form for conversions. Treat shorts as a separate audience, except where people find you on shorts on one platform and watch longs on another. Why: His data showed shorts viewers mostly watch shorts, and longs drove far more book sales, opt-ins and applications. #long-form #shorts #funnels
+- [1:18:04](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=4684s) Use a consistent, recognizable intro with small variations each time. Why: Repetition ties the intro to the value that follows. TV shows kept theme songs, and The Simpsons' varied chalkboard gag rewards loyal fans while staying familiar. #intros #branding #video
+- [1:28:10](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=5290s) Propose a 6-month agency engagement where you pay extra for them to explain their decisions. Train your team in parallel, then downgrade to a cheaper consulting retainer (*Agency-to-in-house playbook*). Why: This builds an in-house asset and enterprise value instead of dependence and rising fees. The in-house team gains full-time focus and more brand context. #agencies #hiring #training
+- [1:32:43](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=5563s) Watch for the agency trap: the senior rep wins and onboards you, then gets moved to new clients while a junior rep lets results slide (*Agency trap*). Why: He went through this cycle with about 10 agencies after a good first one. #agencies #vendor-management
+- [1:37:15](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=5835s) Give actionable instructions that produce wins, so each success makes people likelier to follow your next ask (*SPCL: power / say-do correspondence*). Why: Say-do correspondence: when advice is followed and pays off, compliance with the next request rises. #influence #trust #education
+- [1:45:53](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=6353s) Get trusted third parties to verify your claims and results (*SPCL: credibility*). Why: He paid Guinness judges to attend his book launch so the record revenue was independently validated. #proof #credibility #launches
+- [1:53:59](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=6839s) Let your topic do the targeting: make content specifically for your ideal buyer and the algorithm will find them (*Social media to interest media*). Why: Platforms now distribute by interest rather than social graph. Off-topic viral content reaches people who will never buy. #algorithms #targeting #content-strategy
+- [2:01:11](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=7271s) Monetize an audience through affiliates (paid after sales), sponsorships (paid first), equity partnerships, or your own product. Choose by weighing exit value, cash, work and risk (*Audience monetization continuum*). Why: Affiliates are fastest and lowest risk but add little exit value. Moving toward partnerships and your own brand adds value but also risk and difficulty. #monetization #affiliates #partnerships
+- [2:05:14](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=7514s) In sponsorships, offer whitelisting: the brand runs the creator's endorsement posts as paid ads beyond their audience. Why: The creator grows on the brand's ad spend, and the brand gets higher conversion from a trusted face without the creator spamming their feed. #influencer-marketing #paid-ads #partnerships
+- [2:10:20](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=7820s) Spell out promotion deliverables in the contract: links, frequency, number of long and short posts, and monthly ad recordings (*Who/what/where/when/why/how*). Why: Vague 'I'll promote it' terms work poorly. The creator also needs to keep the promotion tasteful to protect their brand. #partnerships #influencer-marketing #contracts
+- [2:20:36](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=8436s) Narrowing to deep, tactical business education improved downstream metrics even as views per video fell. Why: Within 3-4 weeks: RPM +68%, comments per view +25%, total long-form views +29.56%, subscriber conversion +24.6%, opt-ins +26%, and book sales doubled. #niche #metrics #conversion
+- [2:28:13](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=8893s) Topics every business owner needs (e.g. leverage, branding) can get both high views and high revenue per view. Niche tactical topics reach only a slice (*Deep vs wide content*). Why: His most-viewed video is also his highest revenue-per-view. A 40-person sales team video only applies to about a third of owners. #topic-selection #content-strategy #niche
+- [2:38:28](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=9508s) Keep some broader-topic shorts for face recognition, then retarget those viewers with ads to a specific offer. Why: The return from shorts comes from later ad response, because viewers recognize the face, not direct conversions. #shorts #retargeting #paid-ads
+
+## Quotes
+
+- [6:38](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=398s) "Advertising is letting people know about your stuff. Branding is the pairing that occurs as a result."
+- [1:53:59](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=6839s) "The content is the targeting."
+- [2:40:00](https://www.youtube.com/watch?v=Jmkq5RLjm0U&t=9600s) "likes ain't cash, views ain't cash, cash is cash"

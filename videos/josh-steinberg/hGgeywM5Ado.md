@@ -1,0 +1,56 @@
+---
+guru: josh-steinberg
+id: hGgeywM5Ado
+title: "How To Run PROFITABLE Facebook Ads For Your Med Spa In 2025 (FULL GUIDE)"
+date: 20240412
+kind: talk
+format: teaching
+value: high
+channel: other
+duration: 1:12:17
+url: https://www.youtube.com/watch?v=hGgeywM5Ado
+transcript: youtube-captions
+tags: [meta-ads, sales-funnel, lead-quality, lead-follow-up, service-selection, unit-economics, treatment-plans, profitability, customer-research, audience-research, positioning, surveys, ad-copy, differentiation, competitor-research, ad-library, offers, cold-traffic, trust, introductory-offers, sales-process, offer-design, bonuses, scarcity, urgency, guarantees, health-ad-policy, ad-creative, privacy, landing-pages, lead-forms, conversion, lead-volume, conversion-tracking, testing, customer-acquisition, cost-per-lead, measurement, speed-to-lead, automation, sms, response-rate, lead-qualification, phone-calls, consultative-selling, treatment-fit, sales-ethics, appointment-booking, deposits, show-rate, appointment-confirmations, appointment-reminders, video-content, pre-appointment-content, social-proof, package-sales, customer-experience, consultations, retention, expectation-setting, online-reputation, organic-content]
+---
+
+# How To Run PROFITABLE Facebook Ads For Your Med Spa In 2025 (FULL GUIDE)
+
+[[cards/josh-steinberg|Josh Steinberg (WellnessLeads)]] · talk · 20240412 · 1:12:17 · [watch](https://www.youtube.com/watch?v=hGgeywM5Ado)
+
+Josh teaches a full acquisition process for med spas selling high-ticket treatment plans, from choosing a profitable service and creating an introductory offer to qualifying leads, reducing no-shows, and selling packages in person. He argues that profitable Meta ads depend on the entire customer journey—not just cheap leads—and explains how reviews, follow-up, customer experience, and realistic expectations affect results.
+
+This is a 1:12:17 video. These are selected points only; watch it for the full teaching.
+
+## Lessons
+
+- [4:08](https://www.youtube.com/watch?v=hGgeywM5Ado&t=248s) Build the complete path from ad to introductory offer, lead capture, follow-up, qualification, appointment, attendance, and package sale. Why: He argues that a missing stage can make otherwise effective ads unprofitable because interested prospects never become paying treatment-plan clients. #meta-ads #sales-funnel #lead-quality
+- [7:11](https://www.youtube.com/watch?v=hGgeywM5Ado&t=431s) Continue lead follow-up for at least 15–30 days rather than declaring a lead bad after one unanswered attempt. Why: Calling, texting, or emailing only once can make a follow-up failure look like a lead-quality problem. #lead-follow-up #lead-quality
+- [10:43](https://www.youtube.com/watch?v=hGgeywM5Ado&t=643s) Advertise a service worth roughly $1,000–$5,000 or more across its treatment plan, preferably requiring repeat visits. Why: He says low-priced, one-time services require much higher customer volume and advertising budgets to produce meaningful profit. #service-selection #unit-economics #treatment-plans
+- [13:16](https://www.youtube.com/watch?v=hGgeywM5Ado&t=796s) Define an audience with both a strong need for the treatment and the resources and willingness to purchase it. Why: Someone can benefit from a service without being able to afford a high-ticket plan; broad messaging also weakens relevance. #audience-research #lead-quality #positioning
+- [15:17](https://www.youtube.com/watch?v=hGgeywM5Ado&t=917s) Survey past customers about what motivated their visit and the ultimate outcome they wanted. Why: He distinguishes the immediate treatment result from the deeper goal, such as confidence, that should inform the advertising message. #customer-research #surveys #ad-copy
+- [15:48](https://www.youtube.com/watch?v=hGgeywM5Ado&t=948s) Differentiate through your process, values, approach, or niche rather than relying only on equipment or credentials. Why: He says practitioners care more about technical qualifications and technology than the average prospective customer does. #positioning #differentiation #ad-copy
+- [16:48](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1008s) Collect 5–10 competing ads or offers before creating your own, prioritizing local businesses offering the same treatment. Why: He uses Meta's Ad Library, Google sponsored results, and Groupon to understand competing messages and find ways to stand apart. #competitor-research #ad-library #offers
+- [18:21](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1101s) Do not use the same invitation for cold ad prospects that works for referred clients (*Know, Like, Trust*). Why: Referrals inherit trust from the person recommending the business; strangers scrolling social media generally lack that familiarity. #cold-traffic #offers #trust
+- [21:55](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1315s) Use a compelling introductory treatment offer to get strangers to try the business before asking them to buy a large package (*Foot-in-the-door offer*). Why: He presents the first visit as a way to establish trust and create more opportunities for later high-ticket sales. #introductory-offers #cold-traffic #treatment-plans
+- [26:31](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1591s) Investigate the sales process before assuming discount-driven visitors will never purchase a premium package. Why: His own gym converted him from a three-day trial and $1 enrollment into a $125 monthly membership through its experience and follow-up. #lead-quality #sales-process #introductory-offers
+- [29:05](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1745s) Build an introductory offer from six elements: the core deal, bonuses, limited availability, a deadline, a guarantee, and a distinctive name (*Foot-in-the-door offer*). Why: He shows how these additions make a treatment offer more compelling than simply advertising its normal price. #offer-design #bonuses #scarcity #urgency
+- [30:06](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1806s) If offering a guarantee, tie it to the service experience rather than promising health, fitness, or appearance outcomes. Why: He distinguishes a satisfaction-based refund from a transformation guarantee, which he advises wellness businesses not to make. #guarantees #health-ad-policy #offer-design
+- [32:08](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1928s) For ad creative, Josh advises avoiding before-and-after pictures, guaranteed outcomes, and misleading claims, while maintaining health-information privacy compliance. Why: He explicitly frames these as advertising safeguards and notes that his comments are not legal advice. #health-ad-policy #ad-creative #privacy
+- [35:43](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2143s) Use landing pages when additional qualification and room for reviews, images, and location details justify the extra setup. Why: He says leaving Meta and completing a website form generally produces fewer but more intentional leads, while off-platform tracking can miss conversions. #landing-pages #lead-quality #conversion-tracking
+- [38:44](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2324s) Compare lead sources by customer acquisition cost, not just cost per lead. Why: In his hypothetical example, $20 landing-page leads convert one in four for an $80 acquisition cost, beating $10 form leads converting one in ten for $100. #customer-acquisition #cost-per-lead #measurement
+- [41:17](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2477s) After an inquiry, text within one minute, call within five minutes, and email within 5–15 minutes. Why: He says prospects quickly become distracted and forget the offer, so rapid contact captures their initial interest. #speed-to-lead #lead-follow-up #automation
+- [43:49](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2629s) Use a few text questions about treatment interest and previous attempts, then ask permission to call and assess fit. Why: He uses texting to establish engagement, but relies on a phone conversation to develop motivation and explain the treatment. #lead-qualification #sms #phone-calls
+- [47:24](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2844s) Decline the sale when the treatment is not suitable for the prospect, and suggest another direction where appropriate. Why: Qualification should identify genuine fit rather than sell a treatment to someone unlikely to benefit. #lead-qualification #treatment-fit #sales-ethics
+- [53:30](https://www.youtube.com/watch?v=hGgeywM5Ado&t=3210s) Send appointment reminders 24 hours before, on the morning of the visit, and one hour before arrival. Why: He says even interested clients forget, and the day-before message also creates an opportunity to reconfirm attendance. #appointment-reminders #sms #show-rate
+- [56:33](https://www.youtube.com/watch?v=hGgeywM5Ado&t=3393s) Send pre-appointment content that answers specific fears: treatment FAQs, customer reviews, testimonials, and a guide to the first visit. Why: He attributes many cancellations to uncertainty about effectiveness, staff, logistics, and value that builds after booking. #pre-appointment-content #social-proof #show-rate
+- [1:00:40](https://www.youtube.com/watch?v=hGgeywM5Ado&t=3640s) Use unadvertised extras, when practical, to make the first visit feel more valuable and personal. Why: His example adds an available treatment at no charge when there is spare time and capacity. #customer-experience #bonuses #retention
+- [1:02:11](https://www.youtube.com/watch?v=hGgeywM5Ado&t=3731s) Repeat qualification in person, take notes, and explore both the desired outcome and the consequences of postponing action. Why: He says revisiting motivation reinforces why the client came and supports a recommendation tailored to their situation. #consultations #lead-qualification #consultative-selling
+- [1:05:43](https://www.youtube.com/watch?v=hGgeywM5Ado&t=3943s) Create a first-time-client package incentive, such as an extra treatment or crediting the introductory visit toward the package. Why: He uses exclusive package value to make the next purchase attractive after establishing which plan suits the client. #package-sales #bonuses #introductory-offers
+- [1:07:45](https://www.youtube.com/watch?v=hGgeywM5Ado&t=4065s) Audit branded Google results, review quality, and social profiles alongside the paid funnel (*Invisible funnel*). Why: He says prospects research the business after seeing an ad, and weak search visibility, poor reviews, or empty profiles can undermine a strong offer. #online-reputation #social-proof #organic-content
+- [1:09:17](https://www.youtube.com/watch?v=hGgeywM5Ado&t=4157s) Set conservative expectations before the visit, including that published outcomes may involve multiple treatments and adherence to recommendations. Why: He says overpromising makes repeat purchases harder, while exceeding realistic expectations produces a happier customer. #expectation-setting #customer-experience #retention
+
+## Quotes
+
+- [26:31](https://www.youtube.com/watch?v=hGgeywM5Ado&t=1591s) "bargain hunters are the symptom of a bad sales process not bad leads"
+- [39:45](https://www.youtube.com/watch?v=hGgeywM5Ado&t=2385s) "a lead is not a client yet"
+- [1:09:48](https://www.youtube.com/watch?v=hGgeywM5Ado&t=4188s) "better to under promise and then overd deliver"

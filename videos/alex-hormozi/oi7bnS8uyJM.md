@@ -1,0 +1,66 @@
+---
+guru: alex-hormozi
+id: oi7bnS8uyJM
+title: "30 Minutes of sales training that will explode your business in 2022"
+date: 20220121
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 31:14
+url: https://www.youtube.com/watch?v=oi7bnS8uyJM
+transcript: youtube-captions
+tags: [sales, funnels, lead-follow-up, sales-scripts, discovery, conversion, sales-pitch, messaging, storytelling, training, pricing, offers, objections, closing, onboarding, retention, churn, tonality, team-morale, sales-training, call-review, testimonials, product, customer-research, hiring, tools, analytics, coaching, management, incentives, compensation, team-structure, lead-routing, positioning, conviction]
+---
+
+# 30 Minutes of sales training that will explode your business in 2022
+
+[[cards/alex-hormozi|Alex Hormozi]] · video · 20220121 · 31:14 · [watch](https://www.youtube.com/watch?v=oi7bnS8uyJM)
+
+A recorded mastermind talk on building and scaling a phone sales team. It covers the CLOSER call script, the idea that a rep's belief in the product fixes their tone, and six practices for scaling a team: question-based scripts, daily drills, call recordings, feedback cycles, cutting non-performers fast, and competitions with a career path.
+
+## Lessons
+
+- [1:31](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=91s) If a funnel is losing money, call back the leads who registered but never showed or bought. Why: He couldn't make webinars or VSLs work, so he phoned old webinar leads and did about $100k in sales in one day. #sales #funnels #lead-follow-up
+- [3:01](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=181s) Build call scripts entirely from questions, not paragraphs of pitch copy (*CLOSER*). Why: Every high-performing script he reviewed was question-based. The format works for B2C and B2B and for tickets from $500 to $100k. #sales-scripts #sales
+- [3:33](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=213s) Get the prospect to name a concrete problem. If they say they just want information, point out they aren't taking sales calls for fun and ask what they're trying to solve (*CLOSER*). Why: You can't sell a cure until the prospect admits they have the problem. #sales-scripts #discovery
+- [4:34](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=274s) Open by clarifying why they're on the call: what made them reach out, their goal, why it matters, and why that specific number (*CLOSER*). Why: This is a required milestone. The rep then restates it back with 'what I'm hearing is X, does that sound right?'. #sales-scripts #discovery
+- [5:05](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=305s) Audit your existing script against each CLOSER milestone and add the questions that are missing (*CLOSER*). Why: A missing milestone question loses every prospect who had that obstacle, and nobody can see why the call failed. #sales-scripts #conversion
+- [5:35](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=335s) Run a pain cycle on past attempts: what have you tried, how long did you do it, how long ago, what else? Repeat until they admit nothing has worked (*Pain cycle (CLOSER: Overview)*). Why: Once they see they've tried everything, you can reframe it as 'not your fault, you're close' and move into the pitch. #sales-scripts #discovery
+- [6:06](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=366s) Keep the pitch under three minutes and sell three outcome bullets, never features or modules (*Sell the vacation*). Why: Long pitches are the most common mistake. Prospects need to grasp what they'll experience, not how it's delivered. Example: leads that are exclusive, timely and qualified. #sales-pitch #messaging
+- [7:07](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=427s) After each bullet, ask for a small commitment. If the prospect hesitates, tell a memorized 30-second story that makes the point concrete. Why: Analogies such as 'like looking forward to a TV show' or 'like brushing your teeth' sell the outcome without sounding like work. #sales-pitch #storytelling
+- [7:37](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=457s) Avoid paragraph-style scripts because reps lose their place and start improvising. Why: With a question-based script, a rep who drifts can always find the next question and get back on track. #sales-scripts #training
+- [9:41](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=581s) When you offer several tiers, pitch the same destination for all of them. Only speed, comfort and quality of the journey change (*Sell the vacation, not the plane flight*). Why: Every customer is promised arrival. Tiers are framed as swimming, boating, flying or private jet to Maui. #pricing #offers #sales-pitch
+- [10:42](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=642s) Treat 'I can't afford it' as a value problem, and train reps to believe that. Why: If you were giving away Ferraris for $5k, people would find the money. So the objection always means the rep didn't convey enough value. #objections #pricing
+- [11:42](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=702s) Handle 'I need to ask my partner' in four steps: ask what if they say no, find the partner's likely objection, use past agreements, then ask for forgiveness (*Decision-maker close*). Why: About one in three people say they'd do it anyway. Otherwise you can address the real objection, and point out the partner already disapproves of the current problem. #objections #closing
+- [12:44](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=764s) Handle stalls by teaching the prospect how to decide: can it meet your needs, do you want to work with us, do you have funds or know someone who does?. Why: People stall because they're afraid of making the wrong decision. Giving them clear criteria removes that fear. #objections #closing
+- [13:44](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=824s) As a last resort, take the card now and delay the charge to Friday so they can talk to the other decision maker. Why: It secures the sale while framing the partner conversation as one where nobody would argue against the outcome. #closing #objections
+- [14:14](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=854s) Reinforce the decision right after the sale with a personalized welcome video from the CEO and a deliberate handoff to onboarding (*CLOSER (Reinforce)*). Why: Customers decide whether they like the business in the first 48 hours. A strong start raises LTV and lowers churn, refunds and chargebacks. #onboarding #retention #churn
+- [15:45](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=945s) Train tone as seriously as words: words reach the logical brain, tone reaches the emotional brain that makes the decision (*Hidden dialogue*). Why: The same single word can carry completely different meanings depending on tone. Over a 30-minute call, that adds up. #sales #tonality
+- [17:47](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1067s) Fix rep tone by building genuine belief in the product. Conviction corrects tone automatically (*Conviction framework*). Why: Reps who were crushing it often tank after seeing bad reviews or angry customer feedback, because they start to feel unethical. #sales #tonality #team-morale
+- [19:18](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1158s) When a rep goes on a closing streak, use those calls as training footage for them and the team. Why: On a streak, the way they ask questions and close is at its best, so it's easiest to replicate. #sales-training #call-review
+- [19:49](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1189s) Read fresh customer testimonials aloud to the sales team every day (*Conviction framework*). Why: Reps get hung up on and cursed at all day. Hearing they're making an impact restores their belief. #team-morale #testimonials
+- [20:19](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1219s) Fix the product instead of blaming customers for not succeeding, and keep improving it (*Conviction framework*). Why: Taking ownership improves results and keeps reps confident in what they sell. #product #retention
+- [20:19](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1219s) When sales dip, bring the head of customer support into the sales meeting to describe everything customers receive (*Conviction framework*). Why: Hearing the full customer experience rebuilds the reps' excitement to sell it. #team-morale #sales
+- [21:51](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1311s) Train reps deeply on the prospect, not the product. Why: Reps shouldn't talk much about the product on the call. Knowing the prospect is what closes deals. #sales-training #customer-research
+- [23:51](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1431s) Drill the team 60 minutes a day, five days a week: 25 min reading the script aloud with correct tone, 5 min objection handles, 30 min reviewing a recorded call (*Six C's (Consistent daily training)*). Why: Consistent daily training is the second-biggest lever after conviction, and almost no competitor does it. #sales-training #hiring
+- [24:21](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1461s) Have reps memorize only two things: the 30-second stories and the objection handles. Reading a script aloud and restarting after a mistake is a separate drill. Why: When a call gets tense, they shouldn't have to think. Limiting memorization also speeds up onboarding new reps. #sales-training #objections #onboarding
+- [24:52](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1492s) Review calls with three questions: what went right, what went wrong, what will you do next time?. Why: It works like game-tape review, and the simple loop improves reps day by day. #call-review #sales-training
+- [25:23](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1523s) Record every sales call. A tool like Gong shows talk-time ratios, who talks most and how many questions were asked (*Six C's (Call recordings)*). Why: Teams track page analytics but have no data on calls. Recordings are the game footage for coaching. #call-review #tools #analytics
+- [25:54](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1554s) When coaching, give a rep only one thing to fix at a time (*Six C's (Communication cycles)*). Why: A dozen corrections at once paralyzes people, like golf swing advice. One change is something they can actually practice. #coaching #sales-training
+- [26:54](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1614s) Set a feedback rhythm: daily training, a daily wrap-up that replays highlight overcomes, and one-on-ones weekly for new reps or biweekly for veterans (*Six C's (Communication cycles)*). Why: Reps take a beating all day. Celebrating wins keeps them motivated and part of the team. #team-morale #management
+- [27:24](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1644s) Cut reps who can't close within their first one to two weeks, unless the sale is unusually complex (*Six C's (Cut the fat)*). Why: Struggling reps lose belief and get worse. Taking a 6 to a 9 is easier than taking a 2 to a 5, and waiting months rarely pays off. #hiring #management
+- [28:24](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1704s) Run sales competitions in six-week cycles, with teams of about four drafted so the best rep is paired with the worst (*Six C's (Competition)*). Why: Six weeks is long enough to feel achievable and short enough to feel close. Teams add camaraderie, and strong reps lift weak ones. A 10–15% group goal works well. #incentives #team-morale
+- [28:54](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1734s) Give reps a career path with small commission steps tied to deal milestones, such as 50, 100 and 150 deals moving pay from $500 to $525 to $550 per deal (*Six C's (Career path)*). Why: Sales is very repetitive. Visible progress relieves anxiety and keeps reps focused. #compensation #retention #incentives
+- [29:56](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1796s) Once lead flow allows, separate inbound and outbound teams, each with its own setters and closers. Why: The prospects differ, so sending mixed lead types to the same person loses efficiency and conversion. #team-structure #lead-routing
+
+## Cases
+
+- [6:37](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=397s) **Mortgage/real estate lead seller's sales team**: Needed a sharper pitch against cheaper portal leads like Zillow. → Pitch three outcome bullets (exclusive, timely, qualified) and contrast them with portal leads that are timely but not exclusive and full of window shoppers. #sales-pitch #positioning
+- [18:17](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1097s) **Nine-person sales floor selling mortgage leads**: Wanted a hype session; one rep was underperforming. → He reworked the script, then showed that the rep's hesitant answer about lead quality revealed he didn't believe in the product. Build conviction so belief shows in the rep's words and tone. #conviction #tonality #sales-training
+
+## Quotes
+
+- [9:41](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=581s) "we call it selling the vacation not the plane flight"
+- [17:47](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1067s) "conviction will correct your tone if you believe in what you sell you will say it the right way"
+- [22:21](https://www.youtube.com/watch?v=oi7bnS8uyJM&t=1341s) "if your sales training is focused on your product you're doing it wrong"

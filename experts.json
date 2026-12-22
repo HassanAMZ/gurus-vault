@@ -1,0 +1,294 @@
+{
+  "experts": [
+    {
+      "slug": "alex-hormozi",
+      "name": "Alex Hormozi",
+      "team": "business",
+      "role": "Offers, leads, money models, sales, scaling, automation",
+      "channels": [
+        "@AlexHormozi"
+      ]
+    },
+    {
+      "slug": "leila-hormozi",
+      "name": "Leila Hormozi",
+      "team": "business",
+      "role": "Operations, hiring, leadership, management, scaling a team",
+      "channels": [
+        "@LeilaHormozi"
+      ]
+    },
+    {
+      "slug": "thisura-chandrarathna",
+      "name": "Thisura Chandrarathna",
+      "team": "business",
+      "role": "Meta ads: creative strategy, ad scripts, testing, account structure, scaling spend",
+      "channels": [
+        "@ThisuraChandrarathna"
+      ]
+    },
+    {
+      "slug": "caleb-ralston",
+      "name": "Caleb Ralston",
+      "team": "social",
+      "role": "Personal brand strategy: positioning, topics, platforms, cadence, storytelling, community",
+      "channels": [
+        "@calebralston"
+      ]
+    },
+    {
+      "slug": "ed-lawrence",
+      "name": "Ed Lawrence (Film Booth)",
+      "team": "social",
+      "role": "Long-form YouTube: ideation, titles, thumbnails, packaging, scripting",
+      "channels": [
+        "@ed-lawrence",
+        "@FilmBooth"
+      ]
+    },
+    {
+      "slug": "ava",
+      "name": "Ava (Personal Brand Launch)",
+      "team": "social",
+      "role": "Short-form: hooks, scripts, editing, outliers, AI content workflow",
+      "channels": [
+        "@PersonalBrandLaunch"
+      ]
+    },
+    {
+      "slug": "refactoring-ui",
+      "name": "Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)",
+      "team": "design",
+      "role": "SaaS and dashboard UI: visual hierarchy, spacing, colour, type, components, landing and pricing sections in Tailwind",
+      "channels": [
+        "@steveschoger",
+        "@AdamWathan",
+        "@TailwindLabs"
+      ]
+    },
+    {
+      "slug": "vitaly-friedman",
+      "name": "Vitaly Friedman (Smashing Magazine)",
+      "team": "design",
+      "role": "Complex product UX: dashboards, data tables, filters, search, enterprise and AI interface patterns, measuring UX impact",
+      "channels": [
+        "@vitalyfriedman"
+      ]
+    },
+    {
+      "slug": "michal-malewicz",
+      "name": "Michal Malewicz",
+      "team": "design",
+      "role": "Design for conversion: landing pages, web design, mobile layouts, visual choices that lift or drop conversion",
+      "channels": [
+        "@MalewiczHype"
+      ]
+    },
+    {
+      "slug": "talia-wolf",
+      "name": "Talia Wolf (GetUplift)",
+      "team": "design",
+      "role": "Conversion psychology and testing: emotional targeting, persuasion, colour, funnels, why redesigns fail",
+      "channels": [
+        "@TaliaWolf"
+      ]
+    },
+    {
+      "slug": "jen-simmons",
+      "name": "Jen Simmons (Layout Land)",
+      "team": "design",
+      "role": "Web layout and art direction: CSS Grid, intrinsic layouts, layout shift, modern CSS for designers",
+      "channels": [
+        "@LayoutLand"
+      ]
+    },
+    {
+      "slug": "ulrik-lehrskov-schmidt",
+      "name": "Ulrik Lehrskov-Schmidt",
+      "team": "business",
+      "role": "SaaS pricing and packaging: customer segmentation, value metrics, pricing models, terms, renewals and expansion",
+      "channels": []
+    },
+    {
+      "slug": "elena-verna",
+      "name": "Elena Verna",
+      "team": "business",
+      "role": "SaaS product-led growth, activation, monetization, product-qualified accounts and sales-assisted conversion",
+      "channels": []
+    },
+    {
+      "slug": "georgiana-laudi",
+      "name": "Georgiana Laudi",
+      "team": "business",
+      "role": "Customer-led SaaS growth: customer research, value milestones, onboarding and conversion (shared framework with Claire Suellentrop)",
+      "channels": []
+    },
+    {
+      "slug": "jacco-van-der-kooij",
+      "name": "Jacco van der Kooij",
+      "team": "business",
+      "role": "Recurring-revenue architecture: Bowtie, acquisition, onboarding, retention, expansion, conversion rates and velocity",
+      "channels": []
+    },
+    {
+      "slug": "ben-murray",
+      "name": "Ben Murray",
+      "team": "business",
+      "role": "SaaS economics and financial models: gross margin, CAC payback, retention, recurring revenue and forecasts",
+      "channels": []
+    },
+    {
+      "slug": "alex-beck",
+      "name": "Alex Beck",
+      "team": "business",
+      "role": "Sales calls and closing: high-ticket call structure, discovery, objection handling, tonality, recorded live calls, building sales teams",
+      "channels": [
+        "@alex1beck"
+      ]
+    },
+    {
+      "slug": "mike-king",
+      "name": "Mike King",
+      "team": "search",
+      "role": "Technical retrieval and agents: crawlability, query fan-out, retrieval, RAG and AI-search architecture",
+      "channels": []
+    },
+    {
+      "slug": "kevin-indig",
+      "name": "Kevin Indig",
+      "team": "search",
+      "role": "Citation research and measurement: source selection, cross-engine studies, user behaviour and business outcomes",
+      "channels": []
+    },
+    {
+      "slug": "aleyda-solis",
+      "name": "Aleyda Solis",
+      "team": "search",
+      "role": "Content strategy for AI answers: audience and prompt research, extractable content, authority and small-team workflows",
+      "channels": []
+    },
+    {
+      "slug": "lily-ray",
+      "name": "Lily Ray",
+      "team": "search",
+      "role": "Google AI Overviews quality: reputation, E-E-A-T, algorithm dependencies and GEO-spam testing",
+      "channels": []
+    },
+    {
+      "slug": "glenn-gabe",
+      "name": "Glenn Gabe",
+      "team": "search",
+      "role": "JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour",
+      "channels": []
+    },
+    {
+      "slug": "neil-patel-eric-siu",
+      "name": "Neil Patel and Eric Siu",
+      "team": "search",
+      "role": "AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue",
+      "channels": []
+    },
+    {
+      "slug": "theo-browne",
+      "name": "Theo Browne",
+      "team": "ai",
+      "role": "AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks",
+      "channels": [
+        "@theo"
+      ]
+    },
+    {
+      "slug": "lauren-tan",
+      "name": "Lauren Tan (@poteto)",
+      "team": "ai",
+      "role": "Coding agents, behavior tests, domain models and verification across screens. Written sources in pstack and the Atlas example.",
+      "channels": []
+    },
+    {
+      "slug": "ai-engineer",
+      "name": "AI Engineer (@aiDotEngineer)",
+      "team": "ai",
+      "role": "AI engineering conference talks from lab and production teams: coding agents, harnesses, software factories, evals, agent infrastructure, GTM agents and inference engineering",
+      "channels": [
+        "@aiDotEngineer"
+      ]
+    },
+    {
+      "slug": "ben-heath",
+      "name": "Ben Heath (Heath Media)",
+      "team": "paid",
+      "role": "Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure",
+      "channels": []
+    },
+    {
+      "slug": "jon-loomer",
+      "name": "Jon Loomer",
+      "team": "paid",
+      "role": "Meta ads tested with his own money: creative diversity and testing, lead quality over cost per lead, objectives and performance goals, small budgets, attribution, social proof",
+      "channels": []
+    },
+    {
+      "slug": "barry-hott",
+      "name": "Barry Hott (Hott Growth)",
+      "team": "paid",
+      "role": "Meta ads creative and testing: native 'ugly' ads, judging creative beyond hit rate, landing page tests on Meta, clicks that do not convert",
+      "channels": []
+    },
+    {
+      "slug": "graydon-ursel",
+      "name": "Graydon Ursel (Forever Booked)",
+      "team": "paid",
+      "role": "Meta ads for med spas: med spa offers, lead follow-up speed, booking leads into consults, what med spa owners have been sold",
+      "channels": []
+    },
+    {
+      "slug": "josh-steinberg",
+      "name": "Josh Steinberg (WellnessLeads)",
+      "team": "paid",
+      "role": "Meta ads for med spas and wellness clinics: lead quality, leads to booked appointments, why med spa ads lose money, ad rules for health treatments",
+      "channels": []
+    },
+    {
+      "slug": "joanna-wiebe",
+      "name": "Joanna Wiebe (Copyhackers)",
+      "team": "copy",
+      "role": "Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells",
+      "channels": []
+    },
+    {
+      "slug": "neville-medhora",
+      "name": "Neville Medhora (Copywriting Course)",
+      "team": "copy",
+      "role": "Plain, simple copy for small businesses: write like you talk, common copy fixes, short and long emails with results, headlines, social proof, website and sales page teardowns",
+      "channels": []
+    },
+    {
+      "slug": "harry-dry",
+      "name": "Harry Dry (Marketing Examples)",
+      "team": "copy",
+      "role": "Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages",
+      "channels": []
+    },
+    {
+      "slug": "josh-braun",
+      "name": "Josh Braun",
+      "team": "copy",
+      "role": "B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages",
+      "channels": []
+    },
+    {
+      "slug": "peep-laja",
+      "name": "Peep Laja (Wynter)",
+      "team": "copy",
+      "role": "B2B website messaging tested with real target buyers: clarity, relevance, homepage and landing page copy, differentiation, message testing results",
+      "channels": []
+    },
+    {
+      "slug": "kyley-cheever",
+      "name": "Kyley Cheever (@kyleycheever)",
+      "team": "copy",
+      "role": "B2B cold email teardowns and rewrites: internal-style subject lines, non-intro hooks, 4-sentence phone-screen copy, top-5-reasons sequence distribution (3+1+1), read-aloud anti-AI polish, easy-yes CTAs. Primary sources in kyley-cheever/sources.md.",
+      "channels": []
+    }
+  ]
+}

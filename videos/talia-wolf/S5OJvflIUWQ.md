@@ -1,0 +1,58 @@
+---
+guru: talia-wolf
+id: S5OJvflIUWQ
+title: "Workshop: How to use customer surveys to create high-converting websites"
+date: 20190110
+kind: video
+format: teaching
+value: high
+channel: @TaliaWolf
+duration: 52:18
+url: https://www.youtube.com/watch?v=S5OJvflIUWQ
+transcript: youtube-captions
+tags: [surveys, messaging, conversion, segmentation, value-proposition, targeting, user-experience, buyer-journey, homepages, customer-research, copywriting, trust, pain-points, emotional-targeting, calls-to-action, funnels, objections, testimonials, social-proof, survey-analysis, spreadsheets, prioritization, voice-of-customer, interviews, survey-questions, customer-outcomes, survey-design, research-goals, research-bias, question-wording, sample-size, research-planning, iteration, early-stage, user-testing, thank-you-pages, persuasion, stakeholders, research-reporting, communication, email, survey-recruitment, incentives, saas, in-product-surveys, sensitive-research, anonymity, assumptions, customer-surveys, events]
+---
+
+# Workshop: How to use customer surveys to create high-converting websites
+
+[[cards/talia-wolf|Talia Wolf (GetUplift)]] · video · 20190110 · 52:18 · [watch](https://www.youtube.com/watch?v=S5OJvflIUWQ)
+
+Talia explains how to use visitor and customer surveys to discover the pains, desired outcomes, objections, and language that should shape website messaging. She demonstrates how survey findings informed a parenting program's homepage, then covers survey targeting, question design, manual analysis, response volume, and ways to encourage participation without biasing answers.
+
+## Lessons
+
+- [5:44](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=344s) Use conversion surveys to uncover buying motivations, objections, and message priorities rather than demographics or opinions about the design. Why: These answers reveal what a page needs to communicate and which concerns it must resolve before someone converts. #surveys #messaging #conversion
+- [7:19](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=439s) Survey visitors about their current intent and obstacles; survey customers about the outcomes and value they actually received. Why: Visitors expose unresolved buying questions, while customers can describe the changes that followed using the solution. #surveys #segmentation #value-proposition
+- [8:57](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=537s) Target visitor surveys to engaged sessions, such as repeat visits or halfway-down-page scrolling, instead of interrupting every arrival. Why: People need time to understand the site, and engagement-based triggers reduce intrusion while reaching more interested visitors. #surveys #targeting #user-experience
+- [13:35](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=815s) Identify whether visitors are recognizing a problem, comparing solutions, or ready to enroll before choosing homepage messaging (*Stages of Awareness*). Why: The parenting survey revealed that many visitors knew they needed help but were still deciding which solution suited them. #buyer-journey #messaging #homepages
+- [15:42](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=942s) Ask how prospects currently handle their problem, then acknowledge the approaches they have already tried. Why: Recognizing unsuccessful workarounds makes the message relatable and helps explain why a different system is needed. #customer-research #copywriting #trust
+- [17:14](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1034s) Ask customers which major pain the product removed, then use that evidence to organize pain, agitation, and solution copy (*PAS*). Why: The parenting customers identified reduced power struggles and yelling, grounding the message in problems the program had actually helped resolve. #copywriting #pain-points #emotional-targeting
+- [18:48](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1128s) Choose the next-step CTA by asking customers what persuaded them to buy. Why: Most surveyed parenting customers credited the free class, so the homepage promoted that experience instead of immediately directing visitors to course details. #calls-to-action #funnels #surveys
+- [19:50](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1190s) Ask about pre-purchase hesitations and select testimonials that answer those specific concerns (*Social Proof*). Why: Customer accounts can resolve objections in buyers' own language rather than leaving the company to make every reassurance itself. #objections #testimonials #social-proof
+- [21:53](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1313s) Keep a master spreadsheet of responses, create a tab per question, and group recurring answers into themes with counts or percentages. Why: Grouping makes patterns visible; her conference example organized 500 responses into themes such as content, return on investment, and atmosphere. #survey-analysis #spreadsheets #prioritization
+- [23:29](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1409s) Read and categorize survey answers manually, marking useful phrases, testimonials, and potential interview participants as you go. Why: Reading the original responses teaches context and exposes patterns and language that automated aggregation can hide. #survey-analysis #voice-of-customer #interviews
+- [26:02](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1562s) For visitor research, cover buying stage, current workaround, dissatisfaction, selection criteria, and the barrier to trying the product. Why: Together, these questions reveal the prospect's situation and what a page must explain to help them move forward. #survey-questions #buyer-journey #objections
+- [27:04](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1624s) Ask customers what triggered their search, why they chose you, and what they would miss if the solution disappeared. Why: The disappearance question often reveals valued relief and everyday outcomes rather than the features the company expects customers to mention. #survey-questions #value-proposition #customer-outcomes
+- [29:38](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1778s) Give each survey one research objective, such as understanding purchase reasons or deciding which features to remove. Why: A single objective keeps the questions focused on a specific decision instead of collecting disconnected information. #survey-design #research-goals
+- [30:09](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1809s) Ask one thing per question and remove wording that praises the product, implies popularity, or presupposes frustration. Why: Compound and leading questions steer respondents or make it unclear which part they are answering. #survey-design #research-bias #question-wording
+- [34:01](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2041s) Aim for at least 200 survey responses when feasible, and keep collecting while the survey remains unobtrusive. Why: Talia uses a few hundred responses to identify recurring themes and track changes, while acknowledging that low traffic can make that target impractical. #sample-size #survey-analysis #research-planning
+- [35:01](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2101s) Rewrite survey questions when responses miss the research topic, not merely when the answers contradict your expectations. Why: Bug complaints in a value-proposition study can indicate unclear questions; unexpected negative feedback can still be useful evidence. #survey-design #research-bias #iteration
+- [37:36](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2256s) If you have no customer base or site traffic, use a user-testing service to show a site screenshot and collect answers. Why: An external participant pool makes early research possible before an established audience exists. #early-stage #user-testing #customer-research
+- [39:43](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2383s) Place one short survey question on the thank-you page after a signup, download, or purchase (*Foot-in-the-door technique*). Why: People who have just completed an action are more inclined to answer a follow-up, and this avoids sending another email. #thank-you-pages #surveys #persuasion
+- [40:45](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2445s) Present stakeholders with concise findings, their meaning, and proposed uses in a meeting or video call rather than emailing raw spreadsheets. Why: A live explanation lets you clarify the evidence, answer questions, and communicate the value of the research. #stakeholders #research-reporting #communication
+- [41:48](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2508s) Keep survey invitations brief: identify the audience, explain the purpose, state the question count, and provide the link. Why: A short, specific request makes participation clear without burying it in a long introduction. #email #survey-recruitment #copywriting
+- [42:49](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2569s) Prefer no advertised incentive; if needed, keep the reward modest or send an unannounced thank-you afterward. Why: An attractive reward can encourage participation for the prize rather than thoughtful answers, skewing the findings. #incentives #research-bias #survey-recruitment
+- [43:53](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2633s) Use email for customer surveys when customer identity is unclear; use in-product surveys when login reliably identifies existing users. Why: Separating customers from general visitors keeps responses tied to the intended audience, and logged-in users are actively using the product. #saas #in-product-surveys #segmentation
+- [45:57](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2757s) For sensitive topics, offer anonymity and selectable answer examples, with contact details optional at the end. Why: Reducing embarrassment can improve candor, although anonymous responses cannot readily become attributed testimonials. #sensitive-research #anonymity #survey-design
+- [49:34](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2974s) When stakeholders insist they already understand customers, ask when they last collected evidence and propose a survey to verify it is current. Why: Confidence in customer knowledge does not establish that the underlying information is recent or correct. #stakeholders #customer-research #assumptions
+
+## Cases
+
+- [12:03](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=723s) **Online parenting course**: The team needed evidence for its homepage message hierarchy, objection handling, and choice between promoting a free class or course information. → Survey visitors about buying stage, parenting struggles, and attempted solutions, then survey students about benefits, hesitations, and purchase triggers. Use those findings to emphasize relief from yelling and power struggles, promote the free class, and select testimonials addressing concerns; no conversion result is reported. #homepages #customer-surveys #messaging #calls-to-action
+- [22:27](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1347s) **Conference organizer**: The team needed to identify which reasons attendees would use to persuade a friend to attend. → Manually group the 500 survey responses into themes such as content, return on investment, and atmosphere, quantify the patterns, and flag compelling language for the website. #survey-analysis #events #voice-of-customer
+
+## Quotes
+
+- [26:02](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1562s) "you don't have to make anything up it's all there in front of you"
+- [29:38](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=1778s) "every survey that you run should have one goal and one goal only"
+- [36:34](https://www.youtube.com/watch?v=S5OJvflIUWQ&t=2194s) "even if the answers are negative that's great because now you know what you actually have to fix"

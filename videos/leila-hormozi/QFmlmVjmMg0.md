@@ -1,0 +1,64 @@
+---
+guru: leila-hormozi
+id: QFmlmVjmMg0
+title: "GROWTH in your people = GROWTH in your business"
+date: 20241017
+kind: video
+format: teaching
+value: high
+channel: @LeilaHormozi
+duration: 33:53
+url: https://www.youtube.com/watch?v=QFmlmVjmMg0
+transcript: youtube-captions
+tags: [leadership, culture, management, training, feedback, promotion, hiring, goals, retention, career-paths, succession, delegation, growth, growth-plans, skills, coaching, motivation, prioritization, accountability, mistakes, speed, communication, presentations, events]
+---
+
+# GROWTH in your people = GROWTH in your business
+
+[[cards/leila-hormozi|Leila Hormozi]] · video · 20241017 · 33:53 · [watch](https://www.youtube.com/watch?v=QFmlmVjmMg0)
+
+Leila Hormozi argues that the fastest way to grow a business is to grow its people, and she lays out how she does it. Leaders should model the behavior they want and tie all feedback to each person's own goal. They should build short growth plans around real stretch challenges instead of courses, and run a culture that rewards trying and tolerates mistakes. She closes by saying you can't grow people you don't work closely with every day.
+
+## Lessons
+
+- [0:30](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=30s) Model the behavior you want, from how you give feedback down to small things like wiping counters or refilling the coffee maker, because the team copies what you do more than what you say (*Leadership is caught, not taught (John Maxwell)*). Why: At her in-person HQ, the more she took out trash and refilled snacks, the more others started doing it too. #leadership #culture #management
+- [2:01](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=121s) When a team isn't picking up a skill, do it live in front of them (for example, run the training yourself) before asking them to do it (*Demonstrate before you duplicate*). Why: A one-hour training she ran at a portfolio company fixed in one session what weeks of explaining hadn't. #training #leadership #feedback
+- [3:02](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=182s) Keep a high-potential person close enough to watch every meeting, plan and decision you make, then promote them once they've absorbed it. Why: Her EA of 7 years learned to run things her way just by watching and was promoted to director of operations with no formal teaching. #promotion #hiring #leadership
+- [3:32](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=212s) When the team is weak at a skill, first become a '12 out of 10' at it yourself, especially with the leaders who are struggling (*12 out of 10 example*). Why: The team is a reflection of the leader's skill. When she gave more direct feedback to leaders who were soft with their reports, they quickly got better at it. #leadership #feedback #management
+- [5:06](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=306s) Learn each hire's personal goal at the interview, remember it, and require every manager to know the goal of each of their direct reports (*Anchor to their goal*). Why: Feedback is how people reach a goal, and you can't give the right feedback if you don't know what the goal is. #feedback #hiring #management
+- [6:07](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=367s) Frame critical feedback as the gap between where the person is now and the goal they stated, including how you would show up in their place (*Anchor to their goal*). Why: Anchoring to a goal they want instead of to a negative made a struggling CEO call the feedback clarifying instead of hurtful. #feedback #leadership
+- [6:38](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=398s) If someone is unsure of their goal, guide them but never name it for them. They must claim it themselves (*Human first*). Why: It's about their interests, not the company's ('human first'). If you put people first, the company grows as a consequence. #goals #management #retention
+- [9:43](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=583s) When someone is unsure of their path, lay out the realistic options (for example, 2 or 3 roles) with pros, cons and skill gaps for each, then let them pick (*Leader as GPS*). Why: Your role is the GPS: they choose the destination and you show the fastest route and the pitfalls. #career-paths #succession #management
+- [11:47](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=707s) Find the single piece of feedback that would level someone up instead of giving them a long list. Why: Once the path to the goal was clear, giving her GM feedback toward CEO became easy and focused. #feedback #management
+- [12:19](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=739s) Treat withholding feedback as a leadership failure, not kindness. Why: Avoiding it keeps you comfortable while they stay unclear about how to reach their goals, so you trade their growth for your comfort. #feedback #leadership
+- [15:22](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=922s) Don't shield your people from hard work. Hand them the painful stretch work and support them through it. Why: Leaders who absorb all the pain hoard all the growth, like a trainer doing a client's bicep reps for them. #delegation #leadership #growth
+- [17:24](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1044s) Start any growth plan by describing the future role: the 5 main responsibilities, what a typical day looks like, and what they'll take off your plate (*Growth plan*). Why: Without a clear picture of where they'll end up, people fear handing work off means they're being pushed out. #growth-plans #promotion #retention
+- [18:25](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1105s) Rate the person against the future role's job description as green (has it), yellow (improving) or red (deficit), then focus on one red for 3-4 months (*Red / Yellow / Green*). Why: The reds are the skills that will block them from the role if they aren't acquired. #growth-plans #skills #management
+- [19:25](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1165s) Develop a skill by assigning a real business problem that requires it (for example, turning around a department), not a class or course. Why: You only know someone has a skill when they've used it in the real environment. She learned business with her back against the wall, not in classrooms. #training #delegation #skills
+- [20:25](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1225s) During a stretch assignment, keep giving clarity and encouragement, and point out concrete progress compared with 6 months earlier. Why: Reminding people how far they've come keeps them taking uncomfortable steps toward their goal. #coaching #motivation #management
+- [21:26](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1286s) When an ambitious person is overloaded, don't drop their team commitments. Coach them on why the work is taking so long. Why: Breaking commitments was worse for her goals. The real issue was spending 4 days preparing for something that needed 2 hours. #coaching #prioritization #accountability
+- [22:57](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1377s) Reward imperfect action and praise the attempt even when the result is bad. Never punish the mistake itself (*Culture of growth*). Why: Whatever you reward gets repeated. Punishing failure teaches people to stop trying new things. #culture #feedback #mistakes
+- [25:00](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1500s) Turn your own crunch problems into stretch opportunities for teammates whose goals fit, opening with 'I need help' and giving a clear timeline. Why: With a challenge, a deadline and clarity, people grow much faster. Two stand-ins became 10/10 presenters within weeks. #delegation #culture #growth
+- [27:36](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1656s) Give people bigger opportunities than they think they can handle and lend them your belief until they have their own (*No limits allowed*). Why: Like sunflowers in a small box, people only grow to the size of the opportunities you give them. #culture #delegation #motivation
+- [29:38](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1778s) Optimize the team for fixing mistakes quickly, not for making fewer mistakes. Why: The fastest-growing businesses course-correct fastest, and people won't try new fixes if they expect punishment. #culture #speed #mistakes
+- [30:40](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1840s) Work with your team daily, often several times a day, so you know each person's exact skills and gaps. Why: You can't grow people you don't know. Being close is how she instantly knows who could spin up a new company. #management #communication #leadership
+- [32:12](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1932s) Compress practice of a weak skill into frequent reps in a short window, such as 10 hard conversations in a week instead of 10 over a year. Why: Improvement depends on how often you practice, not total time spent. One person went from 5.5/10 to 8/10 at direct conversations in two weeks. #skills #coaching #training
+- [32:43](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1963s) Fix a skill gap with a 2-week sprint: put them on several projects that demand the skill, have them prepare beforehand, and require a report at week's end. Why: A person labeled 'not a team player' became everyone's favorite on calls without a yearlong plan. #coaching #accountability #skills
+
+## Cases
+
+- [1:31](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=91s) **Portfolio company**: The team wasn't adopting how leadership wanted them to give each other feedback, despite repeated explanations. → She ran a one-hour live training on giving feedback herself. Seeing it demonstrated showed the CEO exactly what to do differently. #feedback #training
+- [5:36](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=336s) **Portfolio company CEO**: The executive team was reacting badly to how the CEO showed up in meetings. → She framed the gap against the CEO's own goal of being a top leader of a billion-dollar company, and described how she would show up in meetings in their place. #feedback #leadership
+- [10:47](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=647s) **Her previous company, planning for a sale**: Needed a successor CEO; the general manager had never considered the role. → She laid out two paths (CRO for marketing and sales, or CEO as the stretch role) with his skills, gaps and pros and cons, and let him choose. He took CEO and has run the company for 3 years since the sale. #succession #career-paths
+- [17:24](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1044s) **Her company, a director moving into leadership**: Needed to grow into building out and leading a team. → She described the future role in detail, rated skills red/yellow/green, picked one red to focus on for 3-4 months, and assigned a real business challenge that would force the skill. #growth-plans #promotion
+- [20:56](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1256s) **Her company, an ambitious leader**: Overcommitted to team deliverables and stressed about getting them all done. → She told her to keep the commitments rather than break them, and to work on flexibility. The fix was cutting a 4-day prep down to what actually mattered. #coaching #prioritization
+- [23:29](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1409s) **Her company, an employee afraid of public speaking**: Refused to present and was bad at it. → She had her present to portfolio CEOs anyway and praised the effort without lying or punishing. The employee became one of the company's best presenters. #culture #presentations
+- [25:31](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1531s) **Her company's workshop event**: The founder couldn't present because of unplanned surgery. → She handed the two presentations to two teammates as goal-aligned stretch assignments, opening with 'I need help.' One became the highest-rated speaker. #delegation #events
+- [31:11](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1871s) **Her company, a teammate avoiding hard conversations**: Weak at direct, difficult conversations. → She gave them 3 of her own hard calls, offered help scripting them, then assigned 2 more per week. They went from 5.5/10 to 8/10 in about two weeks. #coaching #skills
+- [33:13](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1993s) **Her company, a teammate seen as 'not a team player'**: Seen as scary and poor at communicating on calls. → She put them on 3 projects with those teammates, had them prepare for each meeting and report back weekly. They became everyone's favorite person on calls. #communication #coaching
+
+## Quotes
+
+- [2:01](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=121s) "you want to demonstrate before you duplicate"
+- [32:12](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=1932s) "it's about the frequency at which you work on the skill"
+- [33:43](https://www.youtube.com/watch?v=QFmlmVjmMg0&t=2023s) "if you don't know your people you cannot grow your people"

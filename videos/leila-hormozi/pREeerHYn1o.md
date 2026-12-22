@@ -1,0 +1,61 @@
+---
+guru: leila-hormozi
+id: pREeerHYn1o
+title: "Teaching Young Business Owners How to Be Better Leaders"
+date: 20230914
+kind: video
+format: live-qa
+value: high
+channel: @LeilaHormozi
+duration: 38:09
+url: https://www.youtube.com/watch?v=pREeerHYn1o
+transcript: youtube-captions
+tags: [culture, values, management, hiring, onboarding, feedback, leadership, remote, mission, communication, meetings, transparency, scaling, decision-making, repetition, motivation, cash-flow, crisis, benefits, compensation, startups, expectations, job-descriptions, delegation, org-structure, cadence, subscriptions, distribution, influencers, cac, roi, agencies, affiliates, marketplace, incentives, pricing, margins, acquisition]
+---
+
+# Teaching Young Business Owners How to Be Better Leaders
+
+[[cards/leila-hormozi|Leila Hormozi]] · video · 20230914 · 38:09 · [watch](https://www.youtube.com/watch?v=pREeerHYn1o)
+
+Leila Hormozi takes live calls from young founders about leadership and culture. She covers how to make company values real through reinforcement, how to keep remote teams tied to the mission with repeated communication, how to balance employee perks against company survival, and how to stop frontline staff from going around their managers. The last few calls shift to growth: influencer distribution for a jewelry subscription and pricing controls for a creator marketplace.
+
+## Lessons
+
+- [1:02](https://www.youtube.com/watch?v=pREeerHYn1o&t=62s) Values only work if you recognize people who act on them and make clear what happens when someone doesn't. Why: Most companies write values but never reward or correct behavior against them, so the values become meaningless. #culture #values #management
+- [1:33](https://www.youtube.com/watch?v=pREeerHYn1o&t=93s) Explain the consequences of breaking values as plain facts, and never use threats meant to make someone feel bad. Why: Threats try to change behavior through fear, while stated consequences just give people clarity on where the company stands. #culture #values #management
+- [2:34](https://www.youtube.com/watch?v=pREeerHYn1o&t=154s) Build values into every stage: a dedicated values interview, onboarding, weekly recognition and quarterly reviews. Why: Constant reinforcement of what she likes to see is what makes the values stick. #hiring #onboarding #values
+- [2:34](https://www.youtube.com/watch?v=pREeerHYn1o&t=154s) When someone breaks a value, describe what happened and ask them whether it matched the values, instead of lecturing. Why: In her experience people admit the miss themselves 99.9% of the time. #feedback #values #management
+- [3:35](https://www.youtube.com/watch?v=pREeerHYn1o&t=215s) When someone is disrespectful in a meeting, don't answer in kind; take them aside privately and ask what's going on. Why: How leaders respond to bad behavior shapes the culture more than stated values do. #culture #leadership #feedback
+- [5:36](https://www.youtube.com/watch?v=pREeerHYn1o&t=336s) Every quarter, update the vision presentation and present it to the whole team for about two hours with open Q&A. Why: Remote teams lose the hallway conversations where the founder's priorities and excitement normally spread. #remote #mission #communication
+- [6:06](https://www.youtube.com/watch?v=pREeerHYn1o&t=366s) Add a 'top of mind CEO updates' slide to the weekly team meeting covering progress to goals, current focus and new ideas. Why: Being transparent about everything except personnel issues keeps people connected to the mission. #meetings #transparency #remote
+- [6:37](https://www.youtube.com/watch?v=pREeerHYn1o&t=397s) As the team grows, send a weekly written CEO update: value-aligned wins you saw, the mission restated word for word, and this week's focus tied to it. Why: Explicitly linking current work to the mission explains the 'why' behind it. #communication #mission #scaling
+- [7:38](https://www.youtube.com/watch?v=pREeerHYn1o&t=458s) Deliberately share your context and thinking with the team instead of keeping information to yourself. Why: Founders who hoard information build a weaker company, because better-informed employees make better decisions. #transparency #leadership #decision-making
+- [8:09](https://www.youtube.com/watch?v=pREeerHYn1o&t=489s) Meet every new hire personally, whatever their role, and tell each one why the company exists and why their role matters. Why: An employee needs to hear something about seven times before believing it, so boring repetition is the point. #onboarding #mission #repetition
+- [10:11](https://www.youtube.com/watch?v=pREeerHYn1o&t=611s) For roles where results take a long time to show, give short-term reinforcement by showing each person their P&L impact or how customers reacted to their work (*intermittent reinforcement*). Why: Unlike sales, most roles get no immediate payoff, so motivation fades without it. #motivation #mission #management
+- [12:44](https://www.youtube.com/watch?v=pREeerHYn1o&t=764s) Test every company decision for how it can be a win for the company, the employees and partners, and bring your rough first idea to leadership to improve it (*win-win-win lens*). Why: She often can't find the all-win version alone, and sometimes it only becomes a win in the long term. #decision-making #leadership #culture
+- [13:14](https://www.youtube.com/watch?v=pREeerHYn1o&t=794s) In a downturn, freeze raises, promotions and lavish perks, and tell the team openly that it's about keeping the company alive. Why: When her gym business lost 30% of customers during covid, she cut costs short-term to protect everyone's jobs long-term. #cash-flow #crisis #transparency
+- [15:15](https://www.youtube.com/watch?v=pREeerHYn1o&t=915s) Before company benefits make sense, give key hires a stipend and refer them to an individual benefits provider that fits it, then add company-wide benefits at a set headcount (e.g., 30 people). Why: Running benefits is too costly and operationally heavy for a very small company. #benefits #compensation #startups
+- [15:47](https://www.youtube.com/watch?v=pREeerHYn1o&t=947s) Tell candidates the startup trade-offs before they join: harder to take time off and lower pay, in exchange for autonomy, responsibility and experience. Why: If people knew from day one, later complaints don't turn into a negotiation. #hiring #expectations #startups
+- [20:25](https://www.youtube.com/watch?v=pREeerHYn1o&t=1225s) End every leader's job description with a communication cycle listing their daily, weekly, monthly and quarterly meetings, channels and reports, and go through it line by line with them (*communication cycle*). Why: Leaders know before taking the job how often and through which channels they must communicate, such as weekend Slack replies for a seven-day sales team. #job-descriptions #management #communication
+- [22:59](https://www.youtube.com/watch?v=pREeerHYn1o&t=1379s) Stop answering questions that belong to managers: politely point people to the right manager and ask for a screenshot showing they sent it. Why: If people keep messaging you, it's because you keep responding, and old habits continue until your behavior teaches the new way. #delegation #management #communication
+- [24:31](https://www.youtube.com/watch?v=pREeerHYn1o&t=1471s) Reset reporting lines at three levels: announce it company-wide, reset expectations one-on-one with each leader, then keep redirecting people consistently. Why: Founders who answer everything accidentally undermine the managers they hired. #delegation #org-structure #leadership
+- [25:32](https://www.youtube.com/watch?v=pREeerHYn1o&t=1532s) Minimum cadence at around 17 staff: a 20-minute all-company meeting first thing Monday, then a 45-minute leadership meeting on constraints and progress against projections. Why: The all-hands should always cover what's top of mind for you, how the company is doing, and a reminder of the values. #meetings #cadence #scaling
+- [28:03](https://www.youtube.com/watch?v=pREeerHYn1o&t=1683s) To launch a physical-product subscription, get distribution through influencers, or wholesale at a discount into existing subscription boxes to pick up first buyers. Why: She has seen both work for subscription brands, especially in jewelry, skincare and lifestyle products. #subscriptions #distribution #influencers
+- [31:06](https://www.youtube.com/watch?v=pREeerHYn1o&t=1866s) Judge influencer agencies on acquisition cost and ROI per influencer, not follower counts or impressions, and expect them to provide conversion playbooks. Why: Impressions and purchases are very different things, and only the best agencies can report the numbers that matter. #influencers #cac #roi #agencies
+- [35:46](https://www.youtube.com/watch?v=pREeerHYn1o&t=2146s) In a creator marketplace, keep recruiters and big creators as separate roles: recruiters land large creators and earn an override on their revenue. Why: Big influencers rarely make good promoters, and their higher prices leave enough margin to pay the recruiter too. #affiliates #marketplace #incentives
+- [36:46](https://www.youtube.com/watch?v=pREeerHYn1o&t=2206s) Never let affiliates or sellers set the price freely; use fixed pricing tiers or a price floor that guarantees margin (e.g., 30-40%). Why: You need to know how much you can pay each party, and very low prices leave nothing to fund incentives. #pricing #affiliates #margins
+
+## Cases
+
+- [0:31](https://www.youtube.com/watch?v=pREeerHYn1o&t=31s) **solo PR freelancer becoming a creative PR agency**: Making a first part-time hire and wants a team that stays ethical and values-driven. → Reinforce values through hiring, onboarding, weekly recognition and reviews, and address violations privately with a question rather than a threat. #values #hiring #culture
+- [4:36](https://www.youtube.com/watch?v=pREeerHYn1o&t=276s) **hybrid/remote company**: Wants uncommon ways to get remote employees to buy into a shared mission. → Repeat the mission on purpose: a quarterly vision presentation, a weekly CEO-updates slide, a weekly written update as the team grows, and meeting every hire; show each role its impact. #remote #mission #communication
+- [11:43](https://www.youtube.com/watch?v=pREeerHYn1o&t=703s) **immigration-help platform for individuals and families**: How to balance employee perks, PTO and salaries against profitability. → Use a win-win-win lens, give stipends plus individual benefits referrals until a headcount threshold, and set startup trade-off expectations at hiring. #benefits #culture #compensation
+- [17:49](https://www.youtube.com/watch?v=pREeerHYn1o&t=1069s) **video game coaching company, 17 staff, 4 department leads**: Frontline staff still message the founder directly, and there's no structure or meeting cadence. → Rewrite job descriptions with communication cycles and reset expectations with each lead. Announce the change company-wide, redirect questions to managers, and run a 20-min Monday all-hands plus a 45-min leadership meeting. #delegation #meetings #org-structure
+- [27:02](https://www.youtube.com/watch?v=pREeerHYn1o&t=1622s) **mission-driven gemstone jewelry brand with a $49/month subscription**: Launching a subscription with only word-of-mouth sales and no promotion plan. → Go through influencers, ideally on TikTok given the cause behind the product, using an influencer agency judged on CAC and ROI rather than impressions. #subscriptions #influencers #acquisition
+- [32:40](https://www.youtube.com/watch?v=pREeerHYn1o&t=1960s) **bootstrapped app for paid one-on-one audio calls with experts**: Can't afford to reward brand ambassadors, who earn little because creators price calls very low. → Separate ambassadors who recruit million-follower creators (paid by override) from the creators themselves, and set fixed price tiers or a price floor so there's margin to pay everyone. #affiliates #pricing #marketplace
+
+## Quotes
+
+- [8:39](https://www.youtube.com/watch?v=pREeerHYn1o&t=519s) "the average employee has to hear something seven times before they believe it"
+- [11:12](https://www.youtube.com/watch?v=pREeerHYn1o&t=672s) "over communication and radical transparency and that's how you you get stuff done"
+- [22:59](https://www.youtube.com/watch?v=pREeerHYn1o&t=1379s) "if they keep messaging you it's because you keep responding"

@@ -1,0 +1,65 @@
+---
+guru: alex-hormozi
+id: afbP6sB_Atc
+title: "Watch this to keep more customers"
+date: 20240828
+kind: video
+format: teaching
+value: high
+channel: @AlexHormozi
+duration: 40:39
+url: https://www.youtube.com/watch?v=afbP6sB_Atc
+transcript: youtube-captions
+tags: [onboarding, retention, ltv, launches, operations, customer-success, sales, activation, support, upsells, pricing, offers, buying-window, account-management, churn, expectations, customer-feedback, sales-scripts, product, analytics, copywriting, ux, conversion, team-structure, scripts, training, cac, word-of-mouth, metrics, compensation, incentives, follow-up, customer-satisfaction, communication, growth, experimentation, hiring, roi]
+---
+
+# Watch this to keep more customers
+
+[[cards/alex-hormozi|Alex Hormozi]] · video · 20240828 · 40:39 · [watch](https://www.youtube.com/watch?v=afbP6sB_Atc)
+
+Alex Hormozi walks through a case study of a portfolio SaaS company with older, non-technical users. After a new software rollout, churn spiked and satisfaction dropped, and he says these fixes saved about $2M in six months. The fixes were one-on-one onboarding, honest sales expectations, easier-to-reach support, a commissioned escalations team with scripts, and escalating outreach to unhappy customers. He closes with takeaways on tracking metrics, pilots, retention as the base for growth, and proactive customer success.
+
+## Lessons
+
+- [0:31](https://www.youtube.com/watch?v=afbP6sB_Atc&t=31s) If you have no onboarding (or just a welcome email with a list), add a real onboarding step first; it is the single biggest lever for retention and upsells. Why: Customers form their impression of the business in the first 24-48 hours after purchase, and that frames the rest of the relationship. #onboarding #retention
+- [3:05](https://www.youtube.com/watch?v=afbP6sB_Atc&t=185s) For recurring products, nailing the first 24-48 hours after purchase can add 2-3 months to customer lifetime value. Why: Onboarding is the first real touch point, and it sets how many people take upsells and how long they stay. #onboarding #ltv #retention
+- [2:34](https://www.youtube.com/watch?v=afbP6sB_Atc&t=154s) Expect launch spikes to break support and onboarding, and don't overreact to bad early stats; treat them as known, fixable problems. Why: It makes no sense to staff for a three-day inflow, so new launches always strain infrastructure. The problems and the solutions are both known. #launches #operations
+- [4:06](https://www.youtube.com/watch?v=afbP6sB_Atc&t=246s) Replace group onboarding calls (25 customers at once) with one-on-one calls focused on the customer, not company mission and founder story. Why: Group calls wasted a third of the time on individual password resets and covered material customers don't care about. #onboarding #customer-success
+- [4:37](https://www.youtube.com/watch?v=afbP6sB_Atc&t=277s) Open onboarding by re-selling the purchase: restate why they came, name their problem, recall what they tried before, then paint the outcome they will get (*CLOSER*). Why: The last step of the sales framework is 'reinforce the decision', and that step is onboarding. #onboarding #sales #retention
+- [5:08](https://www.youtube.com/watch?v=afbP6sB_Atc&t=308s) Ask why they want their stated goal, then frame the next three setup steps as how you will get them that goal. Why: At his software company, changing only the onboarding language this way doubled or tripled follow-through. #onboarding #activation
+- [6:10](https://www.youtube.com/watch?v=afbP6sB_Atc&t=370s) Make sure every onboarding call ends with the customer logged in, set up and shown the basics; pull support onto the call live if something breaks. Why: A quick win builds confidence, especially for a low-tech audience (55+ average age). #onboarding #activation #support
+- [7:41](https://www.youtube.com/watch?v=afbP6sB_Atc&t=461s) Make the service excellent before you pitch the next tier; the pitch can be lighter (*Value Equation*). Why: Delivery quality raises perceived likelihood of achievement. Ascension rose from 20% to 48% with less selling. #upsells #onboarding #pricing
+- [8:42](https://www.youtube.com/watch?v=afbP6sB_Atc&t=522s) If unsure what to upsell, offer more of the thing they just bought or more help with that thing. Why: These two work in almost every business he buys or reviews, because the buyer just showed they want it. #upsells #offers
+- [9:42](https://www.youtube.com/watch?v=afbP6sB_Atc&t=582s) Offer the adjacent products a customer needs right at purchase, not 30 days later. Why: People buy in short bursts after a problem or identity shift, then buy almost nothing. Whoever sells in that window keeps the customer. #upsells #buying-window #offers
+- [12:16](https://www.youtube.com/watch?v=afbP6sB_Atc&t=736s) Tell customers you'll take notes for them, then send a call summary with links to tutorials for the 2-3 features they said they care about. Why: They can stay present and ask questions, and later get unstuck without another call. #onboarding #support
+- [13:17](https://www.youtube.com/watch?v=afbP6sB_Atc&t=797s) Always book the next meeting on the current call, and introduce the next owner (sales to onboarding to account rep) live (*BAMFAM / Baton Pass*). Why: Customers should never fall into no man's land. Many people touch the account, but the customer has only one point of contact at a time. #onboarding #account-management #retention
+- [14:48](https://www.youtube.com/watch?v=afbP6sB_Atc&t=888s) Read 'too techy', 'not enough support' and 'too slow' as the value equation in reverse: too much effort, low believed success, long time delay (*Value Equation*). Why: These three complaints show up in almost any service and each kills one value driver. #churn #expectations #customer-feedback
+- [15:50](https://www.youtube.com/watch?v=afbP6sB_Atc&t=950s) Fix expectation complaints by listening to sales calls and rescripting promises about ease and speed, before adding costly deliverables. Why: After rescripting, close rate stayed the same. Overpromising makes prospects doubt you, while realistic claims are believed. #sales-scripts #expectations #churn
+- [17:24](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1044s) Put a chat-support bubble inside the product so help is one click away, alongside a named account rep. Why: Support already existed but was hard to reach. Easier access removed the 'not enough support' complaint. #support #product
+- [17:55](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1075s) Log which page each support chat starts from and use that to set product roadmap priorities. Why: 82% of complaints came from one page, so fixing it beat building new features. #product #support #analytics
+- [18:58](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1138s) Run emails, ads, sales scripts, onboarding scripts and in-app copy through a reading-level grader and lower the grade level. Why: A large share of people can't follow higher reading levels. Simpler language improves conversion and expectations and lowers refunds. #copywriting #ux #conversion
+- [20:01](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1201s) Never let salespeople handle complaints from customers they sold; route those to a separate team. Why: Hearing complaints destroys sales conviction (tone and pace), one of the strongest predictors of close rate, and eats calendar time. #sales #support #team-structure
+- [23:03](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1383s) Script and role-play customer success calls the way you do sales objections. Why: About 90% of customers raise the same few issues (login, step one, step two, something broke), so every conversation has a best path. #customer-success #scripts #training
+- [24:05](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1445s) Create a dedicated escalations team that triages unhappy customers like an ER and takes handoffs from sales. Why: Close rate went up and sales morale stayed high once reps had somewhere to send problems. #customer-success #team-structure #churn
+- [25:07](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1507s) If CAC has doubled or tripled within a year, while CPMs rose only around 15%, suspect negative word of mouth from unhappy customers. Why: Each unhappy customer tells others not to buy, costing 3-5x a refund in lost sales. #cac #word-of-mouth #metrics
+- [26:16](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1576s) Pay retention staff a 10-15% commission on revenue they save. Why: Paying $200 to save a $2,000 sale leaves $1,800 instead of zero. Once paid, reps contacted customers 3-5 times instead of once. #compensation #retention #incentives
+- [27:48](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1668s) Increase outreach to an escalated customer each day (1 touch on day 1, 2 on day 2, 3 on day 3) across email, SMS and phone. Lead nurture does the opposite (*Bow tie business model*). Why: A customer issue gets more urgent over time, while a lead's interest fades. #customer-success #follow-up #churn
+- [31:24](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1884s) Track CSAT and NPS, not just refund rate; if you don't know how to fix something, start by measuring it. Why: Many unhappy customers never refund but leave and bad-mouth you. Measuring alone changes behavior, like daily weigh-ins. #metrics #customer-satisfaction
+- [33:25](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2005s) Get on the phone with unhappy customers and people who didn't buy, let them vent, and treat the call as a sale. Why: Pickup rates are very high. If 1 in 4 upgrades to a 4x-priced tier, that covers the other three refunds. #customer-feedback #upsells #churn
+- [34:56](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2096s) Set contact frequency by customer type: low-ticket buyers like frequent contact, affluent or high-ticket buyers want it to just work. Why: Wealthier customers counterintuitively don't want vendors reaching out often. #customer-success #communication
+- [35:56](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2156s) Judge growth by how many of last year's customers still pay you, not by new sales. Why: Businesses that lose everyone yearly need ever-bigger marketing to stand still and hit a ceiling. Retained customers compound. #retention #growth #metrics
+- [37:30](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2250s) Pilot costly changes on a small slice (15% of new customers), and decide beforehand what the stats must show to justify rollout. Why: Test like a hypothesis: if a well-executed fix fails, try another fix, not abandon the problem. #experimentation #operations
+- [38:31](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2311s) Fund extra customer success staff when the return clears about 5x, like a $70-100k rep saving $500k+. Why: As a company grows, the owner should allocate internal resources like an investor. #hiring #customer-success #roi
+- [39:31](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2371s) Find customers using only a fraction of your features and proactively move them to a cheaper tier that covers what they use. Why: At another portfolio company, proactively downgraded customers were the second-highest-LTV group and almost never canceled. #retention #pricing #customer-success
+
+## Cases
+
+- [0:31](https://www.youtube.com/watch?v=afbP6sB_Atc&t=31s) **Portfolio SaaS company with older (55+), low-tech users after a new software rollout**: Churn spiked and satisfaction and upsells fell. Causes were 25-person onboarding calls, overpromised expectations, hard-to-reach support, sales reps fielding complaints, and an unpaid, unscripted support team. → Pilot one-on-one onboarding with goal restatement, quick wins and BAMFAM handoffs. Rescript sales expectations, add in-app chat, create a commissioned escalations team with scripts and escalating outreach. Result: 61% fewer cancellations, 25% of escalation calls ascended, 2.4x ascensions (20% to 48%), about $2M saved in 6 months. #onboarding #churn #customer-success
+- [5:08](https://www.youtube.com/watch?v=afbP6sB_Atc&t=308s) **His own software company for agency owners**: Customers weren't following through on next steps after onboarding. → Kept the same process but restated each customer's goal and why they wanted it, then tied the next three steps to it. Follow-through roughly doubled or tripled. #onboarding #activation
+- [39:01](https://www.youtube.com/watch?v=afbP6sB_Atc&t=2341s) **Another portfolio company with a multi-service suite**: Some customers used only 3 of 10 services but paid full price, putting them at risk of canceling. → Proactively downgrade them to a tier at half the price covering what they use. These became the second-highest-LTV customers and rarely canceled. #retention #pricing
+
+## Quotes
+
+- [9:12](https://www.youtube.com/watch?v=afbP6sB_Atc&t=552s) "you have an ethical duty to present them the offer"
+- [13:17](https://www.youtube.com/watch?v=afbP6sB_Atc&t=797s) "bamfam is book a meeting from a meeting bamfam is a way of life"
+- [31:54](https://www.youtube.com/watch?v=afbP6sB_Atc&t=1914s) "metrics can be an intervention into and of itself"

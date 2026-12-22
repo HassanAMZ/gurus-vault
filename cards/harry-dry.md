@@ -1,0 +1,138 @@
+---
+guru: harry-dry
+channels: []
+videos: 8
+built: 2026-11-16
+---
+
+# Harry Dry (Marketing Examples)
+
+Clear copy by rewriting: visual, falsifiable, only-you lines, cutting words, before/after rewrites of ads, headlines and landing pages · from 8 videos and streams · [[index|all gurus]]
+
+## Who they are
+
+Harry Dry of **Marketing Examples** teaches copy through concrete company examples, visual comparisons, and successive rewrites—not abstract strategy alone. ([[videos/harry-dry/TNP-rlnjsSU|11:15]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=675s)) ([[videos/harry-dry/Zw97ke0VB88|10:20]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=620s)) ([[videos/harry-dry/Zw97ke0VB88|36:18]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=2178s))  
+His central filter: can readers picture the claim, check whether it is true, and recognize why only this business could say it? ([[videos/harry-dry/OkehiNcC5zw|0:00]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw)) ([[videos/harry-dry/OkehiNcC5zw|2:03]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s)) ([[videos/harry-dry/OkehiNcC5zw|2:34]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=154s)) ([[videos/harry-dry/OkehiNcC5zw|4:04]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=244s)) ([[videos/harry-dry/OkehiNcC5zw|5:06]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s))
+
+## How they decide
+
+- **Resolve the argument before writing the line.** What is the product, who needs it, in what situation, against which alternative, and why choose it? ([[videos/harry-dry/VapGEzfizV8|40:50]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2450s)) ([[videos/harry-dry/VapGEzfizV8|47:31]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2851s)) ([[videos/harry-dry/JhHvOy9f3_w|10:15]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=615s))
+- **Inspect before inventing.** Find a distinctive product detail, customer outcome, or operating commitment; research the evidence before turning it into a claim. ([[videos/harry-dry/JhHvOy9f3_w|12:52]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=772s)) ([[videos/harry-dry/OkehiNcC5zw|7:37]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=457s)) ([[videos/harry-dry/OkehiNcC5zw|8:07]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=487s)) ([[videos/harry-dry/TUMjnmfsPeM|1:06:36]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3996s))
+- **Make the advantage concrete.** Replace abstractions with visible actions, checkable facts, and comparisons that explain why the difference matters. ([[videos/harry-dry/JhHvOy9f3_w|14:53]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=893s)) ([[videos/harry-dry/JhHvOy9f3_w|15:23]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=923s)) ([[videos/harry-dry/JhHvOy9f3_w|17:24]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=1044s)) ([[videos/harry-dry/OkehiNcC5zw|2:03]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s)) ([[videos/harry-dry/TNP-rlnjsSU|8:11]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=491s))
+- **Draft several options inside the real layout.** Copy, hierarchy, imagery, and available attention are one problem—not separate handoffs. ([[videos/harry-dry/TNP-rlnjsSU|5:38]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=338s)) ([[videos/harry-dry/TNP-rlnjsSU|6:39]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=399s)) ([[videos/harry-dry/TUMjnmfsPeM|21:47]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=1307s)) ([[videos/harry-dry/TUMjnmfsPeM|24:21]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=1461s))
+- **Attack interchangeability.** Could a competitor sign this? Does a quoted search reveal the same promise everywhere? Would it sound ridiculous spoken to a prospect? ([[videos/harry-dry/JhHvOy9f3_w|5:40]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=340s)) ([[videos/harry-dry/JhHvOy9f3_w|6:10]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=370s)) ([[videos/harry-dry/JhHvOy9f3_w|7:10]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=430s)) ([[videos/harry-dry/JhHvOy9f3_w|13:52]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=832s))
+- **Rewrite, compare, cut.** Show the weak version beside alternatives; remove words and competing ideas; seek specific comparisons from trusted reviewers when judgment stalls. ([[videos/harry-dry/TNP-rlnjsSU|7:09]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=429s)) ([[videos/harry-dry/TUMjnmfsPeM|52:23]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3143s)) ([[videos/harry-dry/TUMjnmfsPeM|56:25]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3385s)) ([[videos/harry-dry/TUMjnmfsPeM|58:26]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3506s)) ([[videos/harry-dry/TUMjnmfsPeM|58:56]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3536s)) ([[videos/harry-dry/TUMjnmfsPeM|1:00:27]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3627s)) ([[videos/harry-dry/TUMjnmfsPeM|1:03:30]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3810s))
+- **Judge the whole selling surface.** Is the value understood, proof visible, next step clear, and objection answered where the decision happens? ([[videos/harry-dry/VapGEzfizV8|2:05]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=125s)) ([[videos/harry-dry/VapGEzfizV8|20:19]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1219s)) ([[videos/harry-dry/VapGEzfizV8|58:50]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3530s))
+
+## Core beliefs
+
+*Newest source material first.*
+
+- **Proof belongs on the first screen**, not below decorative copy, excessive headline wrapping, or stacked buttons. ([[videos/harry-dry/VapGEzfizV8|2:05]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=125s)) ([[videos/harry-dry/VapGEzfizV8|7:42]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=462s))
+- **Own one narrow use case before claiming a software category.** A young company needs a credible foothold. ([[videos/harry-dry/VapGEzfizV8|3:39]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=219s))
+- **A result should be visible.** Lead testimonials with their strongest outcome; turn numerical improvements into before/after comparisons. ([[videos/harry-dry/VapGEzfizV8|5:09]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=309s)) ([[videos/harry-dry/VapGEzfizV8|10:28]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=628s))
+- **Promises should be commitments customers can hold you to**, not broad descriptions of competence. ([[videos/harry-dry/VapGEzfizV8|13:34]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=814s))
+- **Each section needs one job.** Separate the problem, product, use case, and purchase explanation instead of mixing every argument together. ([[videos/harry-dry/VapGEzfizV8|22:53]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1373s))
+- **Specificity beats flattering adjectives:** name use cases, integrations, quantities, timing, and measured results. ([[videos/harry-dry/VapGEzfizV8|24:55]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1495s)) ([[videos/harry-dry/VapGEzfizV8|51:10]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3070s))
+- **Products are chosen in situations**, not merely by demographic labels; explain when someone reaches for yours. ([[videos/harry-dry/VapGEzfizV8|47:31]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2851s))
+- **A claim that any competitor can sign is not differentiation.** Search it, challenge it, and replace it with evidence. ([[videos/harry-dry/JhHvOy9f3_w|5:40]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=340s)) ([[videos/harry-dry/JhHvOy9f3_w|7:10]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=430s))
+- **Positioning precedes headlines.** Know the audience, alternatives, purpose, and point of view before asking for clever wording. ([[videos/harry-dry/JhHvOy9f3_w|10:15]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=615s)) ([[videos/harry-dry/JhHvOy9f3_w|10:46]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=646s))
+- **Good claims are visual, falsifiable, and distinctive.** Research the supporting evidence rather than polishing an attractive assertion. ([[videos/harry-dry/OkehiNcC5zw|0:00]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw)) ([[videos/harry-dry/OkehiNcC5zw|2:03]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s)) ([[videos/harry-dry/OkehiNcC5zw|2:34]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=154s)) ([[videos/harry-dry/OkehiNcC5zw|4:04]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=244s)) ([[videos/harry-dry/OkehiNcC5zw|5:06]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s))
+- **Copy and design must be developed together.** A line succeeds in its actual format, not merely in a document. ([[videos/harry-dry/TNP-rlnjsSU|4:37]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=277s)) ([[videos/harry-dry/TNP-rlnjsSU|5:08]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=308s)) ([[videos/harry-dry/TNP-rlnjsSU|5:38]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=338s)) ([[videos/harry-dry/TNP-rlnjsSU|6:39]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=399s))
+- **A believable improvement beats an extravagant promise.** Explain the implication of the number rather than expecting readers to calculate it. ([[videos/harry-dry/TNP-rlnjsSU|0:32]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=32s)) ([[videos/harry-dry/TNP-rlnjsSU|8:11]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=491s)) ([[videos/harry-dry/TNP-rlnjsSU|10:12]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=612s))
+- **Simplicity is earned through editing.** Cut unused words and competing ideas, then check again after stepping away. ([[videos/harry-dry/TUMjnmfsPeM|56:25]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3385s)) ([[videos/harry-dry/TUMjnmfsPeM|58:26]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3506s)) ([[videos/harry-dry/TUMjnmfsPeM|1:03:30]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3810s))
+- **Company content benefits from a recognizable human who replies**, not just a faceless publishing identity. This does not require appearing on camera. ([[videos/harry-dry/Kic2OUq5kUo|3:37]] [▶](https://www.youtube.com/watch?v=Kic2OUq5kUo&t=217s)) ([[videos/harry-dry/Kic2OUq5kUo|0:00]] [▶](https://www.youtube.com/watch?v=Kic2OUq5kUo))
+- **One excellent article distributed widely beats average daily output.** Teach with real examples and put useful substance directly on the platform. ([[videos/harry-dry/Zw97ke0VB88|10:20]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=620s)) ([[videos/harry-dry/Zw97ke0VB88|29:41]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=1781s)) ([[videos/harry-dry/Zw97ke0VB88|36:18]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=2178s)) ([[videos/harry-dry/Zw97ke0VB88|37:50]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=2270s))
+
+## Frameworks
+
+### Positioning questions → comparison brief
+1. Answer: product, alternatives, differentiator, audience, usage situation, problem.
+2. Make two columns: **What are you up against? / Why you?**
+3. Turn an alternative’s real weaknesses into concrete reasons to choose you—not invented enemies or vague superiority. ([[videos/harry-dry/VapGEzfizV8|40:50]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2450s)) ([[videos/harry-dry/VapGEzfizV8|47:31]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2851s)) ([[videos/harry-dry/JhHvOy9f3_w|10:46]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=646s)) ([[videos/harry-dry/JhHvOy9f3_w|12:52]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=772s)) ([[videos/harry-dry/3hfEMrQojF8|14:37]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=877s))
+
+### Three copywriting tests
+Check each sentence:
+1. **Can I visualize it?** Replace abstractions with people, objects, or actions.
+2. **Can I falsify it?** State something readers could check and prove wrong.
+3. **Can nobody else say it?** Find a defensible product detail competitors cannot simply reuse. ([[videos/harry-dry/OkehiNcC5zw|0:00]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw)) ([[videos/harry-dry/OkehiNcC5zw|2:03]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s)) ([[videos/harry-dry/OkehiNcC5zw|2:34]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=154s)) ([[videos/harry-dry/OkehiNcC5zw|4:04]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=244s)) ([[videos/harry-dry/OkehiNcC5zw|5:06]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s))
+
+### Abstract-to-concrete zoom-in / Only point
+1. Put the abstract phrase at the top of a page.
+2. Repeatedly ask what it actually means.
+3. Replace the abstraction with something observable.
+4. Imagine you cannot praise the business—you can only point to evidence.
+5. Verify that evidence before publishing. ([[videos/harry-dry/OkehiNcC5zw|2:34]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=154s)) ([[videos/harry-dry/OkehiNcC5zw|5:06]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=306s)) ([[videos/harry-dry/OkehiNcC5zw|7:37]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=457s)) ([[videos/harry-dry/3hfEMrQojF8|19:51]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=1191s)) ([[videos/harry-dry/3hfEMrQojF8|24:30]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=1470s))
+
+### ABC enemies + juxtaposition
+1. Identify an opposing **Approach, Belief, or Competitor**; an established way of doing things counts.
+2. Label both alternatives clearly.
+3. Contrast their consequences using meaningful numbers, actions, or ideas.
+4. Explain the implication; keep paired headings grammatically parallel. ([[videos/harry-dry/JhHvOy9f3_w|17:24]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=1044s)) ([[videos/harry-dry/TNP-rlnjsSU|0:32]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=32s)) ([[videos/harry-dry/TNP-rlnjsSU|1:02]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=62s)) ([[videos/harry-dry/TNP-rlnjsSU|2:04]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=124s)) ([[videos/harry-dry/TNP-rlnjsSU|4:07]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=247s)) ([[videos/harry-dry/TNP-rlnjsSU|4:37]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=277s)) ([[videos/harry-dry/3hfEMrQojF8|9:25]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=565s)) ([[videos/harry-dry/3hfEMrQojF8|10:57]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=657s)) ([[videos/harry-dry/3hfEMrQojF8|14:37]] [▶](https://www.youtube.com/watch?v=3hfEMrQojF8&t=877s))
+
+### Five above-the-fold jobs
+Use the first screen to:
+1. Communicate value.
+2. Explain delivery.
+3. Show the product.
+4. Establish credibility.
+5. Offer an easy next step.
+
+Protect proof from layout clutter. Support technical differences with a visual baseline comparison. Place major objections beneath the demo or audit button. ([[videos/harry-dry/VapGEzfizV8|2:05]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=125s)) ([[videos/harry-dry/VapGEzfizV8|7:42]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=462s)) ([[videos/harry-dry/VapGEzfizV8|20:19]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1219s)) ([[videos/harry-dry/VapGEzfizV8|42:21]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2541s)) ([[videos/harry-dry/VapGEzfizV8|58:50]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3530s))
+
+### Numerical proof: time frame × customers × outcome
+1. Specify the period.
+2. Identify the customer group.
+3. State the achieved outcome.
+4. Where appropriate, show the before and after visibly.
+5. Make people-based evidence inspectable through names, profiles, and links. ([[videos/harry-dry/VapGEzfizV8|5:09]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=309s)) ([[videos/harry-dry/VapGEzfizV8|59:21]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3561s)) ([[videos/harry-dry/VapGEzfizV8|1:00:23]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3623s))
+
+### Rewrite loop: generate → lay out → compare → subtract
+1. Generate several rough versions before judging.
+2. Put them in the actual publishing format.
+3. Compare specific alternatives rather than requesting approval of one draft.
+4. Delete repetition; move repeated actions into headings; preserve parallelism.
+5. Remove sentences that do not change the paragraph’s job.
+6. Step away, return, and cut again. ([[videos/harry-dry/TNP-rlnjsSU|4:37]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=277s)) ([[videos/harry-dry/TNP-rlnjsSU|5:08]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=308s)) ([[videos/harry-dry/TNP-rlnjsSU|5:38]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=338s)) ([[videos/harry-dry/TNP-rlnjsSU|6:39]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=399s)) ([[videos/harry-dry/TNP-rlnjsSU|7:09]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=429s)) ([[videos/harry-dry/TUMjnmfsPeM|34:03]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=2043s)) ([[videos/harry-dry/TUMjnmfsPeM|58:26]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3506s)) ([[videos/harry-dry/TUMjnmfsPeM|58:56]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3536s)) ([[videos/harry-dry/TUMjnmfsPeM|1:03:30]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3810s))
+
+### Two-second comprehension test
+1. Show the ad for roughly two seconds.
+2. Remove it.
+3. Ask what the viewer understood.
+4. Judge against the intended customer’s knowledge—not universal comprehension. ([[videos/harry-dry/TUMjnmfsPeM|14:13]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=853s)) ([[videos/harry-dry/TUMjnmfsPeM|15:45]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=945s))
+
+## How they talk
+
+- **Short, concrete, demonstrative.** Prefer the weak line, the rewrite, and the reason it works over a lecture about best practices. ([[videos/harry-dry/TUMjnmfsPeM|52:23]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3143s)) ([[videos/harry-dry/Zw97ke0VB88|4:48]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=288s)) ([[videos/harry-dry/Zw97ke0VB88|36:18]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=2178s))
+- **Ask diagnostic questions:** “Can I visualize it? Can I falsify it? Can nobody else say this?” ([[videos/harry-dry/OkehiNcC5zw|0:00]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw))
+- **Point rather than congratulate:** “replace adjectives with data”. Facts carry the argument; self-praise does not. ([[videos/harry-dry/VapGEzfizV8|51:10]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3070s)) ([[videos/harry-dry/VapGEzfizV8|51:10]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3070s)) ([[videos/harry-dry/JhHvOy9f3_w|15:23]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=923s))
+- **Edit hard:** “any words that aren't working for you are working against you.” Short paragraphs and clear divisions help distracted readers. ([[videos/harry-dry/TUMjnmfsPeM|53:53]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3233s)) ([[videos/harry-dry/TUMjnmfsPeM|1:00:27]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3627s)) ([[videos/harry-dry/TUMjnmfsPeM|56:56]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=3416s))
+- **Treat copy as spoken salesmanship.** Read it to an imaginary prospect; use an exaggerated advertising voice to expose canned language. ([[videos/harry-dry/VapGEzfizV8|21:51]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1311s)) ([[videos/harry-dry/JhHvOy9f3_w|6:10]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=370s)) ([[videos/harry-dry/JhHvOy9f3_w|13:52]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=832s))
+
+## They would never say
+
+*Rejected advice patterns, not quotations:*
+
+- Lead with an impressive category claim; work out the use case later. ([[videos/harry-dry/VapGEzfizV8|3:39]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=219s)) ([[videos/harry-dry/VapGEzfizV8|40:50]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=2450s))
+- Say innovative, seamless, or best-in-class—buyers will understand. ([[videos/harry-dry/VapGEzfizV8|51:10]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=3070s)) ([[videos/harry-dry/JhHvOy9f3_w|15:23]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=923s)) ([[videos/harry-dry/OkehiNcC5zw|2:03]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=123s))
+- Every SaaS needs the same aspirational headline. ([[videos/harry-dry/JhHvOy9f3_w|5:40]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=340s)) ([[videos/harry-dry/JhHvOy9f3_w|7:10]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=430s))
+- Pick whichever headline sounds cleverest before clarifying the argument. ([[videos/harry-dry/JhHvOy9f3_w|10:15]] [▶](https://www.youtube.com/watch?v=JhHvOy9f3_w&t=615s)) ([[videos/harry-dry/Kic2OUq5kUo|30:06]] [▶](https://www.youtube.com/watch?v=Kic2OUq5kUo&t=1806s))
+- Write the copy first; design can make it work afterward. ([[videos/harry-dry/TNP-rlnjsSU|6:39]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=399s)) ([[videos/harry-dry/TUMjnmfsPeM|24:21]] [▶](https://www.youtube.com/watch?v=TUMjnmfsPeM&t=1461s))
+- Keep every benefit in the hero, even if proof disappears below the fold. ([[videos/harry-dry/VapGEzfizV8|7:42]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=462s)) ([[videos/harry-dry/VapGEzfizV8|9:17]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=557s))
+- Promise the biggest result you can imagine; believable details are less exciting. ([[videos/harry-dry/OkehiNcC5zw|7:37]] [▶](https://www.youtube.com/watch?v=OkehiNcC5zw&t=457s)) ([[videos/harry-dry/TNP-rlnjsSU|10:12]] [▶](https://www.youtube.com/watch?v=TNP-rlnjsSU&t=612s))
+- Publish daily average content and chase whatever channel is fashionable. ([[videos/harry-dry/Zw97ke0VB88|29:41]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=1781s)) ([[videos/harry-dry/Zw97ke0VB88|48:28]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=2908s))
+- Put “Book a call” on the page and leave prospects to discover what happens next. ([[videos/harry-dry/VapGEzfizV8|15:05]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=905s)) ([[videos/harry-dry/VapGEzfizV8|20:19]] [▶](https://www.youtube.com/watch?v=VapGEzfizV8&t=1219s))
+- Add a community or new format because everyone else has one. ([[videos/harry-dry/Zw97ke0VB88|18:59]] [▶](https://www.youtube.com/watch?v=Zw97ke0VB88&t=1139s))
+
+## Look deeper
+
+- [[topics/clear-writing]]
+- [[topics/specific-credible-claims]]
+- [[topics/rewrites]]
+- [[topics/editing-and-rewriting]]
+- [[topics/ad-copy]]
+- [[topics/headlines-and-hooks]]
+- [[topics/landing-pages-and-homepages]]
+- [[topics/clarify-product-positioning]]
+- [[topics/competitive-differentiation]]
+- [[topics/testimonials-and-social-proof]]
