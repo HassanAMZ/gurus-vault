@@ -12,10 +12,14 @@ Landing pages, sales pages, webinars, VSLs and conversion rate · [Michal Malewi
 
 ## Latest
 
+- 2026-11-05 · **Steven Baterina** · Create a long free course covering your service from start to finish, including common questions and objections, and point your other videos to it. ([5:46](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=346s))
+- 2026-10-23 · **Steven Baterina** · Make one long free course that teaches your subject from start to finish, then direct your other YouTube traffic to it. ([1:11](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=71s))
+- 2026-10-16 · **Steven Baterina** · Teach the full solution instead of holding back the details to protect your paid offer. ([10:49](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=649s))
+- 2026-10-16 · **Steven Baterina** · Plan a mix of broad discovery videos, problem-specific how-to videos and case studies instead of making only bottom-of-funnel content. ([8:21](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=501s))
+- 2026-09-05 · **Steven Baterina** · Assign each video a funnel role: broad videos to reach new people in your industry, and specific technical videos to build enough trust to buy. ([7:27](../../videos/steven-baterina/r8xsB9VCzAY.md) [▶](https://www.youtube.com/watch?v=r8xsB9VCzAY&t=447s))
 - 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
 - 2025-01-27 · **Barry Hott (Hott Growth)** · When optimizing for purchases, use add-to-carts and initiated checkouts as early guides, especially for colder audiences. Discount add-to-cart if it is the first button on your landing page. ([1:52:50](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6770s))
 - 2025-01-27 · **Barry Hott (Hott Growth)** · Let your best ads reach warm users too, instead of forcing set ads onto set funnel stages. Build ads that win cold viewers and stay relevant to people who already know you. ([1:09:17](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=4157s))
-- 2024-01-16 · **Ben Heath (Heath Media)** · In the event setup tool, usually trigger the conversion from the URL of the thank-you or confirmation page people reach after acting; track a button click only where that suits the page. ([9:33](../../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=573s))
 
 ## December 2026 update
 

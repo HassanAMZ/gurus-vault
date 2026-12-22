@@ -10,7 +10,14 @@ Finding topics, trends and outlier ideas worth making · [Ed Lawrence (Film Boot
 
 ## Latest
 
-- 2024-12-06 · **Barry Hott (Hott Growth)** · Create a separate Instagram account around a broad topic your buyers follow, then study what its feed surfaces. ([43:50](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2630s))
+- 2026-11-19 · **Steven Baterina** · Borrow a proven title format from an unrelated niche when both audiences share the same underlying fear, then adapt the wording to your topic. ([0:04](../../videos/steven-baterina/cSVEmcvkUCI.md) [▶](https://www.youtube.com/watch?v=cSVEmcvkUCI&t=4s))
+- 2026-11-05 · **Steven Baterina** · Take a winning title format from another industry and insert your own niche's keywords, rather than copying a video from your own niche. ([19:37](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=1177s))
+- 2026-11-05 · **Steven Baterina** · When modeling an outlier video, improve the packaging and script, update the information, and add an advantage unique to you. ([8:35](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=515s))
+- 2026-10-23 · **Steven Baterina** · When borrowing an outlier format, add a spin based on an advantage only you have instead of copying it one-to-one. ([2:10](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=130s))
+- 2026-10-23 · **Steven Baterina** · Look for video ideas on small channels with disproportionate views rather than copying what big channels do. ([1:52](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=112s))
+- 2026-10-16 · **Steven Baterina** · Take the highest-interest topics from your own niche and combine them with formats that are outperforming in adjacent niches whose audiences share similar values, beliefs or pain points. ([4:01](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=241s))
+- 2026-10-16 · **Steven Baterina** · Before making a video from an outlier, ask whether you can add your own spin or advantage that makes it better or different, and drop the idea if you cannot. ([2:52](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=172s))
+- 2026-10-11 · **Steven Baterina** · Combine a high-interest topic from your own niche with a proven format from an adjacent niche whose audience thinks similarly. ([37:26](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=2246s))
 
 ## December 2026 update
 

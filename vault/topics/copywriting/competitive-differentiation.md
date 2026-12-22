@@ -12,6 +12,8 @@ Explain meaningful differences and give buyers a clear reason to choose your pro
 
 ## Latest
 
+- 2026-09-03 · **Steven Baterina** · Find an experience, connection or result only you can claim, and make it unmistakable in both the title and thumbnail. ([7:53](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=473s))
+- 2026-09-03 · **Steven Baterina** · Review the thumbnails and titles already ranking for your topic, then package yours for a mindset they are not addressing. ([1:45](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=105s))
 - 2020-07-10 · **Harry Dry (Marketing Examples)** · Build the story around conflict by openly taking a side against the status quo and the incumbents in your market. ([0:52](../../videos/harry-dry/BorUVHSnAyk.md) [▶](https://www.youtube.com/watch?v=BorUVHSnAyk&t=52s))
 
 ## In short

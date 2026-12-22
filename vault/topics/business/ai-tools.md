@@ -16,8 +16,8 @@ Using AI, prompting, agents and software in the business · [Theo Browne](../../
 - 2026-12 · **Theo Browne** · Ask a personal agent with email/business context: "I have 20 minutes—what are the most effective things I could do right now?". ([10:34](../../videos/theo-browne/UJMrCTgJi0I.md) [▶](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=634s))
 - 2026-12 · **Alex Hormozi** · If you use AI all day and aren't making more money, you have a strategy problem: you are doing irrelevant work faster. ([2:05](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=125s))
 - 2026-12 · **Theo Browne** · Before bold work, give agents everything they need to verify it: run the app, click through it, and use realistic data. ([5:39](../../videos/theo-browne/DkNUoPbqdQ4.md) [▶](https://www.youtube.com/watch?v=DkNUoPbqdQ4&t=339s))
+- 2026-10-11 · **Steven Baterina** · Before remaking a popular topic, run competitor transcripts through AI acting as your ideal viewer to find gaps, and read the comments for unanswered questions. ([47:54](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=2874s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · Review every AI-generated line, image and enhancement before using it, and reject anything that misdescribes the offer or suits a product better than a service. ([57:57](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=3477s))
-- 2024-08-22 · **Graydon Ursel (Forever Booked)** · Let an AI assistant text ad leads, explain the offer and answer questions, then alert staff once the lead asks for a time. ([4:25](../../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=265s))
 
 ## In short
 

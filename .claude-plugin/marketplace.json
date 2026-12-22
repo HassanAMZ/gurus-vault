@@ -6,7 +6,7 @@
   "plugins": [
     {
       "name": "gurus",
-      "description": "Ask 37 experts anything, with a link to the exact second of the video. Or put a decision in front of a panel of them.",
+      "description": "Ask 38 experts anything, with a link to the exact second of the video. Or put a decision in front of a panel of them.",
       "source": "./",
       "category": "productivity",
       "homepage": "https://gurus-vault.crisper.io"

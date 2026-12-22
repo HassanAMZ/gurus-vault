@@ -10,6 +10,17 @@ Growing a channel, the algorithm, watch time, engagement and channel setup · [E
 
 # YouTube and audience growth
 
+## Latest
+
+- 2026-11-14 · **Steven Baterina** · Make top-of-funnel videos on broad topics, written for a cold audience that has never heard of you. ([0:06](../../videos/steven-baterina/ZLaJdmajOPE.md) [▶](https://www.youtube.com/watch?v=ZLaJdmajOPE&t=6s))
+- 2026-10-23 · **Steven Baterina** · Build the channel around one ideal customer, and avoid publishing on a new subject to subscribers who came for something unrelated. ([0:25](../../videos/steven-baterina/GH8hIpoALWQ.md) [▶](https://www.youtube.com/watch?v=GH8hIpoALWQ&t=25s))
+- 2026-10-16 · **Steven Baterina** · Take the highest-interest topics from your own niche and combine them with formats that are outperforming in adjacent niches whose audiences share similar values, beliefs or pain points. ([4:01](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=241s))
+- 2026-10-11 · **Steven Baterina** · Give each video a funnel job, aiming for roughly 50% top of funnel for awareness, 30% middle for how-to nurture and 20% bottom for case studies and client interviews, adjusted to the state of the channel. ([7:30](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=450s))
+- 2026-10-03 · **Steven Baterina** · On channels under about 10,000, launch with your most confident packaging instead of relying on A/B tests. Check after 24 to 48 hours and change the thumbnail if click-through is under roughly 6 to 7 percent or views trail your average. ([25:13](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=1513s))
+- 2026-10-03 · **Steven Baterina** · When a niche service term limits reach, swap it for a broader related term, such as e-commerce marketing instead of email marketing, and package for someone who has never heard of you. ([13:32](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=812s))
+- 2026-09-05 · **Steven Baterina** · Commit to one specific topic and publish on it consistently so your channel becomes the default search answer for that niche. ([4:49](../../videos/steven-baterina/r8xsB9VCzAY.md) [▶](https://www.youtube.com/watch?v=r8xsB9VCzAY&t=289s))
+- 2026-09-05 · **Steven Baterina** · Make some broader top-of-funnel videos, but set the outer boundary at your total addressable market rather than all of YouTube. ([4:03](../../videos/steven-baterina/r8xsB9VCzAY.md) [▶](https://www.youtube.com/watch?v=r8xsB9VCzAY&t=243s))
+
 ## December 2026 update
 
 - **Ed Lawrence (Film Booth)** · Teach inner-onion specialist topics but package titles and thumbnails for the outer layer of your niche's 'onion' to unlock a larger addressable audience. ([0:30](../../videos/ed-lawrence/Ot1uO1zH2iQ.md) [▶](https://www.youtube.com/watch?v=Ot1uO1zH2iQ&t=30s))

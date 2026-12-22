@@ -43,6 +43,7 @@ Start with an expert’s card or a topic page. Every line links to the note and 
 | [Josh Braun](cards/josh-braun.md) | Copywriting | B2B first-touch messages: cold emails that start with the reader's problem, no hype, low-pressure asks, live rewrites of sales messages |
 | [Peep Laja (Wynter)](cards/peep-laja.md) | Copywriting | B2B website messaging tested with real target buyers: clarity, relevance, homepage and landing page copy, differentiation, message testing results |
 | [Kyley Cheever (@kyleycheever)](cards/kyley-cheever.md) | Copywriting | B2B cold email teardowns and rewrites: internal-style subject lines, non-intro hooks, 4-sentence phone-screen copy, top-5-reasons sequence distribution (3+1+1), read-aloud anti-AI polish, easy-yes CTAs. Primary sources in kyley-cheever/sources.md. |
+| [Steven Baterina](cards/steven-baterina.md) | Social | YouTube packaging: titles, thumbnails, repackaging, video ideas from outliers |
 
 ## Topics
 

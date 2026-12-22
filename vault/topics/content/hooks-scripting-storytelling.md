@@ -12,11 +12,14 @@ Writing intros, scripts and stories that hold attention · [Ed Lawrence (Film Bo
 
 ## Latest
 
+- 2026-10-11 · **Steven Baterina** · Beat an outlier's hook by raising the stakes, adding your own proof, promising new information, or cutting it to 30 to 60 seconds. ([45:18](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=2718s))
+- 2026-10-03 · **Steven Baterina** · Place open loops between sections by teasing why the next step matters, then close each loop once you reach it. ([36:44](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=2204s))
 - 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Plant an image, question or belief in the opening, then return to it at the end in a transformed way. Remove the ending as a test; if the story still feels complete, the bookend is only decorative. ([13:13](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=793s))
 - 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Pair necessary but dry information with something people want to experience, such as wrapping data in a client story or delivering a process through personality. ([12:06](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=726s))
+- 2025-11-10 · **Steven Baterina** · Use the first line to confirm what the title and thumbnail promised, even if you only paraphrase the title, instead of opening with a greeting. ([1:09](../../videos/steven-baterina/nR7i0QTaEQk.md) [▶](https://www.youtube.com/watch?v=nR7i0QTaEQk&t=69s))
+- 2025-11-10 · **Steven Baterina** · Build every intro from four elements in the first 30 to 45 seconds: confirm the payoff, address objections, establish credibility and set expectations. Do not skip any of them. ([0:47](../../videos/steven-baterina/nR7i0QTaEQk.md) [▶](https://www.youtube.com/watch?v=nR7i0QTaEQk&t=47s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · Do not cap video length by rule; keep going while the ad holds relevant attention, but make sure it can work across feed, Stories and Reels. ([1:16:08](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=4568s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · Check the first frame, sound and words from the viewer's side, and rework any ad that lets them think so what. Teach creators, editors and media buyers the same test. ([51:13](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=3073s))
-- 2024-12-06 · **Barry Hott (Hott Growth)** · Study late-night infomercials for how they catch people who were not shopping, present a relevant problem and hold attention. ([1:10:47](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=4247s))
 
 ## December 2026 update
 

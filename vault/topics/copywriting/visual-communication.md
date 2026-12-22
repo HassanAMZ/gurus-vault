@@ -10,6 +10,7 @@ Use images and visual language to make ideas easier to grasp. · [Harry Dry (Mar
 
 ## Latest
 
+- 2026-09-03 · **Steven Baterina** · Look for thumbnail ideas outside YouTube, such as Instagram reel covers, album covers and magazine layouts, then adapt them to your video. ([3:49](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=229s))
 - 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When learning or teaching a framework, draw it with simple circles, boxes and arrows, then label the parts and rate which are strong or weak. ([4:02](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=242s))
 
 ## In short
