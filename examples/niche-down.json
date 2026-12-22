@@ -1,0 +1,107 @@
+{
+  "question": "Should this marketing agency serve only home-service companies, stay open to everyone, or test home services while keeping everyone?",
+  "facts": [
+    "Marketing agency with 11 clients paying $2,500 a month on average",
+    "Four clients are roofers and plumbers; seven are others: a gym, two shops, a dentist and three software companies",
+    "Home-service clients stay about 14 months, the others about 6",
+    "All leads come from referrals",
+    "If both groups pay the average, home services bring in $10,000 a month and the others $17,500",
+    "Holding 11 clients with home services alone takes about 0.79 new ones a month; holding four takes about 0.29"
+  ],
+  "options": [
+    { "id": "a", "label": "Serve only home-service companies" },
+    { "id": "b", "label": "Stay open to everyone" },
+    { "id": "c", "label": "Test home services with one landing page and ads, keep everyone" }
+  ],
+  "date": "2026-12-22",
+  "seats": [
+    { "slug": "alex-hormozi", "name": "Alex Hormozi", "why": "Offers and scaling; often advises on niching" },
+    { "slug": "ben-heath", "name": "Ben Heath", "why": "Runs a Meta ads agency; can judge the ad test" },
+    { "slug": "leila-hormozi", "name": "Leila Hormozi", "why": "Operations; sees what mixed clients do to delivery" },
+    { "slug": "ed-lawrence", "name": "Ed Lawrence", "why": "Outside field: narrowed his own YouTube audience" },
+    { "slug": "peep-laja", "name": "Peep Laja", "why": "B2B messaging; asks if buyers would notice" }
+  ],
+  "opening": [
+    {
+      "seat": "alex-hormozi",
+      "pick": "a",
+      "sure": 8,
+      "says": "From today, sell only to roofers, plumbers and other home-service companies. Those clients are worth about $35,000 each and the others about $15,000, so your best customer is already on your books. I wouldn't fire the other seven and lose $17,500 a month. I'd stop replacing them, let them run off, and work one lead channel hard for that one customer. Testing still leaves you selling to everyone.",
+      "evidence": [
+        { "video": "KQuyQpFANpA", "t": 91, "point": "Find the past clients who made the most money from your service, then sell only to that type. The advice went to an appointment-setting firm." },
+        { "video": "I64gYLBrics", "t": 249, "point": "A company his group bought stopped selling to the 85% of customers who left fast and aimed at the 15% who paid most and stayed. That gap was far bigger than this one." }
+      ],
+      "flips_if": "The 14-month stay comes from just one of the four home-service clients, or they earn no more gross profit over their stay than the others."
+    },
+    {
+      "seat": "ben-heath",
+      "pick": "c",
+      "sure": 7,
+      "says": "I'd point all the new marketing at roofers and plumbers, because they stay about 14 months against 6. But I wouldn't turn away the others, because they pay $17,500 of your $27,500 a month and you haven't shown you can win a client without a referral. Run one home-service offer, one landing page and one leads campaign, with money you can afford to lose. Judge it on cost per signed client, not on cheap leads or the first two weeks.",
+      "evidence": [
+        { "video": "XLagiyzYYpE", "t": 461, "point": "Pick your niche by which customers stay longest, are worth the most and cause the fewest problems. It is about who to market to, not about dropping paying clients." },
+        { "video": "XLagiyzYYpE", "t": 887, "point": "Use a small budget to prove you can win customers at a profit, then reinvest." }
+      ],
+      "flips_if": "Ads sign at least 3 home-service clients in about 90 days, pay back within 3 months, and the team has to turn home-service work away to serve the others."
+    },
+    {
+      "seat": "leila-hormozi",
+      "pick": "a",
+      "sure": 7,
+      "says": "You make about $330,000 a year, and at that size I want one customer, one offer and one channel. Your roofers and plumbers stay 14 months against 6. I would not fire the other seven: serve them well, let them finish, and give each open spot to a home-service company. The test sounds safe, but it adds a new page and ads while you keep every misfit. Start this week by asking your four home-service clients for introductions.",
+      "evidence": [
+        { "video": "oJsLMjaspG0", "t": 885, "point": "Narrow to one type of customer and one core offer, and turn away misfits even if it costs revenue. She ties this to 5 to 9 employees; this team's size is unknown." },
+        { "video": "aVfCrCpS0wY", "t": 704, "point": "From $0 to $1M, run one product, one type of customer and one channel until it sells consistently." }
+      ],
+      "flips_if": "Home-service clients leave less profit over their stay than the others, or the four can't lead to one new home-service client in 90 days."
+    },
+    {
+      "seat": "ed-lawrence",
+      "pick": "c",
+      "sure": 7,
+      "says": "My heart says narrow. When I niched down, my views fell to about a tenth and my revenue went up, because the right people were watching. But I already had an offer and an audience, and you have four home-service clients and only referrals. Going all in puts $17,500 of your $27,500 a month at risk before a single stranger in that trade has said yes. Keep all 11, put up one page that speaks only to roofers and plumbers, and go narrow if they buy.",
+      "evidence": [
+        { "video": "Inh7AfZ_9cA", "t": 1100, "point": "Try a new direction with a few videos on the channel you have, and keep going only if views or sales follow. Videos are cheaper to test than ads." },
+        { "video": "Inh7AfZ_9cA", "t": 182, "point": "Speaking to one specific person cut his views to about a tenth, and revenue still rose. He sold a programme to an audience he could already reach." }
+      ],
+      "flips_if": "The page and ads sign 3 home-service clients who are not referrals within 90 days, or most referrals already come from the four roofers and plumbers."
+    },
+    {
+      "seat": "peep-laja",
+      "pick": "a",
+      "sure": 6,
+      "says": "I'd make home services the whole business, not one page. A gym, a dentist and a software company can't all look at the same agency and feel it's for them. One landing page on a general agency changes the copy but not the reason to choose you. Your four home-service clients already look like a pilot. Stop signing others, let the seven run out, and ask roofers and plumbers who don't know you why they'd pick you.",
+      "evidence": [
+        { "video": "VfoKbF1FPXE", "t": 1359, "point": "A challenger can use a narrower audience as the reason to choose it, become the clear choice there, then expand." },
+        { "video": "yqH72GQSku4", "t": 463, "point": "Wynter piloted with B2B buyers and got much stronger feedback before it dropped its consumer focus. This partly supports testing first." }
+      ],
+      "flips_if": "The 14-month average comes mostly from one or two clients, or home services can't replace the $17,500 a month as the others leave."
+    }
+  ],
+  "replies": [
+    { "seat": "alex-hormozi", "to": "ed-lawrence", "move": "bend", "pick": "a", "says": "Ed, you're right that nobody outside your referral circle has said yes yet, so I'm less sure, and revenue could dip. But those seven leave in about 6 months whichever option we pick, and standing still already takes about 1.46 new clients a month, against 0.79 with home services only. I'd still turn new outside clients away now, and fix the offer and outreach if signings aren't near 0.8 a month after 90 days." },
+    { "seat": "ed-lawrence", "to": "alex-hormozi", "move": "bend", "pick": "c", "says": "Alex, you're right that the $17,500 runs off gradually, so going narrow is less risky than I made it sound. But turning new ones away now loses about $2,900 of monthly billing each month at first, and nobody has shown they can win a home-service client without a referral. So test first with a hard stop: if 3 non-referred home-service clients sign in 90 days, the door shuts to everyone else." },
+    { "seat": "leila-hormozi", "to": "ben-heath", "move": "bend", "pick": "a", "says": "Ben, you're right that this agency hasn't shown it can win a client without a referral, and my bar of one new client in 90 days was too low. I now want three. I'd still say no to new clients outside home services, but if the owner can't afford the dip, or signs fewer than three by day 90, your version is the right one for now." },
+    { "seat": "ben-heath", "to": "leila-hormozi", "move": "bend", "pick": "c", "says": "Leila, you're right on focus: ask the four for introductions this week, put every ad dollar into one home-service offer, and give home services first call on any open spot. But I wouldn't turn others away yet, because their billing would pay for the ads. Fill leftover spots with others until home-service signings hold near 0.8 a month for about three months, then close the door." },
+    { "seat": "peep-laja", "to": "ben-heath", "move": "switch", "pick": "c", "says": "Ben, you're right: 14 months against 6 shows that roofers and plumbers want the work once they're in, not that strangers will pick this agency. I called those four a pilot, but they only tested the service. Keep taking other referrals for now and aim all new marketing at the trade, but if the test works, the whole business has to follow." }
+  ],
+  "scores": [
+    { "seat": "alex-hormozi", "scores": { "a": 8, "b": 2, "c": 6 } },
+    { "seat": "ben-heath", "scores": { "a": 7, "b": 2, "c": 8 } },
+    { "seat": "leila-hormozi", "scores": { "a": 7, "b": 2, "c": 6 } },
+    { "seat": "ed-lawrence", "scores": { "a": 7, "b": 2, "c": 8 } },
+    { "seat": "peep-laja", "scores": { "a": 6, "b": 2, "c": 7 } }
+  ],
+  "verdict": {
+    "pick": "c",
+    "sure": 6,
+    "why": "Home-service clients stay more than twice as long, so they are the right place to aim. But going all in needs about 2.75 times as many home-service signings as it takes to hold four, and so far every lead has come from a referral.",
+    "case_against": "You already replace the others at about 1.17 clients a month just to stand still, and each brings in about $15,000 against $35,000 for a roofer. A test lets you keep putting off the decision, and nobody needs to be fired to make it now. If you can live with a dip in billing for a few months, going all in today is a sound choice.",
+    "first_steps": [
+      "This week, write down how long each home-service client has stayed, what each pays and what each costs to serve. Then ask all four for an introduction.",
+      "By 5 January, launch one page and one campaign for roofers and plumbers, with a total ad spend you can afford to lose.",
+      "Until 5 April, give home services every open spot first and take other clients only by referral. If 3 or more home-service clients sign, at least one not from a referral, stop taking anyone else."
+    ],
+    "wrong_if": "No new home-service clients have signed by 5 April 2027. With 1 or 2, or 3 that were all referred, run it for another 90 days."
+  }
+}

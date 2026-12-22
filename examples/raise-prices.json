@@ -1,0 +1,141 @@
+{
+  "question": "Should the owner of a $49-a-month scheduling tool for small dental clinics raise the price to $79, add a $19 plan, or stay at $49?",
+  "facts": [
+    "Sells scheduling software to small dental clinics at $49 a month",
+    "212 paying clinics, about $10,388 a month",
+    "31% of free trials become customers",
+    "3.8% of clinics cancel each month, about 8 clinics",
+    "Nobody has ever complained about the price",
+    "Trial sign-ups have been flat for five months",
+    "Two people run it",
+    "Not known: how many trials start each month, or why clinics cancel",
+    "The seats are simulations built from public videos. None of these people took part"
+  ],
+  "options": [
+    { "id": "a", "label": "Raise the price to $79 for everyone" },
+    { "id": "b", "label": "Charge new clinics $79, keep existing clinics at $49 for now" },
+    { "id": "c", "label": "Add a $19 plan" },
+    { "id": "d", "label": "Stay at $49" }
+  ],
+  "date": "2026-12-22",
+  "seats": [
+    { "slug": "alex-hormozi", "name": "Alex Hormozi", "why": "Has raised prices on existing customers" },
+    { "slug": "josh-braun", "name": "Josh Braun", "why": "Outside seat: cold outreach, and what silence from buyers means" },
+    { "slug": "ulrik-lehrskov-schmidt", "name": "Ulrik Lehrskov-Schmidt", "why": "Software pricing and plans" },
+    { "slug": "georgiana-laudi", "name": "Georgiana Laudi", "why": "Software growth through customer research" },
+    { "slug": "ben-murray", "name": "Ben Murray", "why": "Software finance: tests the numbers" }
+  ],
+  "opening": [
+    {
+      "seat": "alex-hormozi",
+      "pick": "b",
+      "sure": 6,
+      "says": "Hormozi's close-rate rule doesn't call for a raise here, but it grades sales calls, and a 31% trial conversion also reflects clinics that never got set up. The case for $79 is the maths: new clinics bring in the same new monthly revenue even if conversion falls to about 19%. He would normally move existing clinics too. But at 3.8% cancelling a month only about 63% stay a year, so he would learn why they leave before shocking 212 accounts.",
+      "evidence": [
+        { "video": "oRMG_HpOAN4", "t": 1406, "point": "Charge new customers the new price right away and hold existing ones at the old price until a set date" },
+        { "video": "2nTkffKVnas", "t": 438, "point": "Software should balance profit against growth, while services should only raise prices" }
+      ],
+      "flips_if": "Conversion at $79 settles below about 19%, or $79 clinics cancel much faster. He would raise everyone if conversion holds and exit interviews show clinics aren't leaving over price or missing value."
+    },
+    {
+      "seat": "josh-braun",
+      "pick": "d",
+      "sure": 5,
+      "says": "Braun would read five flat months as a message problem: too few clinics recognise their own struggle in what they see. No price fixes that. Silence about price proves little when about 8 clinics cancel each month and nobody knows why. He would hold $49 and interview clinics that bought recently. Raising everyone could make settled clinics rethink a tool they only tolerate. He has no notes on pricing, so this is inferred.",
+      "evidence": [
+        { "video": "EFoYb_u_neM", "t": 1180, "point": "Interview four or five customers who bought in the last 35 days and look for recurring purchase stories" },
+        { "video": "OemqcEIEyZI", "t": 367, "point": "Having a problem doesn't make people switch, because switching brings cost, anxiety and risk" }
+      ],
+      "flips_if": "Recent buyers describe a struggle clearly worth more than $79 a month, or enough trials start to test $79 quickly."
+    },
+    {
+      "seat": "ulrik-lehrskov-schmidt",
+      "pick": "b",
+      "sure": 7,
+      "says": "Lehrskov-Schmidt would say the number comes last, after knowing who the clinics are and what outcome they buy. At about $125,000 a year this business is still using revenue to learn, and new clinics are the place to experiment. He would reject the $19 plan: nobody can name the separate job it does, and each clinic that drops down loses $30 a month. He would not run two prices forever.",
+      "evidence": [
+        { "video": "McFoQctTXUQ", "t": 1566, "point": "Adjust prices through ongoing selling, because most software companies lack the data for reliable split tests" },
+        { "video": "enTrSlo50zg", "t": 308, "point": "People who find a price too high speak up, while those who would pay more usually stay silent" }
+      ],
+      "flips_if": "Conversion at $79 falls below about 19%, or interviews show clinics leave because the product doesn't finish the job."
+    },
+    {
+      "seat": "georgiana-laudi",
+      "pick": "d",
+      "sure": 6,
+      "says": "Laudi would call flat trials and 3.8% monthly cancellations symptoms: the owner can't yet say which clinics get lasting value or why others leave. Cutting cancellations to about 2.4% would make a $49 clinic worth as much over its life as a $79 clinic is today. She would interview 10 to 12 happy clinics, then fix the message and early setup, and only then set a price. A $19 plan widens the audience before the best customer is known.",
+      "evidence": [
+        { "video": "Oz27Ui_ClDo", "t": 402, "point": "Revenue stayed flat despite marketing spend. Research then showed a quieter customer group was cheaper to win and stayed longer" },
+        { "video": "Oz27Ui_ClDo", "t": 1715, "point": "Rewriting three website pages lifted trial-to-paid conversion 40% with nothing changed after sign-up" }
+      ],
+      "flips_if": "Interviews show one clear, urgent job and clinics willing to pay well above $49."
+    },
+    {
+      "seat": "ben-murray",
+      "pick": "b",
+      "sure": 7,
+      "says": "Murray would treat $79 as an assumption to test on new clinics before risking the $10,388 a month already coming in. He would track the $49 and $79 clinics separately, because a blended average hides what changed. Waiting has a cost: if 8 clinics join a month, the gain is only about $2,350 a month after a year, against up to $6,360 from raising everyone. He would still wait, because nobody knows why clinics leave. His notes don't cover raising a price, so the pick is inferred.",
+      "evidence": [
+        { "video": "leixcaJqCRM", "t": 682, "point": "Build one recurring-revenue view, then separate customer groups whose economics differ" },
+        { "video": "leixcaJqCRM", "t": 993, "point": "Trace unexpected revenue changes to the customers behind them" }
+      ],
+      "flips_if": "$79 trials convert well above 19%, early cancellations stay near 3.8%, and price is rarely why clinics leave. Then he would raise everyone."
+    }
+  ],
+  "replies": [
+    {
+      "seat": "alex-hormozi",
+      "to": "josh-braun",
+      "move": "bend",
+      "pick": "b",
+      "says": "Braun is right that flat trials are the bigger constraint, and no price fixes them. But interviews don't need a frozen price, and charging only new clinics $79 leaves the settled ones alone. Hormozi would start the interviews now and move existing clinics only if the test passes."
+    },
+    {
+      "seat": "josh-braun",
+      "to": "alex-hormozi",
+      "move": "switch",
+      "pick": "b",
+      "says": "Braun would concede that his worry about settled clinics applies to raising everyone, not to this. He would still press Hormozi on the 19% break-even: at that rate the same trials bring about 39% fewer new clinics while about 8 cancel each month. The outreach message still needs fixing separately."
+    },
+    {
+      "seat": "ulrik-lehrskov-schmidt",
+      "to": "georgiana-laudi",
+      "move": "bend",
+      "pick": "b",
+      "says": "Lehrskov-Schmidt would concede that his own order puts customers and plans before the price, so $79 can't be called the right price yet. He would still run it as a probe on new clinics. Interviews can show which job matters, but not whether a new clinic will pay $79 for it."
+    },
+    {
+      "seat": "ben-murray",
+      "to": "georgiana-laudi",
+      "move": "bend",
+      "pick": "b",
+      "says": "Murray would accept Laudi's sums and agree that cancellations deserve the owners' time first. But the test takes little time, and the two gains multiply: $79 with 2.4% cancelling is about $3,290 a clinic, against about $2,040 at $49. The test reads slowly, needing about 83 trials."
+    },
+    {
+      "seat": "georgiana-laudi",
+      "to": "ben-murray",
+      "move": "switch",
+      "pick": "b",
+      "says": "Laudi would concede that the test and the interviews can run in the same weeks, and that what clinics pay is stronger evidence than what they say. She would add that the $79 clinics must also be judged on whether they get value and stay. The pricing page message should hold still during the test."
+    }
+  ],
+  "scores": [
+    { "seat": "alex-hormozi", "scores": { "a": 5, "b": 8, "c": 2, "d": 5 } },
+    { "seat": "josh-braun", "scores": { "a": 3, "b": 8, "c": 2, "d": 6 } },
+    { "seat": "ulrik-lehrskov-schmidt", "scores": { "a": 3, "b": 7, "c": 2, "d": 6 } },
+    { "seat": "georgiana-laudi", "scores": { "a": 3, "b": 7, "c": 2, "d": 5 } },
+    { "seat": "ben-murray", "scores": { "a": 4, "b": 7, "c": 2, "d": 6 } }
+  ],
+  "verdict": {
+    "pick": "b",
+    "sure": 6,
+    "why": "New clinics bring in the same new monthly revenue at $79 as at $49 even if trial conversion falls from 31% to about 19%, and the $10,388 a month from existing clinics isn't touched. It won't fix flat sign-ups or the 8 or so clinics that cancel each month, so start calling clinics the same week.",
+    "case_against": "Stay at $49 and spend the time on cancellations. About 37% of clinics leave within a year, and fixing that helps all 212 clinics, while the price test only touches new ones, pays slowly and may be unreadable if few trials start.",
+    "first_steps": [
+      "Put $79 on the site for new trials. Clinics already paying or in a trial keep $49, and the rest of the pricing page and outreach stays the same during the test.",
+      "The same week, ask recent cancellations why they left, then ask 10 to 12 happy clinics that joined recently what made them switch.",
+      "Count the first 83 trials that finish at $79 and tag those clinics, so their cancellations can be compared with the $49 group."
+    ],
+    "wrong_if": "Fewer than 16 of the first 83 finished trials at $79 become customers: go back to $49 for new clinics. If 83 trials haven't finished by 30 June 2027, the test is too slow, so work on cancellations instead."
+  }
+}

@@ -16,6 +16,7 @@ const USAGE = `usage:
   node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10]
   node gurus.mjs seats "<question>" [--limit 7]   experts who talk most about a subject
   node gurus.mjs check <file.md>           are the cited video moments in the vault?
+  node gurus.mjs room <panel.json> [--out panel.html]   a page that replays a panel meeting
   node gurus.mjs list                      experts
   node gurus.mjs list topics               topics
   node gurus.mjs list <slug>               one expert's video notes
@@ -204,6 +205,23 @@ function check(file) {
   if (bad) process.exitCode = 1;
 }
 
+// ---------------------------------------------------------------- room
+
+// Puts a panel meeting into skills/panel/room.html. The text comes from a model, so it goes in as
+// JSON data with every character that could end the script block or start a tag escaped.
+function room(file, opts) {
+  if (!file || !fs.existsSync(file)) fail("give the panel.json to replay");
+  let panel;
+  try { panel = JSON.parse(fs.readFileSync(file, "utf8")); } catch (e) { fail(`${show(file)} is not valid JSON: ${e.message}`); }
+  if (!panel || typeof panel.question !== "string" || !Array.isArray(panel.seats) || !Array.isArray(panel.opening)) fail("panel.json needs a question, seats and opening (see skills/panel/panel-shape.md)");
+  const page = fs.readFileSync(path.join(root, "skills", "panel", "room.html"), "utf8");
+  if (page.split("__PANEL_JSON__").length !== 2) fail("skills/panel/room.html has lost its __PANEL_JSON__ marker");
+  const json = JSON.stringify(panel).replace(/[<>&\u2028\u2029]/g, (c) => `\\u${c.charCodeAt(0).toString(16).padStart(4, "0")}`);
+  const out = opts.out || path.join(path.dirname(file), "panel.html");
+  fs.writeFileSync(out, page.replace("__PANEL_JSON__", () => json));
+  console.log(`wrote ${show(out)}: open it in a browser`);
+}
+
 // ---------------------------------------------------------------- list
 
 const count = (dir) => walk(dir).length;
@@ -317,6 +335,7 @@ try {
   else if (cmd === "search") search(rest.join(" "), opts);
   else if (cmd === "seats") seats(rest.join(" "), opts);
   else if (cmd === "check") check(rest[0]);
+  else if (cmd === "room") room(rest[0], opts);
   else if (cmd === "list") list(rest[0]);
   else if (cmd === "add" && rest[0] === "expert") addExpert(rest[1], opts);
   else if (cmd === "add" && rest[0] === "video") addVideo(rest[1], rest[2], opts);

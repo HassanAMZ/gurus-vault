@@ -1,0 +1,136 @@
+{
+  "question": "Should a web design agency owner hire a first salesperson now, keep selling for six more months, or hire someone to run delivery?",
+  "facts": [
+    "Web design agency for law firms, making $42,000 a month",
+    "The owner takes every sales call: about 14 a month, closing 5",
+    "The average project is $8,400",
+    "The owner works 60 hours a week and project delivery is slipping",
+    "There is $55,000 in the bank",
+    "Not known: margin, current team, hours per call, and why projects run late",
+    "The seats are simulations based on AI-written notes from public videos; none of these people took part"
+  ],
+  "options": [
+    { "id": "a", "label": "Hire a first salesperson now" },
+    { "id": "b", "label": "Keep selling for six more months" },
+    { "id": "c", "label": "Hire someone to run delivery" }
+  ],
+  "date": "2026-12-22",
+  "seats": [
+    { "slug": "alex-hormozi", "name": "Alex Hormozi", "why": "Order of first hires" },
+    { "slug": "alex-beck", "name": "Alex Beck", "why": "Builds sales teams" },
+    { "slug": "leila-hormozi", "name": "Leila Hormozi", "why": "Operations and hiring" },
+    { "slug": "michal-malewicz", "name": "Michal Malewicz", "why": "Runs a design agency" },
+    { "slug": "ben-murray", "name": "Ben Murray", "why": "Outsider: software finance chief" }
+  ],
+  "opening": [
+    {
+      "seat": "alex-hormozi",
+      "pick": "c",
+      "sure": 8,
+      "says": "Find the one bottleneck, and it isn't sales: closing 5 of 14 at $8,400 already makes the whole $42,000. Each call is worth about $3,000 in revenue, so the owner is expensive to replace there. A salesperson would push more work into the part that is already failing. Log the week in 15-minute blocks, then hand delivery to a proven doer who owns on-time launches. Waiting six months fixes nothing.",
+      "evidence": [
+        { "video": "KhFlD54nQrY", "t": 736, "point": "Check that a function really is the bottleneck before fixing it; a 40% close rate means sales isn't" },
+        { "video": "7NqsFh5ej0w", "t": 92, "point": "The first salesperson is the third hire, or later if the founder sells well" }
+      ],
+      "flips_if": "The time log shows sales eating most of the 60 hours while the team has spare capacity"
+    },
+    {
+      "seat": "alex-beck",
+      "pick": "c",
+      "sure": 7,
+      "says": "Closing isn't what's broken at 36%. Fourteen calls a month is less than one per working day, which won't keep a good closer busy or paid. At an assumed 10% commission on all $42,000, that closer makes about $4,200 a month and probably leaves. Late projects also weaken the offer they would be selling. Fix delivery first, keep the owner on calls, and record every one.",
+      "evidence": [
+        { "video": "KyY-smRf4og", "t": 702, "point": "Even top reps are held back by thin lead flow of 3 to 5 calls a day" },
+        { "video": "ulhzPNzOx4g", "t": 609, "point": "Strong closers at small startups often end up at $5,000 to $7,000 a month and quit, because a weak offer can't be out-sold" }
+      ],
+      "flips_if": "Delivery turns out to be a quick fix and calls rise to several per working day"
+    },
+    {
+      "seat": "leila-hormozi",
+      "pick": "c",
+      "sure": 8,
+      "says": "The work being sold isn't being delivered on time, so a salesperson adds pressure where the business is already breaking. Fourteen calls is probably a small part of the 60-hour week, so handing them off may not free much time. At about $504,000 a year this needs a hands-on project manager, not a senior operations chief. Give that person a few countable weekly results, such as projects delivered on time.",
+      "evidence": [
+        { "video": "JiV347H7vNQ", "t": 1187, "point": "Under $1M a year, hire an assistant, project manager or operations coordinator who covers day-to-day work, not an operations chief" }
+      ],
+      "flips_if": "Projects slip mainly because the owner is on calls, and the sales process is documented well enough to hand over"
+    },
+    {
+      "seat": "michal-malewicz",
+      "pick": "c",
+      "sure": 7,
+      "says": "In web design, finished work brings the repeat clients and referrals, so late projects damage the next sale too. Hire someone who understands design and can check the build, not someone who only chases dates. Fix the process as well: client forms, one shared timeline, written updates and 50% paid upfront. With $55,000 in the bank, start with a paid trial, not a big salary.",
+      "evidence": [
+        { "video": "gRqHEjATSCE", "t": 549, "point": "The people building a site must understand design, because a handoff alone won't protect the result" },
+        { "video": "3ptDnWxucjk", "t": 460, "point": "Replace recurring progress meetings with emailed bullet lists" }
+      ],
+      "flips_if": "The delays come from late client content or loose scope, which a process fix would solve without a hire"
+    },
+    {
+      "seat": "ben-murray",
+      "pick": "c",
+      "sure": 6,
+      "says": "Sales already fill the business, so delivery is the right place to spend. But nobody knows the margin, and $55,000 is only about 1.3 months of revenue. At an assumed $7,000 a month, the hire would use that up in just under eight months if it brought in no extra cash and the business otherwise broke even. Work out gross profit per project and a monthly cash forecast before signing anyone.",
+      "evidence": [
+        { "video": "leixcaJqCRM", "t": 248, "point": "Refresh the forecast monthly to guide cash runway and staffing; the talk is about software companies" }
+      ],
+      "flips_if": "Gross profit per project can't cover the hire, or the delays come from underpricing"
+    }
+  ],
+  "replies": [
+    {
+      "seat": "leila-hormozi",
+      "to": "ben-murray",
+      "move": "bend",
+      "pick": "c",
+      "says": "Ben, agreed: nobody should sign a salary before knowing the profit per project. But look for people during those two weeks, because delivery is slipping now. If a full-time salary fails the test, that rules out the salary, not the need, so try a contractor paid per project."
+    },
+    {
+      "seat": "alex-hormozi",
+      "to": "michal-malewicz",
+      "move": "bend",
+      "pick": "c",
+      "says": "Michal, right on order: cut and simplify before adding payroll. But your fixes land on an owner already working 60 hours, so cap the cleanup at two weeks and start recruiting at the same time. Give the trial person ownership of on-time launches, or the owner is still running delivery."
+    },
+    {
+      "seat": "michal-malewicz",
+      "to": "leila-hormozi",
+      "move": "bend",
+      "pick": "c",
+      "says": "Leila, one person should own delivery and answer for a few weekly numbers. But a project can launch on time with broken alignment and missing fonts, so also count the builds that pass a design check. Hire someone able to make that check, and begin with a paid trial."
+    },
+    {
+      "seat": "ben-murray",
+      "to": "alex-beck",
+      "move": "bend",
+      "pick": "c",
+      "says": "Alex, commission-only pay removes the fixed cost but moves the risk into revenue. At 10%, a rep must close about 40% of the same 14 calls just to leave the owner the same $42,000. The better use of your idea is on delivery: start with a contractor paid per project."
+    },
+    {
+      "seat": "alex-beck",
+      "to": "alex-hormozi",
+      "move": "bend",
+      "pick": "c",
+      "says": "Alex, you win on order: the leave-sales-early lesson was for a beginner, and 14 calls a month won't feed a good closer. But a call being worth $3,000 doesn't prove only the founder can take it. Bring in a commission-only rep once delivery has held for about 60 days, not after it is overloaded."
+    }
+  ],
+  "scores": [
+    { "seat": "alex-hormozi", "scores": { "a": 2, "b": 4, "c": 8 } },
+    { "seat": "alex-beck", "scores": { "a": 4, "b": 5, "c": 8 } },
+    { "seat": "leila-hormozi", "scores": { "a": 2, "b": 4, "c": 8 } },
+    { "seat": "michal-malewicz", "scores": { "a": 2, "b": 4, "c": 8 } },
+    { "seat": "ben-murray", "scores": { "a": 4, "b": 5, "c": 7 } }
+  ],
+  "verdict": {
+    "pick": "c",
+    "sure": 7,
+    "why": "Your 5 sales at $8,400 already make up the full $42,000, so selling is keeping up and delivery is what's failing. Start with a trial paid per project, not a salary, and keep taking the sales calls yourself.",
+    "case_against": "A commission-only salesperson needs no salary, which looks safer with $55,000 in the bank, and the owner could use the freed hours to fix delivery. It loses because a rep closing an assumed 25% of the same 14 calls would leave about $26,460 a month after 10% commission. If calls really take 20 hours a week or more, this argument gets much stronger.",
+    "first_steps": [
+      "By January 8, log your hours on sales and delivery, work out what you keep from an average project, and write down why each late project is late.",
+      "By January 22, give one or two live projects to a freelance project lead who can check a build, paid per project.",
+      "Keep taking all 14 calls and record them, but offer only start dates the team can meet."
+    ],
+    "wrong_if": "By March 31, 2027, fewer than 4 of your last 5 projects launched on the promised date, even with the trial lead in place. Stop sooner if the bank balance falls below $40,000."
+  }
+}

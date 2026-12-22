@@ -1,0 +1,22 @@
+[
+  { "q": "What is Gurus Vault?",
+    "a": "It is a free plugin for Claude Code, Codex and other coding agents. It holds notes on {{videos}} public videos by {{experts}} marketing, sales, design, search and AI experts. Its {{skills}} skills use those notes on your own page, price, offer or ad. Every point links to the second of the video it came from." },
+  { "q": "Is it really free?",
+    "a": "Yes. The code and skills are under the MIT licence and the notes are under CC BY 4.0. There is no account and no paid plan. It runs inside the agent you already pay for, so asking a question uses your own Claude or Codex plan like any other request." },
+  { "q": "Will it work with my tool?",
+    "a": "It installs as a plugin in Claude Code. In Codex or another coding agent, paste the same line and the agent clones the repo and reads the skills, which are plain Markdown files. Without any agent you can still search it with Node 18, read it on GitHub, or open the folder in Obsidian." },
+  { "q": "Why not just ask ChatGPT or Claude what these experts think?",
+    "a": "A model knows roughly what well-known people say, but it can't tell you where they said it, and it blends everyone into the same safe advice. In the vault each point is tied to a person, a video and a second, so you can check it, and you can see where two experts flatly disagree." },
+  { "q": "Are the experts involved in this?",
+    "a": "No. The people named here have not reviewed or endorsed this project and have no link to it. The notes are summaries of their public videos, with credit and a link to the original. Panel seats are simulations built from those notes. They reason the way the notes say that person reasons, and they never claim to be them." },
+  { "q": "How accurate are the notes?",
+    "a": "AI models wrote them from captions and transcripts, so they can be wrong, and captions can mishear words. That is why every point links to the exact second, so you can check it in a few clicks. Numbers and results are the speakers' own claims, and advice on ads, search and AI ages quickly, so look at the date." },
+  { "q": "What happens when I paste the setup line?",
+    "a": "Your agent adds the plugin, reads how the vault works, and then shows you what it can do, using your business if it can see it. After that you can type <code>/gurus:ask</code>, <code>/gurus:panel</code> or any of the other skills, or just ask in plain words." },
+  { "q": "I'm on my phone. What do I do?",
+    "a": "Use the button under the setup line to send it to yourself, then paste it into Claude Code or Codex when you are back at your computer. Until then, the search box and the panel replay on this page both work on a phone." },
+  { "q": "Can I add someone I follow?",
+    "a": "Yes. Ask your agent to “add @channel to my gurus”. It reads the public captions and writes the notes on your own plan. New videos from the experts already in the vault are added every week." },
+  { "q": "I'm named in the vault and want my notes changed or removed.",
+    "a": "Open an issue on <a href=\"{{repo}}/issues\">the GitHub repo</a> titled “Removal: your name” or “Correction: your name”. You don't have to give a reason." }
+]

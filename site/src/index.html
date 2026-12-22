@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gurus Vault: {{videos}} expert videos, read for you, inside Claude Code</title>
+<meta name="description" content="{{description}}">
+<link rel="canonical" href="{{site}}/">
+<meta name="theme-color" content="#efefec">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="/fonts/Geist-latin.woff2" as="font" type="font/woff2" crossorigin>
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Gurus Vault">
+<meta property="og:url" content="{{site}}/">
+<meta property="og:title" content="{{videos}} expert videos, read for you. Ask them about your business.">
+<meta property="og:description" content="{{description}}">
+<meta property="og:image" content="{{site}}/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Gurus Vault: {{videos}} expert videos, read for you. Ask them about your business.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{videos}} expert videos, read for you. Ask them about your business.">
+<meta name="twitter:description" content="{{description}}">
+<meta name="twitter:image" content="{{site}}/og.jpg">
+<script type="application/ld+json">{{ld}}</script>
+<style>{{css}}</style>
+<style>{{roomCss}}</style>
+</head>
+<body>
+<a class="skip" href="#main">Skip to the page</a>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Gurus Vault, top of page">
+    <svg viewBox="0 0 32 32" aria-hidden="true"><rect width="32" height="32" rx="9" fill="#1f42d0"/><circle cx="16" cy="16" r="8.5" fill="none" stroke="#d4ff3f" stroke-width="3"/><circle cx="16" cy="16" r="2.6" fill="#d4ff3f"/><path d="M16 4.5v4M16 23.5v4M4.5 16h4M23.5 16h4" stroke="#d4ff3f" stroke-width="3" stroke-linecap="round"/></svg>
+    <span>Gurus Vault</span>
+  </a>
+  <nav aria-label="On this page">
+    <a href="#panel">The panel</a>
+    <a href="#search">Search</a>
+    <a href="#experts">Experts</a>
+    <a href="#faq">Questions</a>
+  </nav>
+  <a class="nav-gh" href="{{repo}}">GitHub</a>
+  <button type="button" class="btn btn-blue nav-copy" data-copy>Copy setup line</button>
+</header>
+
+<main id="main">
+<span id="top"></span>
+
+<section class="wrap" aria-labelledby="hero-h">
+  <div class="board tone-page hero">
+    <img class="art art-hero" src="/art/bubbles.webp" alt="" width="320" height="258">
+    <h1 id="hero-h">{{videos}} expert videos, read for you. Ask them about <span class="pill">your business.</span></h1>
+    <p class="lede">Gurus Vault is a free plugin for Claude Code and Codex. It holds notes on public videos by {{experts}} marketing, sales, design, search and AI experts. Ask about your own page, price, offer or ad, and every point links to the exact second it was said.</p>
+
+    <div class="setup">
+      <p class="setup-label" id="setup-label">Paste this one line into Claude Code or Codex:</p>
+      <div class="setup-box">
+        <code aria-labelledby="setup-label">{{setup}}</code>
+        <button type="button" class="btn btn-blue" data-copy>Copy the line</button>
+      </div>
+      <p class="setup-note">Your agent installs it, then shows you what it can do. Free and open source.</p>
+      <div class="actions">
+        <a class="btn btn-ghost" href="{{repo}}">See it on GitHub <span aria-hidden="true">↗</span></a>
+        <button type="button" class="btn btn-ghost" data-send>Send it to my computer</button>
+      </div>
+    </div>
+
+    <dl class="stats">
+      <div class="tile tone-blue"><dt>videos read</dt><dd>{{videos}}</dd></div>
+      <div class="tile tone-ink"><dt>experts</dt><dd>{{experts}}</dd></div>
+      <div class="tile tone-lime"><dt>subjects</dt><dd>{{topics}}</dd></div>
+      <div class="tile tone-soft"><dt>real business cases</dt><dd>{{cases}}</dd></div>
+    </dl>
+  </div>
+</section>
+
+{{videoHtml}}
+
+<section class="wrap" id="panel" aria-labelledby="panel-h">
+  <div class="board tone-soft">
+    <div class="head">
+      <h2 id="panel-h" class="h2">Stuck on a decision? Watch five experts <span class="pill pill-blue">argue it out.</span></h2>
+      <p class="lede">This is <code>/gurus:panel</code>. Five seats each take a side on your decision, answer each other, change their minds and vote. These three meetings are real runs of it. Pick one and start the meeting.</p>
+    </div>
+    <div class="picker" role="radiogroup" aria-label="Which decision to watch">{{pickerHtml}}</div>
+    <div id="room"><noscript><div class="plain">{{transcript}}</div></noscript></div>
+    <p class="after">Yours takes one line: <code>/gurus:panel Should I raise my prices? I close 6 of every 10 calls.</code></p>
+  </div>
+</section>
+
+<section class="wrap" id="search" aria-labelledby="search-h">
+  <div class="board tone-page">
+    <img class="art art-side" src="/art/magnifier.webp" alt="" width="240" height="280" loading="lazy">
+    <div class="head">
+      <h2 id="search-h" class="h2">Search {{lessons}} lessons, and open each one at the <span class="pill">exact second.</span></h2>
+      <p class="lede">This box is a plain word search over the notes, with no AI behind it. In Claude Code your agent reads your site first, then uses these notes to write an answer for your business.</p>
+    </div>
+    <form class="ask" id="ask" role="search">
+      <label class="sr" for="q">Search the vault</label>
+      <input id="q" name="q" type="search" autocomplete="off" enterkeyhint="search" placeholder="raise prices" maxlength="80">
+      <button type="submit" class="btn btn-blue">Search</button>
+    </form>
+    <div class="chips" aria-label="Searches to try">
+      <button type="button" data-q="raise prices">raise prices</button>
+      <button type="button" data-q="subject line">subject line</button>
+      <button type="button" data-q="landing page headline">landing page headline</button>
+      <button type="button" data-q="first sales hire">first sales hire</button>
+      <button type="button" data-q="thumbnail">thumbnail</button>
+    </div>
+    <p class="status" id="status" role="status"></p>
+    <ol class="results" id="results"></ol>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="why-h">
+  <div class="board tone-ink">
+    <div class="head">
+      <h2 id="why-h" class="h2">An AI knows roughly what experts say. The vault knows <span class="pill">where they said it.</span></h2>
+    </div>
+    <div class="trio">
+      <div class="tile tone-raise"><h3>You can check every point</h3><p>Each one names a person, a video and a second. One click and you are watching them say it.</p></div>
+      <div class="tile tone-raise"><h3>You see where they disagree</h3><p>A plain AI answer blends everyone into the same safe advice. Here the split is shown, and the answer picks a side for you.</p></div>
+      <div class="tile tone-lime"><h3>It starts from your business</h3><p>Before it gives advice, your agent reads your page, your price and your numbers. You get an answer about you, with the sources beside it.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="skills-h">
+  <div class="board tone-blue">
+    <div class="head">
+      <h2 id="skills-h" class="h2">{{skills}} skills for work that is already <span class="pill">on your list.</span></h2>
+      <p class="lede">Type one, or just ask in plain words and the right skill picks itself up.</p>
+    </div>
+    <ul class="skills">{{skillsHtml}}</ul>
+  </div>
+</section>
+
+<section class="wrap" id="experts" aria-labelledby="experts-h">
+  <div class="board tone-page">
+    <div class="head">
+      <h2 id="experts-h" class="h2">Whose videos are in it, and <span class="pill pill-blue">how many.</span></h2>
+      <p class="lede">These are notes on public videos, with credit and a link to each original. The number is how many of their videos have notes so far. <strong>The people named here have not reviewed or endorsed this project, and have no link to it.</strong></p>
+    </div>
+    <div class="fields">{{expertsHtml}}<div class="tile tone-soft missing"><h3>Someone missing?</h3><p>Ask your agent to “add @channel to my gurus”. It reads their public videos and writes the notes for you.</p></div></div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="facts-h">
+  <h2 id="facts-h" class="sr">Free, open and kept fresh</h2>
+  <div class="facts">
+    <div class="board tone-lime fact"><img class="art art-fact" src="/art/gift.webp" alt="" width="200" height="233" loading="lazy"><h3>Free, and open source</h3><p>No account and no paid plan. The code is MIT and the notes are CC BY 4.0, so you can read every line before you trust it.</p></div>
+    <div class="board tone-soft fact"><h3>It works in the agent you already use</h3><p>Claude Code, Codex, or any agent that can read Markdown. With no agent at all you can search it with Node or open it in Obsidian.</p></div>
+    <div class="board tone-ink fact"><h3>New videos every week</h3><p>New videos are read and added each week. Turn on auto-update and Claude Code picks them up. Every note is dated, because advice on ads and search gets old fast.</p></div>
+  </div>
+</section>
+
+<section class="wrap" id="faq" aria-labelledby="faq-h">
+  <div class="board tone-page faq">
+    <h2 id="faq-h" class="h2">Questions people ask first</h2>
+    <div class="faq-list">{{faqHtml}}</div>
+  </div>
+</section>
+
+<section class="wrap" aria-labelledby="close-h">
+  <div class="board tone-mesh close">
+    <h2 id="close-h" class="h2">Paste one line. Then ask about <span class="pill">your business.</span></h2>
+    <div class="setup">
+      <div class="setup-box">
+        <code>{{setup}}</code>
+        <button type="button" class="btn btn-lime" data-copy>Copy the line</button>
+      </div>
+      <div class="actions">
+        <a class="btn btn-ghost" href="{{repo}}">See it on GitHub <span aria-hidden="true">↗</span></a>
+        <button type="button" class="btn btn-ghost" data-send>Send it to my computer</button>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer class="wrap footer">
+  <p><strong>Not affiliated or endorsed.</strong> The people named on this page have not reviewed or endorsed Gurus Vault and have no link to it. The notes are AI-written summaries of public videos and can be wrong, so check the original before you rely on a point. Names, titles, videos and ideas belong to their owners.</p>
+  <p class="foot-links">
+    <span>Made by <a href="https://crisper.io">Crisper</a></span>
+    <a href="{{repo}}">GitHub</a>
+    <a href="{{repo}}/blob/main/LICENSE">MIT licence</a>
+    <a href="{{repo}}/blob/main/LICENSE-CONTENT.md">Notes: CC BY 4.0</a>
+    <a href="{{repo}}/issues">Ask for a correction or removal</a>
+  </p>
+</footer>
+
+<p class="toast" id="toast" role="status" aria-live="polite"></p>
+<script id="panels" type="application/json">{{panels}}</script>
+<script>{{roomJs}}</script>
+<script>window.GV = { setup: {{setupJson}}, chunk: {{chunk}}, site: "{{site}}" };</script>
+<script>{{js}}</script>
+</body>
+</html>
