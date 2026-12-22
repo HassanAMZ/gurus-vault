@@ -4,7 +4,7 @@
   { "q": "Is it really free?",
     "a": "Yes. The code and skills are under the MIT licence and the notes are under CC BY 4.0. There is no account and no paid plan. It runs inside the agent you already pay for, so asking a question uses your own Claude or Codex plan like any other request." },
   { "q": "Will it work with my tool?",
-    "a": "It installs as a plugin in Claude Code. In Codex or another coding agent, paste the same line and the agent clones the repo and reads the skills, which are plain Markdown files. Without any agent you can still search it with Node 18, read it on GitHub, or open the folder in Obsidian." },
+    "a": "It installs as a plugin in Claude Code and Codex. In another coding agent, paste the same line and the agent clones the repo and reads the skills, which are plain Markdown files. Without any agent you can still search it with Node 18, read it on GitHub, or open the folder in Obsidian." },
   { "q": "Why not just ask ChatGPT or Claude what these experts think?",
     "a": "A model knows roughly what well-known people say, but it can't tell you where they said it, and it blends everyone into the same safe advice. In the vault each point is tied to a person, a video and a second, so you can check it, and you can see where two experts flatly disagree." },
   { "q": "Are the experts involved in this?",
