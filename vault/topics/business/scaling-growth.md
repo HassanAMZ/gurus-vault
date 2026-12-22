@@ -126,7 +126,7 @@ Breaking plateaus, removing bottlenecks and expanding · [Alex Hormozi](../../ca
 - **Ask whether tactics (tools, copying, button tests) answer a strategic question or just relieve uncertainty.** ([6:43](../../videos/talia-wolf/McaeprRReeM.md) [▶](https://www.youtube.com/watch?v=McaeprRReeM&t=403s))
 - **Put retention and expansion before new acquisition channels.** ([9:18](../../videos/talia-wolf/uxr5clG8roE.md) [▶](https://www.youtube.com/watch?v=uxr5clG8roE&t=558s))
 - **Test sustainability: would growth collapse within a month if campaigns stopped?** Quick wins plateau. ([48:59](../../videos/talia-wolf/QKdvQ7O_sq8.md) [▶](https://www.youtube.com/watch?v=QKdvQ7O_sq8&t=2939s)) ([7:44](../../videos/talia-wolf/QKdvQ7O_sq8.md) [▶](https://www.youtube.com/watch?v=QKdvQ7O_sq8&t=464s))
-- **Start from KPIs and targets, then rank initiatives by impact and resources.** ([12:13](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=733s))
+- **Start from KPIs and targets, then rank initiatives by impact and resources (guest Valentin Radu).** ([12:13](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=733s))
 
 ### Elena Verna
 - **Hire growth talent only after retention is demonstrated.** Allow 6–12 months to assess it. ([55:39](../../videos/elena-verna/UTmFuSZfJ9U.md) [▶](https://www.youtube.com/watch?v=UTmFuSZfJ9U&t=3339s))

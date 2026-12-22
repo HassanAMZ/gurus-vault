@@ -199,8 +199,8 @@ Keeping customers longer, reducing churn and winning back lapsed users · [Alex 
   - Tailor invoice copy to customer tenure.
   - Make the buyer's success visible to their manager.
   - Build relationships beyond the original buyer.
-  - Separate product failures from service failures.
-  - Use segment-specific perks instead of blanket 10% discounts.
+  - Separate product failures from service failures (guest Valentin Radu).
+  - Use segment-specific perks instead of blanket 10% discounts (guest Valentin Radu).
   - Offer a read-only plan at 50–75% off instead of cancellation.
 
   ([10:50](../../videos/talia-wolf/a_orNw0tDt0.md) [▶](https://www.youtube.com/watch?v=a_orNw0tDt0&t=650s)) ([15:27](../../videos/talia-wolf/a_orNw0tDt0.md) [▶](https://www.youtube.com/watch?v=a_orNw0tDt0&t=927s)) ([24:38](../../videos/talia-wolf/a_orNw0tDt0.md) [▶](https://www.youtube.com/watch?v=a_orNw0tDt0&t=1478s)) ([16:22](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=982s)) ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s)) ([32:41](../../videos/talia-wolf/USCgHt_1Xn4.md) [▶](https://www.youtube.com/watch?v=USCgHt_1Xn4&t=1961s))

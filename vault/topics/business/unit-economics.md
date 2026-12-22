@@ -140,8 +140,8 @@ LTV, CAC, margins, AOV and funnel math · [Alex Hormozi](../../cards/alex-hormoz
 - **Audit volume discounts (Nov 2024).** Workload can grow 100× while revenue grows only 10×. ([24:08](../../videos/ulrik-lehrskov-schmidt/enTrSlo50zg.md) [▶](https://www.youtube.com/watch?v=enTrSlo50zg&t=1448s))
 
 ### Talia Wolf (GetUplift)
-- **Budget retention first (Jul 2017).** Work out what you can afford to spend on keeping a customer before brainstorming incentives. ([15:18](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=918s))
-- **Prefer segment-specific perks to blanket 10% discounts (Jul 2017).** ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
+- **Budget retention first (Jul 2017, guest Valentin Radu).** Work out what you can afford to spend on keeping a customer before brainstorming incentives. ([15:18](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=918s))
+- **Prefer segment-specific perks to blanket 10% discounts (Jul 2017, guest Valentin Radu).** ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
 
 ### Vitaly Friedman (Smashing Magazine)
 - **Argue ROI through costs and risk avoided (Sep 2024).** Make the case through reduced costs and avoided risk, not revenue alone. ([9:13](../../videos/vitaly-friedman/uvqdSShM8eQ.md) [▶](https://www.youtube.com/watch?v=uvqdSShM8eQ&t=553s))

@@ -140,7 +140,7 @@ Setting prices, tiers, trials, discounts, anchoring and payment terms · [Alex H
   - Use a staged selector: user category first, then usage level.
   - Give tiers names buyers recognize themselves in.
   - Explain the value of annual vs monthly. ([24:03](../../videos/talia-wolf/szUTH3fELjY.md) [▶](https://www.youtube.com/watch?v=szUTH3fELjY&t=1443s)) ([29:17](../../videos/talia-wolf/szUTH3fELjY.md) [▶](https://www.youtube.com/watch?v=szUTH3fELjY&t=1757s)) ([25:05](../../videos/talia-wolf/szUTH3fELjY.md) [▶](https://www.youtube.com/watch?v=szUTH3fELjY&t=1505s))
-- **Don't lead with discounts or trials for traffic that isn't ready (2017, guest Joanna Wiebe).** For existing customers, offer segment-specific perks instead of blanket 10% codes. ([23:36](../../videos/talia-wolf/f337Kp1tKTE.md) [▶](https://www.youtube.com/watch?v=f337Kp1tKTE&t=1416s)) ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
+- **Don't lead with discounts or trials for traffic that isn't ready (2017, guest Joanna Wiebe).** For existing customers, offer segment-specific perks instead of blanket 10% codes (guest Valentin Radu). ([23:36](../../videos/talia-wolf/f337Kp1tKTE.md) [▶](https://www.youtube.com/watch?v=f337Kp1tKTE&t=1416s)) ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
 
 ### Michal Malewicz
 - **Show the free route (2026-09/03):**
@@ -277,7 +277,7 @@ Setting prices, tiers, trials, discounts, anchoring and payment terms · [Alex H
 - **Discount size:**
   - Hormozi: 50%+ or nothing. ([2:33:01](../../videos/alex-hormozi/NcpyWPT90RE.md) [▶](https://www.youtube.com/watch?v=NcpyWPT90RE&t=9181s))
   - Ed Lawrence: 20%+ works for Black Friday. ([3:03:24](../../videos/ed-lawrence/L95oDKoWr44.md) [▶](https://www.youtube.com/watch?v=L95oDKoWr44&t=11004s))
-  - Talia: prefer targeted perks over blanket codes. ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
+  - Valentin Radu, a guest of Talia Wolf: prefer targeted perks over blanket codes. ([19:54](../../videos/talia-wolf/61Yi1lxShR0.md) [▶](https://www.youtube.com/watch?v=61Yi1lxShR0&t=1194s))
 - **Cheap entry vs price as a filter:**
   - Josh Steinberg found higher advertised prices didn't bring better leads and favors $49–199 intro offers. ([7:12](../../videos/josh-steinberg/tuimzQS5fyM.md) [▶](https://www.youtube.com/watch?v=tuimzQS5fyM&t=432s)) ([14:50](../../videos/josh-steinberg/tuimzQS5fyM.md) [▶](https://www.youtube.com/watch?v=tuimzQS5fyM&t=890s))
   - Hormozi and Ed Lawrence use high prices to filter out weak buyers. ([33:50](../../videos/alex-hormozi/4GjwtnA76ig.md) [▶](https://www.youtube.com/watch?v=4GjwtnA76ig&t=2030s)) ([7:08](../../videos/ed-lawrence/dxgZgINbFLQ.md) [▶](https://www.youtube.com/watch?v=dxgZgINbFLQ&t=428s))
