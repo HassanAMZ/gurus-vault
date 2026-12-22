@@ -4,7 +4,15 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { lookback, validate, latest, quoteError } from "./update.mjs";
+import { confirmsSpeaker, lookback, validate, latest, quoteError } from "./update.mjs";
+
+test("shared feeds need a named speaker in an actual caption fragment", () => {
+  const lines = [{ text: "I am" }, { text: "Gia Laudi, welcome back." }];
+  assert.equal(confirmsSpeaker(["Gia"], "I am Gia Laudi", lines), true);
+  assert.equal(confirmsSpeaker(["Gia"], "Gia", lines), false);
+  assert.equal(confirmsSpeaker(["Gia"], "Gia here today", lines), false);
+  assert.equal(confirmsSpeaker(["Gia"], "I am Giant", [{ text: "I am Giant" }]), false);
+});
 
 test("weekly retry window spans month and year boundaries", () => {
   assert.equal(lookback("20270105"), "20261222");
