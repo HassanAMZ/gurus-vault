@@ -8,7 +8,7 @@ argument-hint: "<your site, page, or question>"
 
 Get the user's business found and recommended when their buyers look, and tie it to leads or sales.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages are in `topics/search/`: `plan-for-ai-search`, `make-your-site-crawlable-and-indexable`, `write-content-ai-can-extract`, `build-authority-with-digital-pr`, `track-ai-search-visibility`, `avoid-search-spam-tactics`. The experts are `kevin-indig` (studies), `lily-ray` (quality and spam risk), `mike-king` and `glenn-gabe` (technical), `aleyda-solis` (planning for small teams). This field changes monthly. Prefer recent notes, and check Google's own documents when a claim would change what the user builds.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:plan-for-ai-search topic:make-your-site-crawlable-and-indexable topic:write-content-ai-can-extract topic:build-authority-with-digital-pr topic:track-ai-search-visibility topic:avoid-search-spam-tactics --links compact`. The experts are `kevin-indig` (studies), `lily-ray` (quality and spam risk), `mike-king` and `glenn-gabe` (technical), `aleyda-solis` (planning for small teams). This field changes monthly. Prefer recent notes (`topic <slug> --latest` adds the newest), and check Google's own documents when a claim would change what the user builds.
 
 1. **Can machines read it?** Fetch the page without JavaScript. Is the main text there, allowed in robots.txt, indexed, and quick? Fix this before any content work.
 2. **What do buyers ask?** List the real questions, from the first symptom to "X vs Y". Ask them in Google and in AI tools, and note who is named and which pages are cited.

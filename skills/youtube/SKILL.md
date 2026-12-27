@@ -8,7 +8,7 @@ argument-hint: "<your channel, idea, or draft>"
 
 Make videos the right people click, watch and act on. For a business, a small audience of buyers beats a large one of passers-by.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/content/titles-thumbnails`, `hooks-scripting-storytelling`, `content-ideas`, `youtube-growth`, `short-form-social`. The experts are `ed-lawrence` (long video and packaging), `caleb-ralston` (personal brand) and `ava` (short video).
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:titles-thumbnails topic:hooks-scripting-storytelling topic:content-ideas topic:youtube-growth topic:short-form-social --links compact`. The experts are `ed-lawrence` (long video and packaging), `caleb-ralston` (personal brand) and `ava` (short video).
 
 1. **Look at the channel.** Which videos did far better than usual, and what do they share? Look at three channels with the same viewer too.
 2. **Settle the idea before the script:** who it's for, what they want, and why they'd click today. Write the title and describe the thumbnail first. If those aren't strong, change the idea.

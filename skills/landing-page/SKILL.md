@@ -8,7 +8,7 @@ argument-hint: "<link, file, or what the page is for>"
 
 Make a stranger understand what this is, believe it, and take one step.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/copywriting/landing-and-sales-pages`, `headlines-and-hooks`, `specific-credible-claims`, `website-and-homepage-copy`, `topics/design/landing-pages-and-homepages`, `conversion-psychology`, `buttons-and-calls-to-action`. The experts here are `peep-laja` and `joanna-wiebe` (message), `harry-dry` (lines), `talia-wolf` (emotion), `michal-malewicz` and `refactoring-ui` (layout).
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:landing-and-sales-pages topic:headlines-and-hooks topic:specific-credible-claims topic:website-and-homepage-copy topic:landing-pages-and-homepages topic:conversion-psychology topic:buttons-and-calls-to-action --links compact`. The experts here are `peep-laja` and `joanna-wiebe` (message), `harry-dry` (lines), `talia-wolf` (emotion), `michal-malewicz` and `refactoring-ui` (layout).
 
 **Reviewing a page**
 

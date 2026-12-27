@@ -8,7 +8,7 @@ argument-hint: "<what you sell, or a link>"
 
 Make something the right buyer would feel silly turning down, that the user can still deliver at a profit.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/marketing-and-sales/offers`, `objections-persuasion`, `upsells-ascension`, `positioning-niche`, and the "Value Equation" and "Grand Slam Offer" entries in `vault/frameworks.md`.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:offers topic:objections-persuasion topic:upsells-ascension topic:positioning-niche "fw:Value Equation" "fw:Grand Slam Offer" --links compact`.
 
 1. **Read what exists.** Their page, pitch, price, reviews, lost deals. If customers' own words are anywhere, use them.
 2. **Name the buyer and the result.** One buyer with a painful, expensive problem. The result in their words, with a number or a date if it can be kept.

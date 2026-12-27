@@ -20,7 +20,7 @@ Use the experts the user named. Otherwise run `seats "<question>"` and choose fi
 
 ## 3. Let them argue
 
-Give each seat its own subagent, all started together, so they can't copy each other. Without subagents, write each seat separately and finish one before starting the next. Give every seat the question, the facts, its card and the search command, and ask for:
+Give each seat its own subagent, all started together, so they can't copy each other. Without subagents, write each seat separately and finish one before starting the next. Give every seat the question, the facts, its card (`card <slug> --brief`) and the search command, and ask for:
 
 - the option they pick and how sure they are (1 to 10);
 - the argument in three to five sentences, the way that expert reasons, from their card and notes;

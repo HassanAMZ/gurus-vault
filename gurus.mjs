@@ -18,11 +18,16 @@ const USAGE = `usage:
   node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10] [--no-index]
   node gurus.mjs search -q "<words>" -q "<more words>" [--expert <slug>] [--type ...] [--limit 10] [--no-index]
   node gurus.mjs seats "<question>" [--limit 7] [--no-index]   experts who talk most about a subject
+  node gurus.mjs topic <slug> [--guru <slug> | --section <name> | --full] [--latest]   one subject, short version first
+  node gurus.mjs card <slug> [--brief | --section <name>]   one expert
+  node gurus.mjs framework "<name>" [--all]   one named framework
+  node gurus.mjs read <spec>...            several at once: topic:<slug>[#full|#latest|@<guru>] card:<slug>[#brief] "fw:<name>"
+      topic, card and read take --links watch (default), compact (shortest) or full (as in the file)
   node gurus.mjs check <file.md> [--no-index]   are the cited video moments in the vault?
   node gurus.mjs room <panel.json> [--out panel.html]   a page that replays a panel meeting
   node gurus.mjs list [--no-index]         experts
-  node gurus.mjs list topics [--no-index]  topics
-  node gurus.mjs list <slug> [--no-index]  one expert's video notes
+  node gurus.mjs list topics [--paths] [--no-index]  topics
+  node gurus.mjs list <slug> [--limit N] [--no-index]  one expert's video notes
   node gurus.mjs add expert <slug> --name "Full Name" [--role "What they teach"] [--team business] [--channel @handle]
   node gurus.mjs add video <slug> <url> --title "Video title" [--date YYYY-MM-DD]`;
 
@@ -58,10 +63,36 @@ function* notes({ type, expert } = {}) {
     yield { rel: "frameworks.md", type: "framework", expert: null };
 }
 
+const FLAGS = new Set(["all", "brief", "full", "latest", "paths", "no-index"]);
+const OPTIONS = {
+  search: ["no-index", "expert", "type", "limit"],
+  seats: ["no-index", "limit"],
+  check: ["no-index"],
+  room: ["no-index", "out"],
+  topic: ["guru", "section", "full", "latest", "links"],
+  card: ["brief", "section", "links"],
+  framework: ["all"],
+  read: ["latest", "links"],
+  list: ["no-index"],
+  "list topics": ["no-index", "paths"],
+  "list <slug>": ["no-index", "limit"],
+  "add expert": ["name", "role", "team", "channel"],
+  "add video": ["title", "date"],
+};
+const KNOWN = new Set(Object.values(OPTIONS).flat());
+
+// An option a command doesn't take is an error. Ignoring it would hide a typo or eat the next word.
+function checkOptions([cmd, what], opts) {
+  const name = cmd === "add" ? `add ${what}` : cmd !== "list" || !what || what === "experts" ? cmd : what === "topics" ? "list topics" : "list <slug>";
+  const takes = Object.hasOwn(OPTIONS, name) ? OPTIONS[name] : null;
+  for (const key of Object.keys(opts)) {
+    if (takes && !takes.includes(key)) fail(`${name} doesn't take --${key}${takes.length ? ` (it takes ${takes.map((o) => `--${o}`).join(", ")})` : ""}`);
+  }
+}
+
 function parseArgs(argv) {
   const pos = [], opts = {}, queries = [];
   for (let i = 0; i < argv.length; i++) {
-    if (argv[i] === "--no-index") { opts.noIndex = true; continue; }
     if (pos[0] === "search" && (/^-q=|^--query=/.test(argv[i]))) fail(`use -q "<words>", not ${argv[i]}`);
     if (pos[0] === "search" && (argv[i] === "-q" || argv[i] === "--query")) {
       if (!argv[i + 1] || /^(--|-q(?:=|$))/.test(argv[i + 1])) fail(`${argv[i]} needs a value`);
@@ -70,6 +101,9 @@ function parseArgs(argv) {
     }
     if (!argv[i].startsWith("--")) { pos.push(argv[i]); continue; }
     const key = argv[i].slice(2);
+    if (key.includes("=")) fail(`write --${key.replace("=", " ")}, with a space instead of "="`);
+    if (!KNOWN.has(key)) fail(`unknown option --${key}`);
+    if (FLAGS.has(key)) { opts[key] = true; continue; }
     if (argv[i + 1] === undefined || argv[i + 1].startsWith("--")) fail(`--${key} needs a value`);
     opts[key] = argv[++i];
   }
@@ -309,6 +343,192 @@ function room(file, opts) {
   console.log(`wrote ${show(out)}: open it in a browser`);
 }
 
+// ---------------------------------------------------------------- topic, card, framework, read
+
+// These print the part of a page an agent needs. The files stay whole for people to read.
+
+const LINKS = ["watch", "compact", "full"];
+const LEGEND = "Links: [slug:ID@S], or [ID@S] on a card, = https://www.youtube.com/watch?v=ID&t=Ss. With no @S, leave off &t=Ss. Write the full link in an answer.";
+// ([case](…), [12:40](../../videos/<slug>/<ID>.md) [▶](https://www.youtube.com/watch?v=<ID>&t=760s))
+const CITE = /\((\[case\]\([^)]*\), )?\[([\d:]+)\]\((?:\.\.\/)+videos\/([\w-]+)\/([\w-]+)\.md\) \[▶\]\((https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})(?:&t=(\d+)s)?)\)\)/g;
+
+// Says each video once instead of twice. The speaker's slug stays, except on their own card, and so does the link to a case.
+function shorten(text, links, owner) {
+  if (links === "full") return text;
+  return text.replace(CITE, (whole, caseLink = "", time, slug, note, url, id, t) => {
+    if (note !== id) return whole;
+    const who = slug === owner ? "" : slug;
+    if (links === "compact") return `${caseLink.replace(", ", " ")}[${who && `${who}:`}${id}${t ? `@${t}` : ""}]`;
+    return `(${caseLink}[${who && `${who}, `}${time}](${url}))`;
+  });
+}
+
+// A Windows checkout may have CRLF line ends.
+const unix = (text) => text.replace(/\r\n?/g, "\n");
+const slugify = (s) => String(s).toLowerCase().replace(/[^a-z0-9]+/g, "-").replace(/^-|-$/g, "");
+const isUpdate = (section) => /^(latest|\w+ \d{4} update)$/i.test(section.name);
+
+function splitPage(text) {
+  const [head, ...rest] = text.replace(/^---\n[\s\S]*?\n---\n/, "").split(/^(?=## )/m);
+  return {
+    // Some pages repeat their title under the intro line.
+    head: head.trim().split("\n").filter((l, i) => !i || !l.startsWith("# ")).join("\n").replace(/\n{3,}/g, "\n\n").trim(),
+    sections: rest.map((t) => ({ name: t.split("\n", 1)[0].slice(3).trim(), text: t.trim() })),
+  };
+}
+
+function pickSection(sections, name, where) {
+  const want = String(name).toLowerCase();
+  const exact = sections.filter((s) => s.name.toLowerCase() === want);
+  const found = exact.length ? exact : sections.filter((s) => s.name.toLowerCase().includes(want));
+  return found.length ? found : fail(`no "${name}" section in ${where}; it has ${sections.map((s) => s.name).join(", ")}`);
+}
+
+const topicFile = (id) => at("topics", `${id}.md`);
+const topicFiles = () => [...walk("topics", "topic")].map(({ rel }) => path.relative("topics", rel).split(path.sep).join("/").replace(/\.md$/, ""));
+// topics.json saves opening or walking the pages, but the pages decide what exists.
+const topicIndex = () => (fs.existsSync(at("topics.json")) ? JSON.parse(fs.readFileSync(at("topics.json"), "utf8")).topics : []);
+
+// Takes pricing, marketing-and-sales/pricing, or a path to the page.
+function findTopic(ref) {
+  const want = String(ref || "").replace(/^.*topics\//, "").replace(/\.md$/, "").toLowerCase();
+  if (!want) fail("give a topic (see: node gurus.mjs list topics)");
+  const fits = (id) => id === want || (!want.includes("/") && id.split("/")[1] === want);
+  let id = topicIndex().map((t) => `${t.folder}/${t.slug}`).find((i) => fits(i) && fs.existsSync(topicFile(i)));
+  const known = id ? [] : topicFiles();
+  id ||= known.find(fits);
+  if (id) return { slug: id.split("/")[1], file: topicFile(id) };
+  const inside = known.filter((k) => k.startsWith(`${want}/`));
+  if (inside.length) fail(`"${ref}" is a folder; its topics are ${inside.map((k) => k.split("/")[1]).join(", ")}`);
+  const words = want.split("/").pop().split(/[^a-z0-9]+/).filter((w) => w.length > 2);
+  const near = known.filter((k) => words.some((w) => k.split("/")[1].includes(stem(w)))).slice(0, 5);
+  fail(`no topic "${ref}"${near.length ? `; close: ${near.join(", ")}` : ""} (see: node gurus.mjs list topics)`);
+}
+
+// One expert's part of a topic: their own heading, or their lines under a shared one such as "Other voices".
+// Null when the page has nothing from them.
+function guruPart(sections, { slug, name }) {
+  const people = name.replace(/ \(.*/, "").split(" and ").map((n) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(n)}(?![\\p{L}\\p{N}])`, "u"));
+  const views = (sections.find((s) => s.name === "By guru")?.text || "").split(/^(?=### )/m).slice(1).map((v) => v.trim());
+  const own = views.filter((v) => people.some((p) => p.test(v.split("\n", 1)[0])));
+  if (own.length) return own.join("\n\n");
+  const lines = [];
+  let parent = "";
+  for (const l of sections.flatMap((s) => s.text.split("\n"))) {
+    if (l.startsWith("- ")) parent = l;
+    if (!l.includes(`videos/${slug}/`)) continue;
+    // An indented line makes no sense without the point it sits under.
+    if (/^\s/.test(l) && parent && !lines.includes(parent)) lines.push(parent);
+    lines.push(l);
+  }
+  return lines.length ? `### ${name}\n${lines.join("\n")}` : null;
+}
+
+function topicPage(ref, opts, links) {
+  const { slug, file } = findTopic(ref);
+  const raw = fs.readFileSync(file, "utf8");
+  if (opts.full && !opts.guru && !opts.section) return shorten(raw.trimEnd(), links);
+  const text = unix(raw);
+  const { head, sections } = splitPage(text);
+  const title = head.split("\n", 1)[0];
+  if (opts.guru) {
+    const expert = loadExperts().find((e) => e.slug === slugify(opts.guru)) || fail(`unknown expert "${opts.guru}" (see: node gurus.mjs list)`);
+    // With --latest the updates get their own heading below, so they don't belong in the first part too.
+    const part = guruPart(opts.latest ? sections.filter((s) => !isUpdate(s)) : sections, expert);
+    const lines = opts.latest ? sections.filter(isUpdate).flatMap((s) => s.text.split("\n")).filter((l) => l.includes(`videos/${expert.slug}/`)) : [];
+    const news = lines.length && `### Latest from ${expert.name}\n${lines.join("\n")}`;
+    if (!part && !news) fail(`${slug} has nothing from ${expert.slug}`);
+    return shorten([title, part, news].filter(Boolean).join("\n\n"), links);
+  }
+  if (opts.section) {
+    const found = pickSection(sections, opts.section, slug);
+    return shorten([title, ...sections.filter((s) => found.includes(s) || (opts.latest && isUpdate(s))).map((s) => s.text)].join("\n\n"), links);
+  }
+  const { gurus = "", built } = frontmatter(text).fields;
+  // The file's own list has people the page never cites and misses some it does. Name everyone --guru can show.
+  const all = new Map(loadExperts().map((e) => [e.slug, e]));
+  const cited = new Set([...text.matchAll(/\/videos\/([\w-]+)\//g)].map((m) => m[1]));
+  const experts = [...new Set([...gurus.replace(/^\[|\]$/g, "").split(", "), ...cited])]
+    .filter((g) => all.has(g) && (cited.has(g) || guruPart(sections, all.get(g))));
+  // The intro line links every expert's card. Their slugs say the same in a fifth of the space.
+  const intro = head.replace(/ · \[(?:\\.|[^\]\\])*\]\(\.\.\/\.\.\/cards\/[\w-]+\.md\)/g, "");
+  const from = [built && `Built ${built}`, experts.length && `${experts.length} expert${experts.length === 1 ? "" : "s"}: ${experts.join(", ")}`].filter(Boolean).join(" · ");
+  const shown = sections.filter((s) => /^(in short|where they disagree)$/i.test(s.name) || (opts.latest && isUpdate(s)));
+  const left = sections.filter((s) => !shown.includes(s));
+  const ways = [
+    left.some((s) => s.name === "By guru") && "--guru <slug>",
+    left.some((s) => s.name === "Cases") && "--section cases",
+    left.some(isUpdate) && "--latest",
+    "--full",
+  ].filter(Boolean);
+  const more = left.length && `Not shown: ${left.map((s) => s.name).join(", ")}. Get them with: topic ${slug} ${ways.join(" | ")}`;
+  return shorten([intro, from, ...shown.map((s) => s.text), more].filter(Boolean).join("\n\n"), links);
+}
+
+const BRIEF = /^(who they are|how they decide|how they talk|they would never say|latest)$/i;
+
+function cardPage(ref, opts, links) {
+  const slug = slugify(String(ref || "").replace(/^.*cards\//, "").replace(/\.md$/, ""));
+  if (!slug || !fs.existsSync(at("cards", `${slug}.md`))) fail(`no card for "${ref || ""}" (see: node gurus.mjs list)`);
+  const raw = fs.readFileSync(at("cards", `${slug}.md`), "utf8");
+  if (!opts.brief && !opts.section) return shorten(raw.trimEnd(), links, slug);
+  const { head, sections } = splitPage(unix(raw));
+  if (opts.section) return shorten([head.split("\n", 1)[0], ...pickSection(sections, opts.section, `the ${slug} card`).map((s) => s.text)].join("\n\n"), links, slug);
+  const shown = sections.filter((s) => BRIEF.test(s.name));
+  const left = sections.filter((s) => !shown.includes(s));
+  const more = left.length && `Not shown: ${left.map((s) => s.name).join(", ")}. Get them with: card ${slug} [--section <name>]`;
+  return shorten([head.replace(/ · \[all gurus\]\([^)]*\)/i, ""), ...shown.map((s) => s.text), more].filter(Boolean).join("\n\n"), links, slug);
+}
+
+// The exact name wins. Otherwise names that contain the words, most cited first as in the file.
+function framework(name, opts) {
+  const want = String(name || "").trim().toLowerCase();
+  if (!want) fail('give a name, e.g. framework "Value Equation"');
+  const file = at("frameworks.md");
+  const entries = !fs.existsSync(file) ? [] : unix(fs.readFileSync(file, "utf8")).split(/^<a id="framework-\d+"><\/a>\n/m).slice(1)
+    .map((e) => ({ name: e.split("\n", 1)[0].replace(/^#+ /, "").trim(), text: e.trim() }));
+  const exact = entries.filter((e) => e.name.toLowerCase() === want);
+  if (exact.length && !opts.all) return exact[0].text;
+  const words = want.split(/\s+/);
+  let found = entries.filter((e) => e.name.toLowerCase().includes(want));
+  if (!found.length) found = entries.filter((e) => words.every((w) => e.name.toLowerCase().includes(w)));
+  if (!found.length) fail(`no matching framework "${name}"; try: search "${name}"`);
+  if (opts.all) return [...exact, ...found.filter((e) => !exact.includes(e))].map((e) => e.text).join("\n\n");
+  const others = found.slice(1);
+  if (!others.length) return found[0].text;
+  return `${found[0].text}\n\n${others.length} more match (--all prints them): ${others.slice(0, 8).map((e) => e.name).join("; ")}${others.length > 8 ? "; …" : ""}`;
+}
+
+const linkStyle = (opts) => (opts.links === undefined ? "watch" : LINKS.includes(opts.links) ? opts.links : fail("--links is watch, compact or full"));
+const withLegend = (text, links) => (links === "compact" && /\[(?:[\w-]+:)?[\w-]{11}(?:@\d+)?\](?!\()/.test(text) ? `${LEGEND}\n\n${text}` : text);
+
+function readSpec(spec, opts, links) {
+  const [, kind, rest] = /^(topic|card|fw|framework):(.+)$/s.exec(spec) || fail('use topic:<slug>, card:<slug> or "fw:<name>"');
+  if (kind === "fw" || kind === "framework") return framework(rest, opts);
+  const [, ref, mark, extra] = /^([^#@]+)(?:([#@])(.+))?$/.exec(rest) || fail(`can't read "${spec}"`);
+  if (kind === "topic") {
+    if (mark === "@") return topicPage(ref, { guru: extra, latest: opts.latest }, links);
+    if (mark && !["full", "latest"].includes(extra)) fail(`"#${extra}" is not #full or #latest`);
+    return topicPage(ref, { full: extra === "full", latest: opts.latest || extra === "latest" }, links);
+  }
+  if (mark && (mark === "@" || extra !== "brief")) fail(`"${mark}${extra}" is not #brief`);
+  return cardPage(ref, { brief: extra === "brief" }, links);
+}
+
+// One bad name doesn't lose the rest: it is reported in its place and the command exits 1.
+function readMany(specs, opts) {
+  if (!specs.length) fail('give one or more of topic:<slug>, card:<slug>, "fw:<name>"');
+  const links = linkStyle(opts);
+  const bad = [];
+  const parts = specs.map((spec) => {
+    try { return `=== ${spec} ===\n\n${readSpec(spec, opts, links)}`; }
+    catch (e) { bad.push(`${spec}: ${e.message}`); return `=== ${spec} ===\n\nNOT FOUND: ${e.message}`; }
+  });
+  console.log(withLegend(parts.join("\n\n"), links));
+  for (const b of bad) console.error(`gurus: ${b}`);
+  if (bad.length) process.exitCode = 1;
+}
+
 // ---------------------------------------------------------------- list
 
 function readStart(rel, size, complete) {
@@ -325,7 +545,14 @@ function readStart(rel, size, complete) {
 
 const topicTitle = text => /^# (.*)$/m.exec(text)?.[1] || "";
 const videoOrder = (a, b) => newest(String(a.date), String(b.date));
-function list(what, index) {
+// Titles come from topics.json. Only a page that isn't in it yet has to be opened.
+function topicList() {
+  const titles = new Map(topicIndex().map((t) => [`${t.folder}/${t.slug}`, t.title]));
+  const heading = (id) => /^# (.*)$/m.exec(fs.readFileSync(topicFile(id), "utf8"))?.[1] || "";
+  return topicFiles().map((id) => ({ id, title: titles.get(id) ?? heading(id) })).sort((a, b) => (topicFile(a.id) < topicFile(b.id) ? -1 : 1));
+}
+
+function list(what, opts, index) {
   const experts = loadExperts(), out = [];
   if (!what || what === "experts") {
     const counts = index?.json("counts");
@@ -335,16 +562,19 @@ function list(what, index) {
     }
     out.push(`\n${experts.length} experts`);
   } else if (what === "topics") {
-    const topics = index?.json("topics") ?? [...walk("topics", "topic")].map(n => n.rel).sort()
-      .map(rel => [rel, topicTitle(readStart(rel, 1024, /^# .*\n/m))]);
-    for (const [rel, title] of topics) out.push(`${path.basename(rel, ".md").padEnd(52)} ${title}`);
+    const topics = index ? index.json("topics").map(([rel, title]) => ({
+      id: path.relative("topics", rel).split(path.sep).join("/").replace(/\.md$/, ""), title,
+    })) : topicList();
+    for (const { id, title } of topics) out.push(`${(opts.paths ? id : id.split("/").pop()).padEnd(52)} ${title}`);
     out.push(`\n${topics.length} topics`);
   } else {
     if (!experts.some((e) => e.slug === what)) fail(`unknown expert "${what}" (see: node gurus.mjs list)`);
     const videos = index?.json("videos/" + what) ?? [...notes({ type: "video", expert: what })]
       .map(({ rel }) => ({ rel, ...frontmatter(readStart(rel, 2048, /\n---\n/)).fields })).sort(videoOrder);
-    for (const n of videos) out.push(`${/^\d{8}$/.test(n.date) ? n.date : "undated "}  ${n.title}\n          ${show(at(n.rel))}  ${n.url}`);
-    out.push(`\n${videos.length} video note${videos.length === 1 ? "" : "s"}; card: ${show(at("cards", `${what}.md`))}`);
+    const limit = Number(opts.limit ?? Infinity);
+    if (opts.limit !== undefined && (!Number.isInteger(limit) || limit < 1)) fail("--limit is a whole number");
+    for (const n of videos.slice(0, limit)) out.push(`${/^\d{8}$/.test(n.date) ? n.date : "undated "}  ${n.title}\n          ${show(at(n.rel))}  ${n.url}`);
+    out.push(`\n${limit < videos.length ? `${limit} of ` : ""}${videos.length} video note${videos.length === 1 ? "" : "s"}; card: ${show(at("cards", `${what}.md`))}`);
   }
   return out.join("\n") + "\n";
 }
@@ -687,7 +917,7 @@ function openBuildLock(lock) {
 }
 
 function cached(opts, run, emit) {
-  if (opts.noIndex || process.env.GURUS_NO_INDEX === "1" || os.endianness() !== "LE") {
+  if (opts["no-index"] || process.env.GURUS_NO_INDEX === "1" || os.endianness() !== "LE") {
     const out = run(null);
     if (emit) emit(out);
     return out;
@@ -812,6 +1042,7 @@ try {
   const maintenance = ["update", "doctor"].includes(args[0]);
   const { pos, opts, queries } = parseArgs(maintenance ? args.slice(0, 1) : args);
   const [cmd, ...rest] = pos;
+  checkOptions(pos, opts);
   const write = (text) => process.stdout.write(text);
   if (maintenance) await (await import("./tools/update.mjs"))[cmd](args.slice(1));
   else if (cmd === "search") {
@@ -825,7 +1056,13 @@ try {
   else if (cmd === "seats") cached(opts, index => seats(rest.join(" "), opts, index), write);
   else if (cmd === "check") check(rest[0], opts);
   else if (cmd === "room") room(rest[0], opts);
-  else if (cmd === "list") cached(opts, index => list(rest[0], index), write);
+  // The topic catalog avoids building or validating the full search index.
+  else if (cmd === "list" && rest[0] === "topics" && fs.existsSync(at("topics.json"))) write(list(rest[0], opts));
+  else if (cmd === "list") cached(opts, index => list(rest[0], opts, index), write);
+  else if (cmd === "topic") { const links = linkStyle(opts); console.log(withLegend(topicPage(rest[0], opts, links), links)); }
+  else if (cmd === "card") { const links = linkStyle(opts); console.log(withLegend(cardPage(rest[0], opts, links), links)); }
+  else if (cmd === "framework") console.log(framework(rest.join(" "), opts));
+  else if (cmd === "read") readMany(rest, opts);
   else if (cmd === "add" && rest[0] === "expert") addExpert(rest[1], opts);
   else if (cmd === "add" && rest[0] === "video") addVideo(rest[1], rest[2], opts);
   else { console.error(USAGE); process.exit(2); }
