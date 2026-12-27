@@ -8,7 +8,7 @@ argument-hint: "<who you're writing to and why, or a draft>"
 
 Start a conversation with a busy stranger. The goal of the first message is a reply. It can't close the sale.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/copywriting/cold-email`, `opening-lines`, `email-subject-lines`, `outreach-beyond-email`, `topics/marketing-and-sales/outbound-lead-generation`. `josh-braun` is the main voice here, and `neville-medhora` for plain writing.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:cold-email topic:opening-lines topic:email-subject-lines topic:outreach-beyond-email topic:outbound-lead-generation --links compact`. `josh-braun` is the main voice here, and `neville-medhora` for plain writing.
 
 1. **Check the list before the words.** Who exactly, and what sign shows they have the problem now? A good list with a plain message beats the reverse. If the list is wrong, say that first.
 2. **Look one real prospect up** and write to that person. Then see which parts would hold for the others.

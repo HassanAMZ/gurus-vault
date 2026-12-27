@@ -8,7 +8,7 @@ argument-hint: "<your business, or a link>"
 
 A business grows to its weakest link, and most owners work on the wrong one. Find the link, prove it with the user's numbers, and leave them with one job.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/business/scaling-growth`, `unit-economics`, `metrics-analytics`, `retention-churn` and the cards of `alex-hormozi`, `leila-hormozi`, `jacco-van-der-kooij`, `ben-murray` and `elena-verna`.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:scaling-growth topic:unit-economics topic:metrics-analytics topic:retention-churn --links compact`. Then the cards: `node "VAULT/gurus.mjs" read card:alex-hormozi#brief card:leila-hormozi#brief card:jacco-van-der-kooij#brief card:ben-murray#brief card:elena-verna#brief --links compact`.
 
 1. **Get the numbers.** Leads or visitors a month, share that become customers, price, gross profit per customer, how long they stay, cost to win one, and how full the team is. Rough is fine. Look in their files and dashboards before asking.
 2. **Walk the chain:** getting noticed, turning interest into leads, selling, starting well, delivering, staying, buying more, and the people and cash behind it. At each link compare their number with what the experts call healthy, and note whose number it is and for what kind of business.

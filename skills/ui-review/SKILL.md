@@ -8,7 +8,7 @@ argument-hint: "<link, screenshot, or component file>"
 
 Make the screen easier to understand and use. Good looks mostly follow from that.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages are in `topics/design/`: `layout-spacing-and-hierarchy`, `typography-and-readability`, `color-and-themes`, `dashboards-and-data-visualization`, `tables-filters-and-sorting`, `forms-and-inputs`, `interaction-and-interface-states`, `accessible-interfaces`, `responsive-and-mobile-design`. The experts are `refactoring-ui` (visual detail), `vitaly-friedman` (complex products), `michal-malewicz` and `jen-simmons` (layout and CSS).
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in two goes: `node "VAULT/gurus.mjs" read topic:layout-spacing-and-hierarchy topic:typography-and-readability topic:color-and-themes topic:dashboards-and-data-visualization topic:tables-filters-and-sorting --links compact` for how it looks, and `node "VAULT/gurus.mjs" read topic:forms-and-inputs topic:interaction-and-interface-states topic:accessible-interfaces topic:responsive-and-mobile-design --links compact` for how it works. The experts are `refactoring-ui` (visual detail), `vitaly-friedman` (complex products), `michal-malewicz` and `jen-simmons` (layout and CSS).
 
 1. **Look at the running screen**, on phone and desktop, with real data. Add a long name, an empty list and an error. Code alone won't show you the problem.
 2. **Say what the person came to do** and what they should see first, second and third. Compare that with where the eye goes.

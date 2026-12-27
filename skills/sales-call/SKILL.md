@@ -8,7 +8,7 @@ argument-hint: "<the prospect, the transcript, or the objection>"
 
 Help the buyer make a good decision, and help the user ask for it.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/marketing-and-sales/sales-process`, `objections-persuasion`, `topics/copywriting/sales-discovery`, and the "CLOSER" entry in `vault/frameworks.md`. The experts are `alex-beck` (recorded live calls), `alex-hormozi` and `josh-braun` (low pressure). They disagree on how hard to push. Match the user's market and what they are comfortable saying.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:sales-process topic:objections-persuasion topic:sales-discovery fw:CLOSER --links compact`. The experts are `alex-beck` (recorded live calls), `alex-hormozi` and `josh-braun` (low pressure). They disagree on how hard to push. Match the user's market and what they are comfortable saying.
 
 **Before a call.** Look the person and company up. Write what they probably want, what may stop them, five questions that would find out, the price and how to say it, and answers to the two objections most likely to come. One page.
 

@@ -12,16 +12,24 @@ The vault is the folder two levels above any `SKILL.md`: `${CLAUDE_SKILL_DIR}/..
 | `VAULT/vault/topics/<folder>/<topic>.md` | One subject: "In short", then each expert's view, where they disagree, real cases |
 | `VAULT/vault/videos/<expert>/<id>.md` | One video: lessons with the reason behind each, at the second they were said |
 | `VAULT/vault/cases/<expert>/` | A real business with a problem, and what the expert told them |
+| `VAULT/vault/frameworks.md` | Every named framework, most cited first. Too long to open: use `framework` |
 
 ```sh
 node "VAULT/gurus.mjs" search "raise prices"                    # best lines, each with a video link
 node "VAULT/gurus.mjs" search "subject line" --expert josh-braun
 node "VAULT/gurus.mjs" search "gym" --type case                 # businesses like the user's
 node "VAULT/gurus.mjs" seats "raise prices or add a cheap plan" # who knows this subject
+node "VAULT/gurus.mjs" topic pricing                            # one subject: "In short" and "Where they disagree"
+node "VAULT/gurus.mjs" topic pricing --guru alex-hormozi        # one expert's view of it
+node "VAULT/gurus.mjs" card josh-braun --brief                  # how one expert decides and talks
+node "VAULT/gurus.mjs" framework "Value Equation"               # one named framework
+node "VAULT/gurus.mjs" read topic:offers card:ava#brief "fw:CLOSER"  # several at once
 node "VAULT/gurus.mjs" check answer.md                          # are the cited moments real?
 ```
 
-Search matches words, not meaning. If a search comes back thin, try the words an expert would say out loud. Topic pages run long: read "In short" and "Where they disagree" first.
+Search matches words, not meaning. If a search comes back thin, try the words an expert would say out loud. Topic pages run long, so `topic` prints the short parts and says what it left out. Add `--latest` for the newest notes, `--section cases` for real businesses, or `--full` for the whole page. `card` prints everything unless you add `--brief`.
+
+Links come ready to paste into an answer. When you load several pages at once, add `--links compact`: on a topic page a link shrinks to `[expert:video@second]`, on a card to `[video@second]`, and without `@second` it means the whole video. Framework links stay as they are. The first line says how to write a short link out again. Do that in your answer, because readers can't click the short form and `check` doesn't see it. If your tool cuts off long output, load fewer pages at a time.
 
 ## What makes an answer good
 

@@ -8,7 +8,7 @@ argument-hint: "<what you sell, your budget, or your ad>"
 
 Get customers for less than they are worth. Cheap clicks and leads that never buy don't count.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages: `topics/ads/paid-ads`, `topics/copywriting/ad-copy`, `topics/content/hooks-scripting-storytelling`, `topics/marketing-and-sales/funnels-conversion`. The experts are `barry-hott` and `thisura-chandrarathna` (creative), `jon-loomer` (how the system behaves, tested with his own money), `ben-heath`, `josh-steinberg` and `graydon-ursel` (leads for local and service businesses). Prefer notes from the last twelve months, because Meta changes fast.
+Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:paid-ads topic:ad-copy topic:hooks-scripting-storytelling topic:funnels-conversion --links compact`. The experts are `barry-hott` and `thisura-chandrarathna` (creative), `jon-loomer` (how the system behaves, tested with his own money), `ben-heath`, `josh-steinberg` and `graydon-ursel` (leads for local and service businesses). Prefer notes from the last twelve months, because Meta changes fast: `topic paid-ads --latest` adds the newest.
 
 1. **Do the sums first.** What is a customer worth in the first 30 days, what can they pay for one, and at the current close rate, for one lead? Those numbers decide budget and how to judge every ad.
 2. **Find where money leaks:** the ad, the page or form, the follow-up, or the sale. Slow calls to new leads often cost more than bad ads do.

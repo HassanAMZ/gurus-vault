@@ -101,9 +101,9 @@ test("batch output labels each query and rejects malformed flags", t => {
   assert.deepEqual(fs.readdirSync(tmp), []);
   assert.equal(run(batch), expected);
   assert.equal(run(batch), expected);
-  // Single -q keeps exact non-batch formatting and --queries does not collide with internal state.
-  assert.equal(run(["search", "-q", "pricing", "--queries", "ignored", "--no-index"]), run(["search", "pricing", "--no-index"]));
-  for (const bad of [["search", "-q=pricing"], ["search", "-q", "raise", "prices"]]) {
+  // Single -q keeps exact non-batch formatting and unknown options cannot overwrite internal state.
+  assert.equal(run(["search", "-q", "pricing", "--no-index"]), run(["search", "pricing", "--no-index"]));
+  for (const bad of [["search", "-q", "pricing", "--queries", "ignored"], ["search", "-q=pricing"], ["search", "-q", "raise", "prices"]]) {
     const p = spawnSync(process.execPath, ["gurus.mjs", ...bad], options);
     assert.equal(p.status, 1);
   }
@@ -123,7 +123,7 @@ test("warm seats, list and ordinary searches never open Markdown", t => {
       };
     }
   `);
-  for (const args of [["seats", "pricing"], ["search", "pricing"], ["list", "topics"], ["list", "sam"]]) {
+  for (const args of [["seats", "pricing"], ["search", "pricing"], ["list", "topics"], ["list", "topics", "--paths"], ["list", "sam", "--limit", "1"], ["list", "sam"]]) {
     const expected = run([...args, "--no-index"]);
     assert.equal(run(args, "gurus.mjs", { NODE_OPTIONS: `--require="${file("guard.cjs")}"` }), expected);
   }
