@@ -155,7 +155,8 @@ export async function update(args) {
   const skip = (e) => (id, reason) => console.log(e.slug, id, "skipped:", reason);
 
   const plans = new Map();
-  let stopped = false;
+  let stopped = false,
+    refused = 0;
   const stop = (err) => limited(err) && ((stopped = true), false);
   await pool(chosen, 5, async (e) => {
     try {
@@ -191,9 +192,12 @@ export async function update(args) {
           console.log(e.slug, v.id, "written:", v.title);
         } else skip(e)(v.id, "no teaching");
         plan.cap--;
+        refused = 0;
       } catch (err) {
         skip(e)(v.id, err.message);
-        return stop(err);
+        // YouTube sometimes refuses one video and serves the next. Three in a row is a real limit.
+        if (!limited(err)) refused = 0;
+        else if (err.message.startsWith("claude") || ++refused >= 3) return stop(err);
       }
     });
   }
@@ -272,7 +276,7 @@ async function captions(e, v, dir) {
         "--skip-download",
         "--no-simulate",
         "--print",
-        "%(.{title,upload_date,duration,availability,live_status})j",
+        "%(.{title,upload_date,duration,availability,live_status,language})j",
         "--write-subs",
         "--write-auto-subs",
         "--sub-langs",
@@ -294,6 +298,8 @@ async function captions(e, v, dir) {
     check(Number.isFinite(info.duration) && info.duration > 0 && info.duration >= (e.minMinutes || 0) * 60, "too short");
     Object.assign(v, { date: info.upload_date, title: info.title, duration: info.duration });
     const file = fs.readdirSync(dir).find((f) => f.endsWith(".json3"));
+    // YouTube refuses requests for machine-translated captions, so a talk in another language ends here.
+    if (!file && info.language && !info.language.startsWith("en")) break;
     if (!file) continue;
     const lines = [];
     for (const event of JSON.parse(read(path.join(dir, file))).events) {

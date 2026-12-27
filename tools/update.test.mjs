@@ -139,7 +139,20 @@ if(process.argv.includes("--flat-playlist"))for(const c of "defghijk")console.lo
 else {fs.appendFileSync(${JSON.stringify(path.join(cwd, "attempts"))},"x"); console.error("HTTP 429"); process.exit(1)}`,
   );
   assert.match(run("update", "--backfill", "8"), /rate limited/);
-  assert.ok(read("attempts").length <= 3, "a limit stops the queue");
+  assert.ok(read("attempts").length <= 5, "three refusals in a row stop the queue");
+  // One refusal does not stop the rest, and a talk in another language is asked for only once.
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11);
+const today=new Date().toISOString().slice(0,10).replaceAll("-","");
+if(a.includes("--flat-playlist"))for(const c of "pqr")console.log(JSON.stringify({id:c.repeat(11),view_count:1,upload_date:today}));
+else{fs.appendFileSync(${JSON.stringify(path.join(cwd, "asked"))},id[0]);
+if(id[0]==="p"){console.error("HTTP 429");process.exit(1)}
+console.log(JSON.stringify({duration:90,title:"T",availability:"public",upload_date:today,language:id[0]==="q"?"ru":"en"}));}`,
+  );
+  assert.match(run("update", "--pause", "1"), /ppp skipped: yt-dlp: rate limited[^]*qqq skipped: no English captions[^]*rrr skipped: no English captions/);
+  assert.equal(read("asked").replace(/o/g, ""), "pqrr");
   // A limit while listing one expert stops the run before anyone's videos are read.
   write("vault/cards/zoe.md", "# Zoe\n## Beliefs\n");
   write("vault/experts.json", JSON.stringify({ experts: [sam, { ...sam, slug: "zoe", channels: ["@zoe"], videos: [] }] }));
