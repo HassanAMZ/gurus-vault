@@ -2,6 +2,8 @@
 // Builds the landing page into site/dist. Plain Node 18+, nothing to install.
 // Counts, names, skills, the panel replay and the search index all come from
 // the repo above this folder, so the page stays true as the vault grows.
+import os from "node:os";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -25,11 +27,6 @@ const FIELDS = [
   ["design", "Design"], ["search", "Search"], ["ai", "AI engineering"],
 ];
 
-function walk(dir) {
-  if (!fs.existsSync(dir)) return [];
-  return fs.readdirSync(dir, { withFileTypes: true }).flatMap((e) =>
-    e.isDirectory() ? walk(path.join(dir, e.name)) : e.name.endsWith(".md") ? [path.join(dir, e.name)] : []);
-}
 const esc = (s) => String(s).replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 const num = (n) => n.toLocaleString("en-US");
 // JSON that is safe inside a <script> block.
@@ -37,108 +34,264 @@ const safeJson = (v) => JSON.stringify(v).replace(/[<>&\u2028\u2029]/g, (c) => `
 
 // ------------------------------------------------------------ the vault
 
-const experts = JSON.parse(read(repo, "vault", "experts.json")).experts;
-const videoFiles = walk(path.join(repo, "vault", "videos"));
-const caseFiles = walk(path.join(repo, "vault", "cases"));
-const topicCount = walk(path.join(repo, "vault", "topics")).length;
+const vault = path.join(repo, "vault"), out = path.join(dist, "search");
+const template = read(here, "src", "index.html"), js = read(here, "src", "site.js");
+const presets = [...template.matchAll(/data-q="([^"]+)"/g)].map((m) => m[1]);
+const shared = /\/\/ Begin shared search\.([\s\S]*?)\/\/ End of shared search\./.exec(js)?.[1];
+if (!shared) throw new Error("Missing shared search in site.js");
+// Only evaluate the local, DOM-free source, never template or vault data.
+const { createSearch, stem } = Function('"use strict";\n' + shared + '\nreturn { createSearch, stem };')();
+const CHUNK = 12;
+const experts = JSON.parse(read(vault, "experts.json")).experts;
 const skills = [...read(repo, "README.md").matchAll(/^\| `([a-z-]+)` \| (.+?) \|$/gm)].map(([, name, use]) => ({ name, use }));
 if (!skills.length) throw new Error("no skills table found in README.md");
 
-// Same cleaning as gurus.mjs: links become their text.
-const clean = (line) => line
-  .replace(/\[▶\]\([^)]*\)/g, "")
-  .replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, "$1")
-  .replace(/\\([\[\]])/g, "$1")
-  .replace(/\*\*?/g, "")
-  .replace(/(\s#[a-z0-9-]+)+\s*$/i, "")
-  .replace(/\s+/g, " ")
-  .trim();
-const field = (text, key) => new RegExp(`^${key}: (.*)$`, "m").exec(text)?.[1]?.trim() || "";
-const unquote = (s) => { try { return s.startsWith('"') ? JSON.parse(s) : s; } catch { return s.replace(/^"|"$/g, ""); } };
+const hash = (s) => createHash("sha256").update(s).digest("hex");
+const cacheFile = path.join(os.tmpdir(), `gurus-site-${hash(fs.realpathSync(repo))}.json`);
+const cleanBuild = process.argv.includes("--clean") || process.env.GURUS_CLEAN === "1";
+const metaFile = path.join(out, "meta.json");
+const stamp = (file) => {
+  const st = fs.statSync(file);
+  return [st.size, st.mtimeMs, st.ctimeMs];
+};
+const inputs = hash(JSON.stringify([shared, presets, ...["vault/experts.json", "vault/topics.json", "README.md", "site/build.mjs"].map((f) => stamp(path.join(repo, f)))]));
+function cachedIndex() {
+  if (cleanBuild) return;
+  try {
+    const cache = JSON.parse(read(cacheFile));
+    if (cache.inputs !== inputs || cache.fingerprint !== hash(read(metaFile))) return;
+    // Directory stamps catch adds/removals. In-place edits only change the
+    // file stamp. Check those too, without reading or tokenizing any notes.
+    for (const [file, size, mtime, ctime] of cache.stamps) {
+      const st = fs.statSync(repo + file);
+      if (st.size !== size || st.mtimeMs !== mtime || st.ctimeMs !== ctime) return;
+    }
+    return cache.index;
+  } catch { /* Missing or incomplete cache/output: rebuild. */ }
+}
 
-const slugIndex = new Map(experts.map((e, i) => [e.slug, i]));
-const perExpert = new Map();
-const videos = new Map();
-const docs = [];
-for (const file of videoFiles) {
-  const text = fs.readFileSync(file, "utf8");
-  const slug = path.basename(path.dirname(file));
-  perExpert.set(slug, (perExpert.get(slug) || 0) + 1);
-  const id = path.basename(file, ".md");
-  const head = text.slice(0, text.indexOf("\n---\n", 4) + 1);
-  const video = { id, e: slugIndex.get(slug), title: unquote(field(head, "title")), date: field(head, "date"), url: field(head, "url"), high: field(head, "value") === "high" };
-  videos.set(id, video);
-  for (const line of text.split("\n")) {
-    const m = /^- \[[\d:]+\]\((https?:\/\/[^)\s]+)\) (.+)$/.exec(line);
-    if (!m) continue;
-    docs.push({ video, t: Number(/[?&]t=(\d+)/.exec(m[1])?.[1] || 0), x: clean(m[2]), tags: (/((?:\s#[a-z0-9-]+)+)\s*$/i.exec(m[2])?.[1] || "").replace(/#/g, ""), k: 0 });
+const tagTail = /((?:\s#[a-z0-9-]+)+)\s*$/i;
+function clean(line) {
+  if (line.includes("](")) line = line.replace(/\[▶\]\([^)]*\)/g, "").replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, "$1");
+  if (line.includes("\\")) line = line.replace(/\\([\[\]])/g, "$1");
+  if (line.includes("*")) line = line.replace(/\*\*?/g, "");
+  return /\s\s|[^\S ]/.test(line) ? line.replace(/\s+/g, " ").trim() : line.trim();
+}
+function frontmatter(text) {
+  const fields = Object.create(null);
+  const end = text.indexOf("\n---\n", 4);
+  for (let i = 4; i < end;) {
+    const next = text.indexOf("\n", i), line = text.slice(i, next), colon = line.indexOf(": ");
+    if (colon > 0) fields[line.slice(0, colon)] = line.slice(colon + 2).trim();
+    i = next + 1;
   }
+  return fields;
 }
-const lessonCount = docs.length;
-for (const file of caseFiles) {
-  const text = fs.readFileSync(file, "utf8");
-  const video = videos.get(field(text, "video"));
-  const problem = /^\*\*Problem:\*\* (.+)$/m.exec(text)?.[1], advice = /^\*\*Advice[^*]*\*\* (.+)$/m.exec(text)?.[1];
-  const title = /^# (.+)$/m.exec(text)?.[1];
-  if (!video || !problem || !advice) continue;
-  docs.push({ video, t: Number(/[?&]t=(\d+)s\)\s*$/m.exec(text)?.[1] || 0), x: clean(`${title}. ${problem} Advice: ${advice}`), tags: field(text, "tags").replace(/[\[\],]/g, " "), k: 1 });
+const unquote = (s) => { try { return s.startsWith('"') ? JSON.parse(s) : s; } catch { return s.replace(/^"|"$/g, ""); } };
+const lesson = /^- \[[\d:]+\]\((https?:\/\/[^)\s]+)\) (.+)$/;
+const problemRe = /^\*\*Problem:\*\* (.+)$/m, adviceRe = /^\*\*Advice[^*]*\*\* (.+)$/m;
+const titleRe = /^# (.+)$/m, timeRe = /[?&]t=(\d+)s\)\s*$/m;
+function record(stamps, file) {
+  stamps.push([file.slice(repo.length), ...stamp(file)]);
 }
-// Best first: notes marked high value, then the newest. Search keeps this order.
-docs.sort((a, b) => Number(b.video.high) - Number(a.video.high) || b.video.date.localeCompare(a.video.date) || a.video.id.localeCompare(b.video.id) || a.t - b.t);
-
-// Some experts only have a card built from written work, so "videos by N experts" counts the rest.
-const withVideos = new Set(videoFiles.map((file) => path.basename(path.dirname(file)))).size;
-const counts = { videos: videoFiles.length, experts: experts.length, withVideos, topics: topicCount, cases: caseFiles.length, skills: skills.length, lessons: lessonCount };
+function parseVault(stamps) {
+  function walk(dir) {
+    record(stamps, dir);
+    const files = [];
+    for (const entry of fs.readdirSync(dir, { withFileTypes: true })) {
+      const file = path.join(dir, entry.name);
+      if (entry.isDirectory()) files.push(...walk(file));
+      else if (entry.name.endsWith(".md")) files.push(file);
+    }
+    return files;
+  }
+  function note(file) {
+    record(stamps, file);
+    return fs.readFileSync(file, "utf8");
+  }
+  const videoFiles = walk(path.join(vault, "videos")), caseFiles = walk(path.join(vault, "cases"));
+  const topics = walk(path.join(vault, "topics")).length;
+  const slugIndex = new Map(experts.map((e, i) => [e.slug, i]));
+  const perExpert = new Map(), videos = new Map(), docs = [];
+  for (const file of videoFiles) {
+    const text = note(file), head = frontmatter(text), slug = path.basename(path.dirname(file));
+    perExpert.set(slug, (perExpert.get(slug) || 0) + 1);
+    const id = path.basename(file, ".md");
+    const video = { id, e: slugIndex.get(slug), title: unquote(head.title || ""), date: head.date || "", url: head.url || "", high: head.value === "high" };
+    videos.set(id, video);
+    for (let i = 0; i < text.length;) {
+      let end = text.indexOf("\n", i);
+      if (end < 0) end = text.length;
+      const m = text.startsWith("- [", i) && lesson.exec(text.slice(i, end));
+      i = end + 1;
+      if (!m) continue;
+      const tail = m[2].includes("#") && tagTail.exec(m[2]);
+      const x = clean(tail ? m[2].slice(0, tail.index) : m[2]);
+      docs.push({ video, t: Number(/[?&]t=(\d+)/.exec(m[1])?.[1] || 0), x, tags: tail ? tail[1].replace(/#/g, "") : "", k: 0 });
+    }
+  }
+  const lessons = docs.length;
+  for (const file of caseFiles) {
+    const text = note(file), head = frontmatter(text), video = videos.get(head.video);
+    const problem = problemRe.exec(text)?.[1], advice = adviceRe.exec(text)?.[1];
+    if (!video || !problem || !advice) continue;
+    const x = clean(`${titleRe.exec(text)?.[1]}. ${problem} Advice: ${advice}`).replace(tagTail, "").trim();
+    docs.push({ video, t: Number(timeRe.exec(text)?.[1] || 0), x, tags: (head.tags || "").replace(/[\[\],]/g, " "), k: 1 });
+  }
+  docs.sort((a, b) => Number(b.video.high) - Number(a.video.high) || b.video.date.localeCompare(a.video.date) || a.video.id.localeCompare(b.video.id) || a.t - b.t);
+  const counts = { videos: videoFiles.length, experts: experts.length, withVideos: perExpert.size, topics, cases: caseFiles.length, skills: skills.length, lessons };
+  return { docs, counts, perExpert: [...perExpert] };
+}
 
 // ------------------------------------------------------------ search index
-// Static files only, so a search costs nothing to serve: the browser fetches a
-// small word list per search word, then the few chunks of notes that hold the
-// best matches. Same word rules as `gurus.mjs search`.
-
-const STOP = new Set("a an the and or of to in on for with my our your is are be do does should would could can i we it this that how what when which who why if at by from as not no vs so than then them they you me us about into more less have has had will was were yes its their there his her he she but all one out up get got just also only because any each".split(" "));
-const stem = (w) => (w.length > 4 ? w.replace(/(ing|es|ed|s|e)$/, "") : w);
-const CHUNK = 40;
-
-function buildSearch(out) {
-  fs.mkdirSync(path.join(out, "c"), { recursive: true });
-  fs.mkdirSync(path.join(out, "w"), { recursive: true });
-  const posting = new Map();
-  docs.forEach((d, i) => {
-    const seen = new Set();
-    // The tags are searched too, as in gurus.mjs, but not shown.
-    for (const w of `${d.x} ${d.tags}`.toLowerCase().match(/[a-z0-9]+/g) || []) {
-      if (w.length < 2 || w.length > 24 || STOP.has(w)) continue;
-      const s = stem(w);
-      if (seen.has(s)) continue;
-      seen.add(s);
-      if (!posting.has(s)) posting.set(s, []);
-      posting.get(s).push(i);
+function postings(docs) {
+  const posting = new Map(), raw = new Map();
+  for (let i = 0; i < docs.length; i++) {
+    const d = docs[i], text = (d.x + " " + d.tags).toLowerCase();
+    let start = 0;
+    for (let j = 0; j <= text.length; j++) {
+      const c = text.charCodeAt(j);
+      if ((c >= 97 && c <= 122) || (c >= 48 && c <= 57)) continue;
+      const len = j - start;
+      if (len >= 2 && len <= 24) {
+        const word = text.slice(start, j);
+        let ids = raw.get(word);
+        if (ids === undefined) {
+          const key = stem(word);
+          ids = key ? posting.get(key) || [] : null;
+          if (ids) posting.set(key, ids);
+          raw.set(word, ids);
+        }
+        if (ids && ids[ids.length - 1] !== i) ids.push(i);
+      }
+      start = j + 1;
     }
-  });
-  const shards = new Map();
-  for (const [s, ids] of posting) {
-    if (ids.length > docs.length / 5) continue; // in a fifth of all notes: says nothing
-    const key = s.slice(0, 2);
-    if (!shards.has(key)) shards.set(key, {});
+  }
+  return posting;
+}
+
+function group(map, key, value) {
+  if (!map.has(key)) map.set(key, []);
+  map.get(key).push(value);
+}
+function encode(entries) {
+  const bytes = [];
+  function write(n) {
+    while (n >= 128) { bytes.push((n & 127) | 128); n >>>= 7; }
+    bytes.push(n);
+  }
+  write(entries.length);
+  for (const [word, ids] of entries) {
+    write(word.length);
+    for (let i = 0; i < word.length; i++) bytes.push(word.charCodeAt(i));
+    write(ids.length);
     let last = 0;
-    shards.get(key)[s] = ids.map((id) => { const d = id - last; last = id; return d; });
+    for (const id of ids) { write(id - last); last = id; }
+  }
+  return Buffer.from(bytes);
+}
+
+function prune(dir, keep) {
+  for (const file of fs.readdirSync(dir)) {
+    if (!keep.has(file)) fs.rmSync(path.join(dir, file), { recursive: true, force: true });
+  }
+}
+function buildSearch(docs, stamps) {
+  const w = path.join(out, "w"), c = path.join(out, "c");
+  fs.mkdirSync(w, { recursive: true });
+  fs.mkdirSync(c, { recursive: true });
+  const buckets = new Map(), shards = new Map(), split = [];
+  for (const entry of postings(docs)) {
+    if (entry[1].length <= docs.length / 5) group(buckets, entry[0].slice(0, 2), entry);
+  }
+  for (const [prefix, entries] of buckets) {
+    // Preserve the old JSON object's enumeration order for numeric stems.
+    const ordered = Object.entries(Object.fromEntries(entries));
+    const bin = ordered.reduce((n, [, ids]) => n + ids.length, 0) <= 1200 && encode(ordered);
+    if (bin && bin.length <= 4096) shards.set(prefix, bin);
+    else {
+      split.push(prefix);
+      const sub = new Map();
+      for (const entry of ordered) group(sub, entry[0].slice(0, 3), entry);
+      for (const [key, list] of sub) shards.set(key, encode(list));
+    }
   }
   let bytes = 0, biggest = 0;
-  for (const [key, words] of shards) {
-    const body = JSON.stringify(words);
-    bytes += body.length; biggest = Math.max(biggest, body.length);
-    fs.writeFileSync(path.join(out, "w", `${key}.json`), body);
+  const files = [];
+  function emit(file, body) {
+    fs.writeFileSync(file, body);
+    bytes += Buffer.byteLength(body);
+    files.push(file);
   }
-  for (let c = 0; c * CHUNK < docs.length; c++) {
-    const part = docs.slice(c * CHUNK, (c + 1) * CHUNK), v = {};
+  for (const [key, body] of shards) {
+    biggest = Math.max(biggest, body.length);
+    emit(path.join(w, key + ".bin"), body);
+  }
+  const meta = { n: docs.length, experts: experts.map((e) => e.name.replace(/\s*\(@[^)]*\)/, "")), words: [...shards.keys()].sort().join(" "), split: split.sort().join(" ") };
+  const ex = Uint8Array.from(docs, (d) => {
+    if (d.video.e == null || d.video.e > 255) throw new Error("Invalid expert index for " + d.video.id);
+    return d.video.e;
+  });
+  emit(path.join(out, "ex.bin"), ex);
+  emit(metaFile, JSON.stringify(meta));
+  const chunks = Math.ceil(docs.length / CHUNK), names = new Set();
+  for (let i = 0; i < chunks; i++) {
+    const part = docs.slice(i * CHUNK, (i + 1) * CHUNK), v = {};
     for (const d of part) v[d.video.id] ??= [d.video.e, d.video.title, d.video.date, ...(/youtube\.com\/watch/.test(d.video.url) ? [] : [d.video.url])];
     const body = JSON.stringify({ v, d: part.map((d) => [d.video.id, d.t, d.x.length > 420 ? `${d.x.slice(0, 420)}…` : d.x, d.k]) });
-    bytes += body.length;
-    fs.writeFileSync(path.join(out, "c", `${c}.json`), body);
+    names.add(i + ".json");
+    emit(path.join(c, i + ".json"), body);
   }
-  fs.writeFileSync(path.join(out, "meta.json"), JSON.stringify({ n: docs.length, experts: experts.map((e) => e.name.replace(/\s*\(@[^)]*\)/, "")), words: [...shards.keys()].sort().join(" ") }));
-  return { shards: shards.size, chunks: Math.ceil(docs.length / CHUNK), bytes, biggest };
+  prune(c, names);
+  prune(w, new Set([...shards.keys()].map((key) => key + ".bin")));
+  prune(out, new Set(["c", "w", "ex.bin", "meta.json"]));
+  for (const file of [out, w, c, ...files]) record(stamps, file);
+  const engine = createSearch(meta, CHUNK), chips = {};
+  for (const query of presets) {
+    const terms = engine.terms(query);
+    const ranked = engine.rank(terms, terms.map((t) => shards.get(engine.key(t))));
+    const parts = new Map(engine.chunks(ranked.ids, ex).map((i) => [i, JSON.parse(read(c, i + ".json"))]));
+    chips[query] = engine.select(query, ranked, parts);
+  }
+  return { meta, chips, shards: shards.size, chunks, bytes, biggest };
 }
+
+function buildIndex() {
+  const stamps = [], { docs, counts, perExpert } = parseVault(stamps);
+  const index = { counts, perExpert, search: buildSearch(docs, stamps) };
+  const tmp = cacheFile + "." + process.pid;
+  try {
+    fs.writeFileSync(tmp, JSON.stringify({ inputs, fingerprint: hash(read(metaFile)), stamps, index }), { mode: 0o600 });
+    fs.renameSync(tmp, cacheFile);
+  } catch (e) {
+    console.warn("Skipping site cache:", e.message);
+    fs.rmSync(tmp, { force: true });
+  }
+  return index;
+}
+
+function syncPublic(src, dest, keep = new Set()) {
+  fs.mkdirSync(dest, { recursive: true });
+  for (const entry of fs.readdirSync(src, { withFileTypes: true })) {
+    const from = path.join(src, entry.name), to = path.join(dest, entry.name);
+    keep.add(entry.name);
+    const prev = fs.lstatSync(to, { throwIfNoEntry: false });
+    if (prev && (prev.isSymbolicLink() || prev.isDirectory() !== entry.isDirectory())) fs.rmSync(to, { recursive: true });
+    if (entry.isDirectory()) syncPublic(from, to);
+    else {
+      const st = fs.statSync(from);
+      if (!cleanBuild && prev?.isFile() && prev.size === st.size && Math.abs(prev.mtimeMs - st.mtimeMs) < 0.001) continue;
+      fs.copyFileSync(from, to);
+      fs.utimesSync(to, st.atimeMs / 1000, st.mtimeMs / 1000);
+    }
+  }
+  prune(dest, keep);
+}
+syncPublic(path.join(here, "public"), dist, new Set(["search", "index.html", "llms.txt", "robots.txt", "sitemap.xml"]));
+const cached = cachedIndex();
+const index = cached || buildIndex();
+const { counts, search } = index;
+const perExpert = new Map(index.perExpert);
 
 // ------------------------------------------------------------ the page
 
@@ -185,15 +338,12 @@ const ld = [
 // Phones get the upright cut. The film loads only when someone presses play.
 const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video><script>if (matchMedia("(max-width: 640px)").matches) document.currentScript.previousElementSibling.poster = "/film/gurus-vault-poster-phone.jpg";</script></div><p class="film-more"><a href="${POST}">Read the guide: how to get marketing advice in Claude Code you can check</a></p></div></section>`;
 
-const html = fill(read(here, "src", "index.html"), {
+const html = fill(template, {
   description: esc(description), css: read(here, "src", "site.css"), roomCss: block("room-css"), roomJs: block("room-js"),
-  js: read(here, "src", "site.js"), panels: safeJson(panels), ld: safeJson(ld), expertsHtml, skillsHtml, pickerHtml, faqHtml,
+  js, searchMeta: safeJson(search.meta), chips: safeJson(search.chips), panels: safeJson(panels), ld: safeJson(ld), expertsHtml, skillsHtml, pickerHtml, faqHtml,
   transcript, videoHtml, chunk: String(CHUNK), setupJson: safeJson(SETUP),
 });
 
-fs.rmSync(dist, { recursive: true, force: true });
-fs.mkdirSync(dist, { recursive: true });
-fs.cpSync(path.join(here, "public"), dist, { recursive: true });
 fs.writeFileSync(path.join(dist, "index.html"), html);
 // The same facts as the page, in plain text for AI assistants.
 fs.writeFileSync(path.join(dist, "llms.txt"), [
@@ -209,6 +359,6 @@ fs.writeFileSync(path.join(dist, "llms.txt"), [
 ].join("\n"));
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc></url></urlset>\n`);
-const search = buildSearch(path.join(dist, "search"));
+if (cached) console.log("reused search index");
 console.log(`built site/dist: ${counts.videos} videos, ${counts.experts} experts, ${counts.topics} subjects, ${counts.cases} cases, ${counts.lessons} lessons`);
 console.log(`index.html ${(html.length / 1024).toFixed(0)} KB; search: ${search.chunks} note files, ${search.shards} word files, ${(search.bytes / 1e6).toFixed(1)} MB in all, biggest word file ${(search.biggest / 1024).toFixed(0)} KB`);
