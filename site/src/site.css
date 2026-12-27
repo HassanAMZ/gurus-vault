@@ -31,13 +31,6 @@ button { font: inherit; color: inherit; }
 
 /* ---- frame */
 .wrap { width: 100%; max-width: 76rem; margin: 0 auto; padding: calc(var(--gap) / 2) .625rem; scroll-margin-top: 4.5rem; }
-/* Boards below the film are laid out and painted only when they get near the screen.
-   A jump to #faq needs every real height above it, so a :target turns this off. */
-@supports selector(:has(*)) {
-  main:not(:has(:target)) > .wrap:nth-of-type(n+3) { content-visibility: auto; contain-intrinsic-size: auto var(--tall, 700px); }
-  /* The boards that are far taller on a phone, so the scrollbar doesn't jump. */
-  @media (max-width: 639px) { #panel { --tall: 2300px; } .wrap:has(> .board > .skills) { --tall: 1500px; } #experts { --tall: 2500px; } }
-}
 .board { position: relative; isolation: isolate; overflow: hidden; border-radius: var(--r-board); padding: 2.25rem 1rem; }
 .tile { position: relative; border-radius: var(--r-tile); padding: 1.25rem; min-width: 0; }
 .tone-page { background: #fff; color: var(--ink); }

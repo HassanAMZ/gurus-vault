@@ -1,4 +1,4 @@
-import test from "node:test";
+import test, { after } from "node:test";
 import assert from "node:assert/strict";
 import fs from "node:fs";
 import os from "node:os";
@@ -17,9 +17,12 @@ const panel = JSON.parse(read("examples", "raise-prices.json"));
 // ------------------------------------------------ a very small DOM
 // Enough of one to run the room and the page's inline scripts under Node.
 
+class Text {
+  constructor(v) { this.textContent = String(v); }
+}
 class El {
   constructor(tag) {
-    Object.assign(this, { tagName: String(tag).toUpperCase(), childNodes: [], attrs: {}, listeners: {}, style: {}, dataset: {}, className: "", text: "" });
+    Object.assign(this, { tagName: String(tag).toUpperCase(), childNodes: [], attrs: {}, listeners: {}, style: {}, dataset: {}, className: "" });
   }
   appendChild(n) { this.childNodes.push(n); n.parent = this; return n; }
   setAttribute(k, v) { this.attrs[k] = String(v); }
@@ -31,10 +34,12 @@ class El {
   addEventListener(type, fn) { (this.listeners[type] ??= []).push(fn); }
   fire(type) { for (const fn of this.listeners[type] || []) fn({ type, target: this, preventDefault() {}, stopPropagation() {} }); }
   get firstChild() { return this.childNodes[0]; }
-  get textContent() { return this.text + this.childNodes.map((n) => n.textContent).join(""); }
-  set textContent(v) { this.childNodes = []; this.text = String(v); }
+  // As in a browser: setting it leaves one text node, or none for "".
+  get textContent() { return this.childNodes.map((n) => n.textContent).join(""); }
+  set textContent(v) { this.childNodes = String(v) ? [new Text(v)] : []; }
+  get children() { return this.childNodes.filter((n) => n instanceof El); }
   set innerHTML(v) { throw new Error(`innerHTML used: ${v}`); }
-  find(test) { return this.childNodes.flatMap((n) => [...(test(n) ? [n] : []), ...n.find(test)]); }
+  find(test) { return this.children.flatMap((n) => [...(test(n) ? [n] : []), ...n.find(test)]); }
 }
 const byClass = (el, name) => el.find((n) => n.className.split(" ").includes(name));
 
@@ -44,7 +49,7 @@ function loadRoom() {
   const document = {
     createElement: (t) => new El(t),
     createElementNS: (_, t) => new El(t),
-    createTextNode: (t) => { const n = new El("#text"); n.text = t; return n; },
+    createTextNode: (t) => new Text(t),
   };
   const window = {};
   vm.runInNewContext(/<script id="room-js">([\s\S]*?)<\/script>/.exec(roomFile)[1], {
@@ -64,7 +69,8 @@ test("a turn is one text node, however long it is, and never HTML", () => {
   mount(root, { ...panel, opening: [{ ...panel.opening[0], says }] }).go(1);
   const [p, ...more] = byClass(root, "gv-says");
   assert.equal(more.length, 0);
-  assert.equal(p.childNodes.length, 0, "no element per word");
+  assert.equal(p.children.length, 0, "no element per word");
+  assert.equal(p.childNodes.length, 1, "one text node");
   assert.equal(p.textContent, says);
   assert.doesNotMatch(roomFile, /--i\b|\.gv-says span/);
 });
@@ -107,14 +113,18 @@ test("gurus.mjs room still writes a page that works on its own", () => {
 
 // ------------------------------------------------ the landing page
 
-let built;
-const page = () => {
-  if (!built) {
-    execFileSync(process.execPath, [path.join(here, "build.mjs")], { stdio: "pipe" });
-    built = fs.readFileSync(path.join(here, "dist", "index.html"), "utf8");
-  }
-  return built;
-};
+// Built in a temp copy, so a test run never touches the repo's own site/dist.
+let built, temp;
+after(() => { if (temp) fs.rmSync(temp, { recursive: true, force: true }); });
+function page() {
+  if (built) return built;
+  temp = fs.mkdtempSync(path.join(os.tmpdir(), "gv-site-"));
+  for (const name of fs.readdirSync(repo)) if (name !== "site" && name !== ".git") fs.symlinkSync(path.join(repo, name), path.join(temp, name));
+  const site = path.join(temp, "site");
+  fs.cpSync(here, site, { recursive: true, mode: fs.constants.COPYFILE_FICLONE, filter: (f) => f !== path.join(here, "dist") });
+  execFileSync(process.execPath, [path.join(site, "build.mjs")], { stdio: "pipe" });
+  return (built = fs.readFileSync(path.join(site, "dist", "index.html"), "utf8"));
+}
 const film = () => /<section class="wrap" id="film"[\s\S]*?<\/section>/.exec(page())[0];
 
 test("the page builds with every placeholder filled", () => {
@@ -131,8 +141,8 @@ test("the film's poster and captions are not in the page's first requests", () =
   assert.match(film(), /<noscript>[\s\S]*<video[^>]* poster=[\s\S]*<track [^>]*default>[\s\S]*<\/noscript>/, "without scripts it is a plain video with captions");
 });
 
-function runFilm({ phone = false, observer = true } = {}) {
-  const video = new El("video"), observers = [];
+function runFilm({ phone = false, observer = true, currentSrc = "" } = {}) {
+  const video = Object.assign(new El("video"), { currentSrc }), observers = [];
   for (const [, k, v] of /<video[^>]*>/.exec(film())[0].matchAll(/data-([\w-]+)="([^"]*)"/g)) video.dataset[k.replace(/-(\w)/g, (_, c) => c.toUpperCase())] = v;
   class IntersectionObserver {
     constructor(fn, opts) { Object.assign(this, { fn, opts, on: false }); observers.push(this); }
@@ -167,7 +177,15 @@ test("the one matching poster and the captions load when the film gets near", ()
   }
 });
 
-test("pressing play always brings the captions, and so does a browser with no observer", () => {
+test("the poster matches the cut the browser picked, even after a resize", () => {
+  for (const [phone, file, poster] of [[false, "gurus-vault-phone.mp4", "gurus-vault-poster-phone.jpg"], [true, "gurus-vault.mp4", "gurus-vault-poster.jpg"]]) {
+    const { video, observers: [io] } = runFilm({ phone, currentSrc: `https://gurus-vault.crisper.io/film/${file}` });
+    io.fn([{ isIntersecting: true }]);
+    loaded(video, `/film/${poster}`);
+  }
+});
+
+test("play, focus or hover attaches the default captions track early, and so does a browser with no observer", () => {
   for (const type of ["play", "focus", "pointerenter"]) {
     const { video } = runFilm();
     video.fire(type);
@@ -181,53 +199,4 @@ test("the stylesheet keeps the costly effects out", () => {
   assert.doesNotMatch(css, /feTurbulence|<filter|%3Cfilter/i);
   assert.doesNotMatch(/\nbody \{[^}]*\}/.exec(css)[0], /text-rendering/);
   assert.match(css, /h1, \.h2 \{ text-rendering: optimizeLegibility; \}/);
-});
-
-test("boards skipped below the fold are all laid out for a jump to a section", () => {
-  // Guessed heights above a target would land #faq thousands of pixels off on a phone.
-  assert.match(css, /main:not\(:has\(:target\)\) > \.wrap:nth-of-type\(n\+3\) \{ content-visibility: auto;/);
-  assert.equal(css.split("content-visibility").length, 2);
-});
-
-function runPanel({ hash = "", observer = true } = {}) {
-  const js = read("site", "src", "site.js");
-  const part = js.slice(js.indexOf("// ---------------------------------------------------- the panel"), js.indexOf("// ---------------------------------------------------- search"));
-  const mounts = [], observers = [];
-  const picks = ["raise-prices", "niche-down"].map((slug) => { const b = new El("button"); b.setAttribute("data-panel", slug); return b; });
-  const link = new El("a");
-  const found = { "#panels": { textContent: JSON.stringify({ "raise-prices": { n: 1 }, "niche-down": { n: 2 } }) }, "#room": new El("div"), "#panel": new El("section") };
-  class IntersectionObserver {
-    constructor(fn, opts) { Object.assign(this, { fn, opts }); observers.push(this); }
-    observe(el) { this.el = el; }
-    disconnect() { this.off = true; }
-  }
-  const window = { GurusRoom: { mount: (_, p) => { const m = { n: p.n, stopped: false, stop() { m.stopped = true; } }; mounts.push(m); return m; } } };
-  if (observer) window.IntersectionObserver = IntersectionObserver;
-  vm.runInNewContext(part, { window, location: { hash }, IntersectionObserver, $: (s) => found[s], all: (s) => (s === ".picker [data-panel]" ? picks : s === 'a[href^="#"]' ? [link] : []) });
-  return { mounts, observers, picks, link, found };
-}
-
-test("the room is built when someone gets near it, asks for it or jumps down the page", () => {
-  const near = runPanel();
-  assert.equal(near.mounts.length, 0);
-  assert.equal(near.observers[0].opts.rootMargin, "500px 0px");
-  assert.equal(near.observers[0].el, near.found["#panel"]);
-  near.observers[0].fn([{ isIntersecting: false }], near.observers[0]);
-  assert.equal(near.mounts.length, 0);
-  near.observers[0].fn([{ isIntersecting: true }], near.observers[0]);
-  near.picks[0].fire("focus");
-  assert.deepEqual(near.mounts.map((m) => m.n), [1], "built once");
-  assert.equal(near.observers[0].off, true);
-
-  for (const start of [{ hash: "#panel" }, { hash: "#faq" }, { observer: false }]) assert.equal(runPanel(start).mounts.length, 1);
-  const jump = runPanel();
-  jump.link.fire("click");
-  assert.equal(jump.mounts.length, 1);
-
-  const pick = runPanel();
-  pick.picks[1].fire("click");
-  assert.deepEqual(pick.mounts.map((m) => m.n), [2]);
-  assert.equal(pick.picks[1].getAttribute("aria-checked"), "true");
-  pick.observers[0].fn([{ isIntersecting: true }], pick.observers[0]);
-  assert.deepEqual(pick.mounts.map((m) => [m.n, m.stopped]), [[2, false]], "scrolling on keeps the meeting they picked");
 });

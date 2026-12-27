@@ -423,17 +423,15 @@ if (typeof window !== "undefined") {
   });
 
   // ---------------------------------------------------- the panel
-  var panels = null, roomEl = $("#room"), room = null;
+  var panels = JSON.parse($("#panels").textContent), roomEl = $("#room"), room = null;
   var picks = all(".picker [data-panel]");
   function show(slug) {
     if (room) room.stop();
-    panels = panels || JSON.parse($("#panels").textContent);
     room = window.GurusRoom.mount(roomEl, panels[slug], { heading: "h3" });
     picks.forEach(function (p) { var on = p.getAttribute("data-panel") === slug; p.setAttribute("aria-checked", on); p.tabIndex = on ? 0 : -1; });
   }
   picks.forEach(function (p, i) {
     p.addEventListener("click", function () { show(p.getAttribute("data-panel")); });
-    p.addEventListener("focus", first);
     p.addEventListener("keydown", function (e) {
       var d = e.key === "ArrowRight" || e.key === "ArrowDown" ? 1 : e.key === "ArrowLeft" || e.key === "ArrowUp" ? -1 : 0;
       if (!d) return;
@@ -442,14 +440,7 @@ if (typeof window !== "undefined") {
       n.focus(); show(n.getAttribute("data-panel"));
     });
   });
-  // The room is far below the fold, so it is built when someone gets near it.
-  // #room keeps its height until then. A jump down the page needs its real height first.
-  function first() { if (!room) show(picks[0].getAttribute("data-panel")); }
-  all('a[href^="#"]').forEach(function (a) { a.addEventListener("click", first); });
-  if (location.hash || !("IntersectionObserver" in window)) first();
-  else new IntersectionObserver(function (seen, io) {
-    if (seen.some(function (e) { return e.isIntersecting; })) { io.disconnect(); first(); }
-  }, { rootMargin: "500px 0px" }).observe($("#panel"));
+  show(picks[0].getAttribute("data-panel"));
 
   // ---------------------------------------------------- search
   const form = $("#ask"), input = $("#q"), status = $("#status"), results = $("#results");

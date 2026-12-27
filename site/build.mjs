@@ -339,7 +339,9 @@ async function main() {
     if (io) io.disconnect();
     var t = document.createElement("track");
     t.kind = "captions"; t.src = v.dataset.track; t.srclang = "en"; t.label = "English"; t.default = true;
-    v.poster = matchMedia("(max-width: 640px)").matches ? v.dataset.posterPhone : v.dataset.poster;
+    // The browser may have picked the cut before a resize, so the poster follows its pick.
+    var phone = v.currentSrc ? /-phone\\.mp4$/.test(v.currentSrc) : matchMedia("(max-width: 640px)").matches;
+    v.poster = phone ? v.dataset.posterPhone : v.dataset.poster;
     v.appendChild(t);
     v.removeAttribute("data-track");
   }
