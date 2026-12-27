@@ -330,8 +330,26 @@ async function main() {
       publisher: { "@type": "Organization", name: "Crisper", url: "https://crisper.io" } },
     { "@context": "https://schema.org", "@type": "FAQPage", mainEntity: faq.map((f) => ({ "@type": "Question", name: fill(f.q), acceptedAnswer: { "@type": "Answer", text: strip(fill(f.a)) } })) },
   ];
-  // Phones get the upright cut. The film loads only when someone presses play.
-  const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video><script>if (matchMedia("(max-width: 640px)").matches) document.currentScript.previousElementSibling.poster = "/film/gurus-vault-poster-phone.jpg";</script></div><p class="film-more"><a href="${POST}">Read the guide: how to get marketing advice in Claude Code you can check</a></p></div></section>`;
+  // Phones get the upright cut. The film loads only when someone presses play, and
+  // its one poster and its captions only when it is near the screen.
+  const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><div class="board tone-mesh video-board"><h2 id="video-h" class="h2">See it work in 48 seconds</h2><div class="window film"><video controls playsinline preload="none" data-poster="/film/gurus-vault-poster.jpg" data-poster-phone="/film/gurus-vault-poster-phone.jpg" data-track="/film/gurus-vault.vtt" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"></video><script>(function (v) {
+  var io;
+  function load() {
+    if (!v.dataset.track) return;
+    if (io) io.disconnect();
+    var t = document.createElement("track");
+    t.kind = "captions"; t.src = v.dataset.track; t.srclang = "en"; t.label = "English"; t.default = true;
+    // The browser may have picked the cut before a resize, so the poster follows its pick.
+    var phone = v.currentSrc ? /-phone\\.mp4$/.test(v.currentSrc) : matchMedia("(max-width: 640px)").matches;
+    v.poster = phone ? v.dataset.posterPhone : v.dataset.poster;
+    v.appendChild(t);
+    v.removeAttribute("data-track");
+  }
+  ["play", "focus", "pointerenter"].forEach(function (e) { v.addEventListener(e, load, { once: true }); });
+  if (!("IntersectionObserver" in window)) return load();
+  io = new IntersectionObserver(function (seen) { if (seen.some(function (e) { return e.isIntersecting; })) load(); }, { rootMargin: "400px 0px" });
+  io.observe(v);
+})(document.currentScript.previousElementSibling);</script><noscript><style>.film video[data-poster] { display: none; }</style><video controls playsinline preload="none" poster="/film/gurus-vault-poster.jpg" aria-label="Gurus Vault explainer, 48 seconds, with captions"><source media="(max-width: 640px)" src="/film/gurus-vault-phone.mp4" type="video/mp4"><source src="/film/gurus-vault.mp4" type="video/mp4"><track kind="captions" src="/film/gurus-vault.vtt" srclang="en" label="English" default></video></noscript></div><p class="film-more"><a href="${POST}">Read the guide: how to get marketing advice in Claude Code you can check</a></p></div></section>`;
 
   const html = fill(read(here, "src", "index.html"), {
     description: esc(description), css: read(here, "src", "site.css"), roomCss: block("room-css"), roomJs: block("room-js"),

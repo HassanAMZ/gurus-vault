@@ -12,10 +12,10 @@
 *, *::before, *::after { box-sizing: border-box; }
 html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
 body {
-  margin: 0; color: var(--ink); background-color: var(--canvas);
-  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='220' height='220' filter='url(%23n)'/%3E%3C/svg%3E");
+  /* The grain is a small opaque picture (64px, 1 KB): a live SVG noise filter is redrawn for every tile. */
+  margin: 0; color: var(--ink); background: var(--canvas) url("data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAEAAAABAAgMAAADXB5lNAAAADFBMVEXl5eLn5+Tp6ebr6+jxcF21AAADr0lEQVR42gXBTWybNRgA4JfDQOOA4JCpCWLSpqVjk8qNHXZrIYW0GlpC7MaeUviq2Kk9WmkSqZZy4ieZUrikzE7sqUCy2K2/rUVIZFO68ybGbUitlIkLEhnqJI4c4MTzwEA9coLjvbo6rKMTm3egk56q6nhH/1ZOhcEfqQ3QReUMe62ziezyczN7DtZsLt5Z84Syz/mDC05BdGiQR9NYNP2o9BgvAsft//A6VkhTiW/QCOI12lcvWE22xdZSoTgAsS8+FvIiJ+RlwdPkKiAsyWkSdlXsqWoWBPicNUdnmBUmlK8E9CM0FEJy/MR9hlee5TxHkHDt8rSk2eqe+2AbFR/C2yE4EblMQgmtj5VikIzebtHNMiE2l8ONy6Cj390OL4Tz9cCJd+uQVLzyzJvIJdWsUxGChZP5O15Mdmk+7+Zu6T6o+FpgJNPVBlMdEwx2Cx+r1MnDGuH7lXS1AT9L4Z2O9kgWZ0aH1IK5WMbyBHWX8JG7FyiHS1/FiRCrMJd3/zr+0jyYebaoyy7UqslpEmsHfIcuvEiHS6gUN73TBthsBWXrfLdXzMpP04nvAbmlxsqpB4e9WjfEnAZg7H1viJ3Kbb8rW1GSgJP3lohznrJ0nTC2AUGbAs9drabdohVuiAElpf82DgE5Km3yQAHKkG0sQ3mYX5WcohZkU23qFqwIrbVPXu89HwBJ5N8rfnPkSRufxygbwwTuBcTDlmY+UXRJDoy7Jmdys9NihosRBiujJpLKNBFO3g37FpoxwpGboJzr/lAsBfgu9TSV6aBX6zer75Qi0waqaYH2C/wEP44KencAdpBhvuO3mfqpwBGbhZGSFc2DfuwCkehIwqi7iMmQDcfmy0VPFwM88+XxUVrnmPNPvu705oGaINwV/KGy8cnJrDFw/2So9xDl8k1SPfcG4YAaXbS/fH1cOcUNS9Fl4JZEg+WjLxZE2Aq9txD8claMsD+GRxcKy2wmXgBh9YLeVbwhMx2Xtm04sKZ/wDQRuwyvZKwGfp4GyR1LaOZeYcUANKFcy4az/vQZ6VJ9B3HTcb32Vz5l0S1fYqtAalk7o9hEdq72p7hxm0CFyx+UZSGYvExZ3oUN9KuatoSpOTcZ78yuAEc3lzgT0uXCJj9OKKjKWJAubnXHN9oHd8l9WF5nJHHTYsTtfmBPNahWSaXUFM4MnxZL0T8UTDBd9hFuYCWvtblbBcNlVsZzG2MuJPfkMsSYW+/nWuP92uSMDregb7t9ZWWNTmNvrvu//wcZB+ZovM7jeAAAAABJRU5ErkJggg==");
   font-family: Geist, "Geist Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
-  font-size: 1rem; line-height: 1.5; -webkit-font-smoothing: antialiased; text-rendering: optimizeLegibility;
+  font-size: 1rem; line-height: 1.5; -webkit-font-smoothing: antialiased;
 }
 img { max-width: 100%; height: auto; }
 a { color: inherit; }
@@ -42,6 +42,7 @@ button { font: inherit; color: inherit; }
 .tone-mesh { color: #fff; background: radial-gradient(120% 90% at 0% 0%, #4a6bff 0%, rgba(74,107,255,0) 55%), radial-gradient(90% 80% at 100% 100%, #0b1c6e 0%, rgba(11,28,110,0) 60%), var(--blue); }
 
 /* ---- type */
+h1, .h2 { text-rendering: optimizeLegibility; }
 h1 { font-size: clamp(2.3rem, min(6.6vw, 10.5svh), 5.25rem); line-height: .98; font-weight: 500; letter-spacing: -.05em; text-wrap: balance; max-width: 12.5em; }
 .h2 { font-size: clamp(2rem, min(5vw, 9svh), 4rem); line-height: 1; font-weight: 500; letter-spacing: -.045em; text-wrap: balance; max-width: 15em; }
 .pill { display: inline-block; margin: 0 .04em; padding: 0 .32em .06em; border-radius: 999px; background: var(--lime); color: var(--ink); line-height: 1.02; transform: rotate(-2deg); }
@@ -67,7 +68,7 @@ h1 { font-size: clamp(2.3rem, min(6.6vw, 10.5svh), 5.25rem); line-height: .98; f
 .tone-mesh .btn-ghost:hover { background: rgba(255,255,255,.26); }
 
 /* ---- nav: flush bar on phones, floating pill from 640px, like crisper.io */
-.nav { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; gap: .5rem; height: 3.5rem; padding: 0 .75rem; background: rgba(250,250,251,.86); backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); border-bottom: 1px solid var(--line); }
+.nav { position: sticky; top: 0; z-index: 40; display: flex; align-items: center; gap: .5rem; height: 3.5rem; padding: 0 .75rem; background: rgba(250,250,251,.96); border-bottom: 1px solid var(--line); }
 .brand { display: inline-flex; align-items: center; gap: .55rem; margin-right: auto; font-size: 1.125rem; font-weight: 600; letter-spacing: -.03em; text-decoration: none; }
 .brand svg { width: 1.75rem; height: 1.75rem; }
 .nav nav { display: none; }
