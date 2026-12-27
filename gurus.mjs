@@ -387,7 +387,14 @@ function pickSection(sections, name, where) {
 const topicFile = (id) => at("topics", `${id}.md`);
 const topicFiles = () => [...walk("topics", "topic")].map(({ rel }) => path.relative("topics", rel).split(path.sep).join("/").replace(/\.md$/, ""));
 // topics.json saves opening or walking the pages, but the pages decide what exists.
-const topicIndex = () => (fs.existsSync(at("topics.json")) ? JSON.parse(fs.readFileSync(at("topics.json"), "utf8")).topics : []);
+let catalog;
+function topicIndex() {
+  if (!catalog) {
+    const rows = fs.existsSync(at("topics.json")) && JSON.parse(fs.readFileSync(at("topics.json"), "utf8"))?.topics;
+    catalog = Array.isArray(rows) ? rows : [];
+  }
+  return catalog;
+}
 
 // Takes pricing, marketing-and-sales/pricing, or a path to the page.
 function findTopic(ref) {
@@ -1057,7 +1064,7 @@ try {
   else if (cmd === "check") check(rest[0], opts);
   else if (cmd === "room") room(rest[0], opts);
   // The topic catalog avoids building or validating the full search index.
-  else if (cmd === "list" && rest[0] === "topics" && fs.existsSync(at("topics.json"))) write(list(rest[0], opts));
+  else if (cmd === "list" && rest[0] === "topics" && topicIndex().length) write(list(rest[0], opts));
   else if (cmd === "list") cached(opts, index => list(rest[0], opts, index), write);
   else if (cmd === "topic") { const links = linkStyle(opts); console.log(withLegend(topicPage(rest[0], opts, links), links)); }
   else if (cmd === "card") { const links = linkStyle(opts); console.log(withLegend(cardPage(rest[0], opts, links), links)); }
