@@ -51,20 +51,14 @@ const rows = (out) =>
     .filter(Boolean)
     .map((line) => JSON.parse(line));
 
-export function lookback(date) {
-  if (!date) return "";
-  const day = new Date(date.replace(/(....)(..)(..)/, "$1-$2-$3"));
-  day.setUTCDate(day.getUTCDate() - 14);
-  return day.toISOString().slice(0, 10).replaceAll("-", "");
-}
-
-// A routine run reads the last four weeks, just short of what a listing calls "1 month ago". Older gaps are for --since or --backfill.
+// A routine run reads the last four weeks, just short of what a listing calls "1 month ago", so whatever
+// one run misses the next can still pick up. Older gaps are for --since or --backfill.
 export function windowStart(newest, since, now = new Date()) {
   if (!newest) return "";
   if (since) return since;
-  const month = new Date(now);
-  month.setUTCDate(month.getUTCDate() - 28);
-  return [lookback(newest), month.toISOString().slice(0, 10).replaceAll("-", "")].sort().at(-1);
+  const start = new Date(now);
+  start.setUTCDate(start.getUTCDate() - 28);
+  return start.toISOString().slice(0, 10).replaceAll("-", "");
 }
 
 async function discover(e, { limit, backfill, since }, skip) {
@@ -190,7 +184,7 @@ export async function update(args) {
         if (await add(e, v, pages)) {
           added.set(e, added.get(e) + 1);
           console.log(e.slug, v.id, "written:", v.title);
-        } else skip(e)(v.id, "no teaching");
+        } else skip(e)(v.id, "no teaching confirmed as theirs");
         plan.cap--;
         refused = 0;
       } catch (err) {
@@ -459,12 +453,11 @@ async function add(e, v, pages) {
     fs.rmSync(dir, { recursive: true, force: true });
   }
   const raw = await model(e, v, lines);
-  if (raw.skip === true) {
+  if (raw.skip === true || (e.shared && !confirmsSpeaker(e.shared, raw.speakerEvidence, lines))) {
     pages.add(path.relative(root, cardFile(e)));
     fs.appendFileSync(cardFile(e), `\n<!-- reviewed: ${v.id} -->\n`);
     return false;
   }
-  if (e.shared) check(confirmsSpeaker(e.shared, raw.speakerEvidence, lines), "speaker unconfirmed");
   const n = validate(raw, lines, v.duration);
   const url = watch(v.id),
     duration = clock(v.duration);

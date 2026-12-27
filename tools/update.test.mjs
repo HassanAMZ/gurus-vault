@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { confirmsSpeaker, lookback, validate, latest, quoteError, windowStart } from "./update.mjs";
+import { confirmsSpeaker, validate, latest, quoteError, windowStart } from "./update.mjs";
 
 test("shared feeds need a named speaker in an actual caption fragment", () => {
   const lines = [{ text: "I am" }, { text: "Gia Laudi, welcome back." }];
@@ -14,16 +14,10 @@ test("shared feeds need a named speaker in an actual caption fragment", () => {
   assert.equal(confirmsSpeaker(["Gia"], "I am Giant", [{ text: "I am Giant" }]), false);
 });
 
-test("weekly retry window spans month and year boundaries", () => {
-  assert.equal(lookback("20270105"), "20261222");
-  assert.equal(lookback("20240314"), "20240229");
-  assert.equal(lookback(""), "");
-});
-
 test("a routine run reads a month at most, and --since or a new channel can go further", () => {
   const now = new Date("2027-01-20T12:00:00Z");
   assert.equal(windowStart("20230323", undefined, now), "20261223");
-  assert.equal(windowStart("20270118", undefined, now), "20270104");
+  assert.equal(windowStart("20270118", undefined, now), "20261223", "a new note must not hide older unread videos");
   assert.equal(windowStart("20270118", "20260101", now), "20260101");
   assert.equal(windowStart(undefined, undefined, now), "");
 });
