@@ -58,58 +58,29 @@ export function lookback(date) {
   return day.toISOString().slice(0, 10).replaceAll("-", "");
 }
 
-async function discover(e, limit, skip, backfill) {
+// A routine run reads the last 30 days. Older gaps are for --since or --backfill.
+export function windowStart(newest, since, now = new Date()) {
+  if (!newest) return "";
+  if (since) return since;
+  const month = new Date(now);
+  month.setUTCDate(month.getUTCDate() - 30);
+  return [lookback(newest), month.toISOString().slice(0, 10).replaceAll("-", "")].sort().at(-1);
+}
+
+async function discover(e, { limit, backfill, since }, skip) {
   const known = new Map(
     files(at("videos", e.slug)).map((f) => [f.slice(0, -3), /^date: (\d{8})$/m.exec(read(at("videos", e.slug, f)))?.[1] || ""]),
   );
   const newest = [...known.values()].sort().at(-1);
-  const cutoff = [backfill ? "" : lookback(newest), e.since?.replaceAll("-", "")].filter(Boolean).sort().at(-1) || "";
-  const cap = Math.min(backfill ?? limit ?? (newest ? Infinity : 15), e.max ?? Infinity);
+  const floor = e.since?.replaceAll("-", "") || "";
+  const cutoff = [backfill ? "" : windowStart(newest, since), floor].sort().at(-1);
+  const cap = Math.min(backfill ?? limit ?? 15, e.max ?? Infinity);
   const seen = new Set(known.keys());
   for (const [, id] of read(cardFile(e)).matchAll(/<!-- reviewed: ([\w-]{11}) -->/g)) seen.add(id);
-  const found = [],
-    ranked = [];
-  async function scan(list, channel, kind) {
-    let count = 0;
-    for (const { id, duration, live_status, view_count, upload_date } of list) {
-      if (typeof id !== "string" || !videoId.test(id)) continue;
-      if (!backfill && channel && known.get(id) && known.get(id) < cutoff) break;
-      if (seen.has(id) || (duration && duration < (e.minMinutes || 0) * 60) || ["is_live", "is_upcoming"].includes(live_status))
-        continue;
-      if (backfill) {
-        // Listings round ages down. Avoid spending the whole batch on old uploads.
-        // The exact date is checked again with the captions before any model call.
-        if (upload_date && upload_date < lookback(cutoff)) continue;
-        if (!Number.isFinite(view_count)) continue;
-        seen.add(id);
-        ranked.push({ id, channel, kind, views: view_count, cutoff });
-        continue;
-      }
-      seen.add(id);
-      try {
-        const [v] = rows(
-          await yt("--no-playlist", "--print", "%(.{title,upload_date,duration,availability,live_status})j", watch(id)),
-        );
-        const date = v?.upload_date;
-        check(/^\d{8}$/.test(date) && typeof date === "string", "no upload date");
-        if (date < cutoff) {
-          if (channel) break;
-          continue;
-        }
-        check(!v.availability || v.availability === "public", "non-public");
-        check(
-          Number.isFinite(v.duration) && v.duration > 0 && !["is_live", "is_upcoming"].includes(v.live_status),
-          "not finished",
-        );
-        if (v.duration < (e.minMinutes || 0) * 60) continue;
-        found.push({ id, date, channel, kind, title: v.title, duration: v.duration });
-        if (++count >= cap && channel) break;
-      } catch (err) {
-        skip(id, err.message);
-        if (err.message.includes("rate limited")) throw err;
-      }
-    }
-  }
+  // Chosen by hand, so only the expert's own start date applies.
+  const chosen = (e.videos || []).filter((id) => !seen.has(id)).map((id) => ({ id, channel: "", kind: "video", cutoff: floor }));
+  for (const v of chosen) seen.add(v.id);
+  const found = [];
   for (const channel of e.channels)
     for (const tab of e.tabs || ["videos", "streams"]) {
       check(/^@[\p{L}\p{N}._-]+$/u.test(channel) && ["videos", "streams"].includes(tab), "invalid channel or tab");
@@ -117,25 +88,42 @@ async function discover(e, limit, skip, backfill) {
         const list = rows(
           await yt(
             "--flat-playlist",
-            ...(backfill && e.since ? ["--extractor-args", "youtubetab:approximate_date"] : []),
+            // Nobody posts 100 videos in a month, so a routine run needs only the top of the list.
+            ...(backfill || since ? [] : ["--playlist-end", "100"]),
+            "--extractor-args",
+            "youtubetab:approximate_date",
             "--print",
             "%(.{id,duration,live_status,view_count,upload_date})j",
             `https://www.youtube.com/${channel}/${tab}`,
           ),
         );
-        await scan(list, channel, tab === "streams" ? "stream" : "video");
+        for (const { id, duration, live_status, view_count, upload_date } of list) {
+          if (typeof id !== "string" || !videoId.test(id) || seen.has(id)) continue;
+          if ((duration && duration < (e.minMinutes || 0) * 60) || ["is_live", "is_upcoming"].includes(live_status)) continue;
+          // Listings round ages down, so a video dated before the window is truly older.
+          // The exact date is checked again with the captions before any model call.
+          if (upload_date && upload_date < lookback(cutoff)) continue;
+          if (backfill && !Number.isFinite(view_count)) continue;
+          seen.add(id);
+          found.push({ id, channel, kind: tab === "streams" ? "stream" : "video", cutoff, views: view_count, listed: upload_date || "" });
+        }
       } catch (err) {
         if (err.message.includes("rate limited")) throw err;
         skip(channel + "/" + tab, err.message);
       }
     }
-  if (backfill) return ranked.sort((a, b) => b.views - a.views).slice(0, cap);
-  await scan(
-    (e.videos || []).map((id) => ({ id })),
-    "",
-    "video",
+  if (backfill) return found.sort((a, b) => b.views - a.views).slice(0, cap);
+  return [...chosen, ...found.sort((a, b) => b.listed.localeCompare(a.listed))].slice(0, cap);
+}
+
+// Runs a job for each item, a few at a time. A job that returns false stops the rest.
+async function pool(items, size, job) {
+  const queue = [...items];
+  await Promise.all(
+    Array.from({ length: size }, async () => {
+      while (queue.length) if ((await job(queue.shift())) === false) queue.length = 0;
+    }),
   );
-  return found.sort((a, b) => b.date.localeCompare(a.date)).slice(0, cap);
 }
 
 export async function update(args) {
@@ -145,6 +133,7 @@ export async function update(args) {
       backfill: { type: "string" },
       expert: { type: "string" },
       limit: { type: "string" },
+      since: { type: "string" },
       "dry-run": { type: "boolean" },
     },
   });
@@ -152,47 +141,50 @@ export async function update(args) {
   check(limit === undefined || (Number.isSafeInteger(limit) && limit > 0), "invalid limit");
   const backfill = values.backfill === undefined ? undefined : Number(values.backfill);
   check(backfill === undefined || (Number.isSafeInteger(backfill) && backfill > 0 && !limit), "use --backfill N or --limit N");
-  const queue = experts.filter((e) => values.expert === undefined || e.slug === values.expert);
-  check(queue.length && queue.every((e) => slug.test(e.slug)), "unknown expert");
-  const pages = new Set();
-  async function worker() {
-    while (queue.length) {
-      const e = queue.shift();
-      const skip = (id, reason) => console.log(e.slug, id, "skipped:", reason);
-      let videos;
-      try {
-        videos = await discover(e, limit, skip, backfill);
-      } catch (err) {
-        skip("remaining entries", err.message);
-        continue;
-      }
-      if (values["dry-run"]) {
-        console.log(
-          e.slug,
-          videos.length,
-          videos.map((v) => (backfill ? v.id + " (" + v.views + " views)" : v.id)).join(" "),
-          e.channels.length ? "" : e.videos ? "(selected IDs)" : "(no source)",
-        );
-        continue;
-      }
-      let added = 0;
-      for (const v of videos) {
-        try {
-          if (await add(e, v, pages)) added++;
-          else skip(v.id, "no teaching");
-        } catch (err) {
-          skip(v.id, err.message);
-          if (err.message.includes("rate limited")) break;
-        }
-      }
-      console.log(e.slug, added, "added");
+  check(values.since === undefined || (/^\d{4}-\d{2}-\d{2}$/.test(values.since) && !backfill), "use --since YYYY-MM-DD, without --backfill");
+  const since = values.since?.replaceAll("-", "");
+  const chosen = experts.filter((e) => values.expert === undefined || e.slug === values.expert);
+  check(chosen.length && chosen.every((e) => slug.test(e.slug)), "unknown expert");
+  const limited = (err) => err.message.includes("rate limited");
+  const skip = (e) => (id, reason) => console.log(e.slug, id, "skipped:", reason);
+
+  const plans = new Map();
+  await pool(chosen, 5, async (e) => {
+    try {
+      plans.set(e, await discover(e, { limit, backfill, since }, skip(e)));
+    } catch (err) {
+      skip(e)("listing", err.message);
+      if (limited(err)) return false;
     }
+  });
+  if (values["dry-run"]) {
+    for (const [e, videos] of plans)
+      console.log(
+        e.slug,
+        videos.length,
+        videos.map((v) => (backfill ? v.id + " (" + v.views + " views)" : v.id)).join(" "),
+        e.channels.length ? "" : e.videos ? "(selected IDs)" : "(no source)",
+      );
+    return;
   }
-  await Promise.all([worker(), worker(), worker()]);
-  if (!values["dry-run"]) {
-    refresh();
-    console.log(pages.size, "pages changed", [...pages].join(" "));
-  }
+  const pages = new Set(),
+    added = new Map([...plans.keys()].map((e) => [e, 0]));
+  // Take turns between experts, so a busy channel does not hold up the rest when a limit cuts the run short.
+  const jobs = [...plans].flatMap(([e, videos]) => videos.map((v, turn) => ({ e, v, turn }))).sort((a, b) => a.turn - b.turn);
+  await pool(jobs, 3, async ({ e, v }) => {
+    try {
+      if (await add(e, v, pages)) {
+        added.set(e, added.get(e) + 1);
+        console.log(e.slug, v.id, "written:", v.title);
+      } else skip(e)(v.id, "no teaching");
+    } catch (err) {
+      skip(e)(v.id, err.message);
+      if (limited(err)) return false;
+    }
+  });
+  for (const [e, n] of added) console.log(e.slug, n, "added");
+  refresh();
+  console.log(pages.size, "pages changed", [...pages].join(" "));
 }
 
 function markdown(dir) {
@@ -263,9 +255,9 @@ async function captions(e, v, dir) {
         "--ignore-config",
         "--no-playlist",
         "--skip-download",
-        ...(v.views === undefined
-          ? []
-          : ["--no-simulate", "--print", "%(.{title,upload_date,duration,availability,live_status})j"]),
+        "--no-simulate",
+        "--print",
+        "%(.{title,upload_date,duration,availability,live_status})j",
         "--write-subs",
         "--write-auto-subs",
         "--sub-langs",
@@ -278,16 +270,14 @@ async function captions(e, v, dir) {
       ],
       dir,
     );
-    if (v.views !== undefined) {
-      const [info] = rows(metadata);
-      check(info?.availability === "public" && !["is_live", "is_upcoming"].includes(info.live_status), "unavailable");
-      check(
-        typeof info.upload_date === "string" && /^\d{8}$/.test(info.upload_date) && info.upload_date >= v.cutoff,
-        "outside date window",
-      );
-      check(Number.isFinite(info.duration) && info.duration >= (e.minMinutes || 0) * 60, "too short");
-      Object.assign(v, { date: info.upload_date, title: info.title, duration: info.duration });
-    }
+    const [info] = rows(metadata);
+    check(info?.availability === "public" && !["is_live", "is_upcoming"].includes(info.live_status), "unavailable");
+    check(
+      typeof info.upload_date === "string" && /^\d{8}$/.test(info.upload_date) && info.upload_date >= v.cutoff,
+      "outside date window",
+    );
+    check(Number.isFinite(info.duration) && info.duration > 0 && info.duration >= (e.minMinutes || 0) * 60, "too short");
+    Object.assign(v, { date: info.upload_date, title: info.title, duration: info.duration });
     const file = fs.readdirSync(dir).find((f) => f.endsWith(".json3"));
     if (!file) continue;
     const lines = [];
