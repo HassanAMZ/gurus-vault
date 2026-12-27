@@ -10,6 +10,7 @@ Identify target buyers and tailor messages to the segments that matter. · [Harr
 
 ## Latest
 
+- 2026-11-29 · **Joanna Wiebe (Copyhackers)** · If clients refuse higher prices, check whether you are selling a sophisticated solution to an unsophisticated market. Target the more sophisticated slice of the same niche, such as buyers who already use a CRM and follow up on leads. ([6:04](../../videos/joanna-wiebe/-FVKMaf1n90.md) [▶](https://www.youtube.com/watch?v=-FVKMaf1n90&t=364s))
 - 2026-10-11 · **Steven Baterina** · Pick one specific person and make every video for them, mapping their desires, pains and beliefs before choosing any ideas. ([0:59](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=59s))
 - 2026-09-03 · **Steven Baterina** · Before opening a design file, define who will see the thumbnail and what their world looks like, then choose visual elements that person will instantly recognize. ([0:32](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=32s))
 - 2025-03-12 · **Georgiana Laudi** · Run homepage teardowns as a live dialogue with the person responsible for the page, asking who it targets and what the team knows about those buyers. ([38:32](../../videos/georgiana-laudi/64BfRPcSN9M.md) [▶](https://www.youtube.com/watch?v=64BfRPcSN9M&t=2312s))

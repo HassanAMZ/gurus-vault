@@ -1,13 +1,13 @@
 ---
 guru: joanna-wiebe
 channels: [@joanna-wiebe]
-videos: 20
+videos: 21
 built: 2026-12-22
 ---
 
 # Joanna Wiebe (Copyhackers)
 
-Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells · from 20 videos and streams · [all gurus](../README.md)
+Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells · from 21 videos and streams · [all gurus](../README.md)
 
 ## Latest
 

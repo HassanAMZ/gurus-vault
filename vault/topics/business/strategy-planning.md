@@ -13,6 +13,7 @@ Setting goals, prioritizing and sequencing what to work on · [Theo Browne](../.
 - 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Keep a written not-to-do list for unproven ideas. An idea earns your attention only when it is worth more than pitching back-end offers and selling and delivering front-end ones. ([21:16](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1276s))
 - 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Ask what is blocking growth right now. If leads arrive but revenue lags, fix the offer and price; if leads are short, work on those. Also check whether you are known for the wrong thing. ([10:28](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=628s))
 - 2026-12-08 · **Ben Heath (Heath Media)** · Use one campaign per service, offer or product range, but if the formula gives about one ad set, advertise only your main offer, usually the most profitable or best seller. Add other offers after scaling it profitably. ([6:10](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=370s))
+- 2026-11-29 · **Joanna Wiebe (Copyhackers)** · Before adding a service, ask whether it solves a big client problem or earns much more than your current offers. If the current front-end offer is not exhausted and the new idea is merely interesting, drop it. ([10:52](../../videos/joanna-wiebe/-FVKMaf1n90.md) [▶](https://www.youtube.com/watch?v=-FVKMaf1n90&t=652s))
 
 ## December 2026 update
 

@@ -10,6 +10,10 @@ Structure pages and hero sections so visitors quickly understand a relevant offe
 
 # Design landing pages and homepages
 
+## Latest
+
+- 2026-12-02 · **Jon Loomer** · Check that the landing page delivers on the ad's promise, loads quickly, looks professional and makes purchasing easy. ([6:05](../../videos/jon-loomer/zrbBgO7KUEI.md) [▶](https://www.youtube.com/watch?v=zrbBgO7KUEI&t=365s))
+
 ## December 2026 update
 
 - **Michal Malewicz** · Treat flashy interactive 3D hero scenes and shader animations that hide weak messaging as 'pretty slop'—even more damaging than ugly slop because they cost more while still hurting conversions. ([0:00](../../videos/michal-malewicz/iEw_jwQGr5s.md) [▶](https://www.youtube.com/watch?v=iEw_jwQGr5s))

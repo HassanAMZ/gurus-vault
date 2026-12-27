@@ -13,6 +13,7 @@ Free offers and giveaways that capture leads · [Caleb Ralston](../../cards/cale
 ## Latest
 
 - 2026-12-09 · **Jon Loomer** · Offer a lead magnet people actually want and tie it tightly to an upsell. If the offer is only a quote or call, use copy and creative to make it feel essential. ([5:32](../../videos/jon-loomer/YFenekFn6kk.md) [▶](https://www.youtube.com/watch?v=YFenekFn6kk&t=332s))
+- 2026-11-29 · **Joanna Wiebe (Copyhackers)** · Give referred leads a useful next step before a call, and consider charging for it when your buyers have money but ignore freebies. ([35:10](../../videos/joanna-wiebe/-FVKMaf1n90.md) [▶](https://www.youtube.com/watch?v=-FVKMaf1n90&t=2110s))
 - 2024-09-07 · **Josh Steinberg (WellnessLeads)** · In local Facebook groups, give value instead of repeatedly promoting yourself: offer a free skin-care guide to commenters, recruit treatment models or answer relevant questions. ([18:24](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=1104s))
 - 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Run a giveaway worth hundreds of dollars two to four times a year, with entry by story repost or tagging friends. Message every non-winner a discount, such as 20% off, or bonuses with a purchase, and follow the platform's giveaway rules. ([9:21](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=561s))
 

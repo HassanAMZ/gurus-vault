@@ -134,3 +134,17 @@ Question the workflow → eliminate unnecessary work → simplify → accelerate
 <!-- reviewed: R1EqUVzF-aM -->
 
 <!-- reviewed: _2e4whjfeaQ -->
+
+<!-- reviewed: 4xajcXZUs34 -->
+
+<!-- reviewed: Muh5k1W-RUA -->
+
+<!-- reviewed: CFxQa0ObohQ -->
+
+<!-- reviewed: R7X0CPiR7h0 -->
+
+<!-- reviewed: 25jss1KgnJA -->
+
+<!-- reviewed: xlAyrd3P5tw -->
+
+<!-- reviewed: ZKpDm9jeJXE -->
