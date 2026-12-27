@@ -8,6 +8,11 @@ built: 2026-11-11
 
 Help search systems discover, access, and index important pages through sound technical foundations. · [Mike King](../../cards/mike-king.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md) · [Kevin Indig](../../cards/kevin-indig.md)
 
+## Latest
+
+- 2026-12-18 · **Glenn Gabe** · Watch indexing counts in Search Console and investigate as soon as they start falling, especially when URLs move into crawled or discovered but not indexed. ([18:03](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1083s))
+- 2026-12-18 · **Glenn Gabe** · On large sites, track both crawled-not-indexed and discovered-not-indexed over time, and treat a shift from the first to the second as a sign the problem is not being fixed. ([7:35](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=455s))
+
 ## In short
 
 - **Allowing a crawler is not enough: verify that it can read the main content.** A successful fetch may expose only a title and footer when the page depends on JavaScript; improve access to the actual website rather than relying on separate AI-only files. ([7:13](../../videos/glenn-gabe/HtFyE5C_A8c.md) [▶](https://www.youtube.com/watch?v=HtFyE5C_A8c&t=433s)) ([4:08](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=248s)) ([31:12](../../videos/lily-ray/DKAGf2lk488.md) [▶](https://www.youtube.com/watch?v=DKAGf2lk488&t=1872s))

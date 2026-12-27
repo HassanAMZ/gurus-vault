@@ -12,6 +12,7 @@ Building routines, consistency and work ethic that compound · [Ava (Personal Br
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Keep doing marketing that is working even when it bores you, and turn whatever keeps you from doing it into content. ([12:24](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=744s))
 - 2026-12 · **Ava (Personal Brand Launch)** · Build a 'Default Reel'—one low-effort, repeatable outline of work you already do every day paired with a proven viral hook. ([0:00](../../videos/ava/tdhgy5BsiCE.md) [▶](https://www.youtube.com/watch?v=tdhgy5BsiCE))
 - 2026-12 · **Alex Hormozi** · Apply sheer volume to a single proven acquisition lever rather than hunting for a magic bullet. ([12:12](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=732s))
 - 2026-12 · **Ava (Personal Brand Launch)** · Pick a posting volume (easy, moderate or hard) and a fixed schedule; the days don't matter, consistency does. ([3:33](../../videos/ava/i4p73WBedek.md) [▶](https://www.youtube.com/watch?v=i4p73WBedek&t=213s))

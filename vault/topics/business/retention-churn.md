@@ -12,6 +12,7 @@ Keeping customers longer, reducing churn and winning back lapsed users · [Alex 
 
 ## Latest
 
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · If you sell services, keep visible signs of AI out of anything clients or their customers see, including captions, edits and thumbnails. Assume clients already expect you to use AI behind the scenes, and don't rely on a contract to keep them. ([1:57](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=117s))
 - 2026-12 · **Alex Hormozi** · Focus on keeping customers from leaving rather than endlessly replacing churned customers with new sales. ([0:30](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=30s))
 - 2026-12 · **Alex Hormozi** · Target industries with structurally low churn and at least 90% year-over-year revenue retention instead of relying solely on retention tactics. ([2:03](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=123s))
 - 2026-12 · **Alex Hormozi** · Fix retention and input-output unit economics before pitching investors rather than complaining about lack of capital. ([22:36](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=1356s))

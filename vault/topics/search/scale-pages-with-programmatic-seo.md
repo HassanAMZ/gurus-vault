@@ -10,6 +10,11 @@ Plan repeatable page creation around useful data and distinct search needs. · [
 
 # Scale pages with programmatic SEO
 
+## Latest
+
+- 2026-12-18 · **Glenn Gabe** · If you use programmatic pages, supplement the assembled data with your own data, analysis, images or video that genuinely helps users. ([17:28](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1048s))
+- 2026-12-18 · **Glenn Gabe** · Launch large page sets in stages: publish a small group, let it get indexed and rank well, then expand gradually while checking results. Leave out categories and part pages you do not need indexed. ([16:54](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1014s))
+
 ## In short
 
 - Scale only when each page contributes original information or meaningful additional value; multiplying templates, AI passages, or translations is not enough. ([4:35](../../videos/glenn-gabe/Bm1TJ-euaRY.md) [▶](https://www.youtube.com/watch?v=Bm1TJ-euaRY&t=275s)) ([case](../../cases/glenn-gabe/aHd4Sdll-xM-an-unnamed-multilingual-programmatic-content-site-3.md), [16:18](../../videos/glenn-gabe/aHd4Sdll-xM.md) [▶](https://www.youtube.com/watch?v=aHd4Sdll-xM&t=978s))

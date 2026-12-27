@@ -1,20 +1,24 @@
 ---
 guru: ben-heath
 channels: [@BenHeath]
-videos: 17
+videos: 20
 built: 2026-12-22
 ---
 
 # Ben Heath (Heath Media)
 
-Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure · from 17 videos and streams · [all gurus](../README.md)
+Meta ads for lead generation and local businesses: small budgets, instant forms vs website forms, lead quality, creative testing, campaign structure · from 20 videos and streams · [all gurus](../README.md)
 
 ## Latest
 
+- 2026-12-22 · **Ben Heath (Heath Media)** · If you are using the wrong event, pause the existing campaign, duplicate it, change the conversion event in the copy, and run that, allowing for a few volatile days. ([6:17](../videos/ben-heath/QF5QI3llQzY.md) [▶](https://www.youtube.com/watch?v=QF5QI3llQzY&t=377s))
+- 2026-12-22 · **Ben Heath (Heath Media)** · Use about 10 conversions per week as the cutoff: at 10 or more, optimize for the lower-funnel event; below that, move up a step, such as from purchase to initiate checkout or add to cart, or from booked call to lead. ([3:09](../videos/ben-heath/QF5QI3llQzY.md) [▶](https://www.youtube.com/watch?v=QF5QI3llQzY&t=189s))
+- 2026-12-15 · **Ben Heath (Heath Media)** · If you run lead campaigns, test a lookalike audience built from people who became paying customers. If you optimize for purchases, hold off for now. ([16:51](../videos/ben-heath/Es2xtQcfH-I.md) [▶](https://www.youtube.com/watch?v=Es2xtQcfH-I&t=1011s))
+- 2026-12-15 · **Ben Heath (Heath Media)** · Build the source audience from data Meta lacks, ideally a customer list exported from your CRM or email platform, instead of Instagram followers or Facebook video viewers. ([9:11](../videos/ben-heath/Es2xtQcfH-I.md) [▶](https://www.youtube.com/watch?v=Es2xtQcfH-I&t=551s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Aim for 20 or more good ads per ad set, mixing statics, carousels and video styles such as founder-led, user-generated, testimonial and animated. Do not delay a launch if you have fewer. ([15:20](../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=920s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Cap live ad sets by dividing weekly Meta budget by average cost per conversion, then dividing by 50. If the result is a fraction below one, run one; at about 1.3, still run one. ([2:47](../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=167s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · Local businesses should set their radius by how far customers will travel or how far they will go to a job; businesses serving a whole country should target all of it, not just the wealthiest city. ([38:07](../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=2287s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · Set a starting budget you can afford to lose but that would sting a little, scaled to the size of your business. ([33:21](../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=2001s))
-- 2024-01-16 · **Ben Heath (Heath Media)** · Return about a day after setup and compare the events in Events Manager with another source such as Google Analytics, looking for similar rather than identical numbers. ([11:34](../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=694s))
-- 2024-01-16 · **Ben Heath (Heath Media)** · Do not stop at the base pixel; set up specific conversion events for the actions you want, such as a lead or purchase. ([6:43](../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=403s))
 
 ## Who they are
 

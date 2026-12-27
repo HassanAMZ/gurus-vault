@@ -10,14 +10,14 @@ Using AI, prompting, agents and software in the business · [Theo Browne](../../
 
 ## Latest
 
+- 2026-12-23 · **Jon Loomer** · Learn AI by doing basic, low-risk work such as text, images and repetitive tasks, and look critically at early results that impress you. ([1:45](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=105s))
+- 2026-12-23 · **Jon Loomer** · Don't rely on AI as the subject expert on fast-changing topics, especially in fields where you can't spot the errors yourself. ([1:13](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=73s))
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Use AI for complex work you hate, such as digging through a large pile of data, then do the thinking yourself. Avoid jobs where it goes off alone and returns with finished conclusions. ([10:29](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=629s))
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Map your process and circle the parts you are bad at, dislike or find technically complicated. For each, ask whether to hire AI or a human, and leave AI out if you are unsure. ([10:01](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=601s))
 - 2026-12 · **Theo Browne** · Encode step-by-step workflows, not hardcoded worker counts, swarm skills, or fake persona roles. ([22:30](../../videos/theo-browne/XR8DKGE-fMM.md) [▶](https://www.youtube.com/watch?v=XR8DKGE-fMM&t=1350s))
 - 2026-12 · **Theo Browne** · Write skill descriptions purely as natural-language trigger phrases and avoid slash-only disable-model-invocation flags. ([8:11](../../videos/theo-browne/oOSVfJ3PUIs.md) [▶](https://www.youtube.com/watch?v=oOSVfJ3PUIs&t=491s))
 - 2026-12 · **Theo Browne** · For active stale threads, rebase onto origin/main first and return a 15-second 4-part ELI5 brief with no commit logs. ([12:49](../../videos/theo-browne/oOSVfJ3PUIs.md) [▶](https://www.youtube.com/watch?v=oOSVfJ3PUIs&t=769s))
 - 2026-12 · **Theo Browne** · Ask a personal agent with email/business context: "I have 20 minutes—what are the most effective things I could do right now?". ([10:34](../../videos/theo-browne/UJMrCTgJi0I.md) [▶](https://www.youtube.com/watch?v=UJMrCTgJi0I&t=634s))
-- 2026-12 · **Alex Hormozi** · If you use AI all day and aren't making more money, you have a strategy problem: you are doing irrelevant work faster. ([2:05](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=125s))
-- 2026-12 · **Theo Browne** · Before bold work, give agents everything they need to verify it: run the app, click through it, and use realistic data. ([5:39](../../videos/theo-browne/DkNUoPbqdQ4.md) [▶](https://www.youtube.com/watch?v=DkNUoPbqdQ4&t=339s))
-- 2026-10-11 · **Steven Baterina** · Before remaking a popular topic, run competitor transcripts through AI acting as your ideal viewer to find gaps, and read the comments for unanswered questions. ([47:54](../../videos/steven-baterina/WzOf9HQ7ITw.md) [▶](https://www.youtube.com/watch?v=WzOf9HQ7ITw&t=2874s))
-- 2025-01-14 · **Ben Heath (Heath Media)** · Review every AI-generated line, image and enhancement before using it, and reject anything that misdescribes the offer or suits a product better than a service. ([57:57](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=3477s))
 
 ## In short
 

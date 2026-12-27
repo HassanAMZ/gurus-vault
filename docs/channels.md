@@ -2,7 +2,7 @@
 
 Checked December 22, 2026. The links below open the channels’ About pages. Channel addresses for the updater live in [experts.json](../vault/experts.json). Use the videos and streams tabs only. A playlist of guest appearances does not make the other channels sources.
 
-Run `node gurus.mjs update --expert josh-braun --backfill 5 --dry-run` to see the five most viewed missing candidates across that expert’s feeds. Remove `--dry-run` to read them. View counts come from YouTube listings. The number is a ceiling. Date limits, missing captions, stale news and uncertain speakers can reduce the number of notes. Weekly updates look back 14 days before the newest note so delayed captions get another chance. A rate limit stops that expert for the run.
+Run `node gurus.mjs update --expert josh-braun --backfill 5 --dry-run` to see the five most viewed missing candidates across that expert’s feeds. Remove `--dry-run` to read them. View counts come from YouTube listings. The number is a ceiling. Date limits, missing captions, stale news and uncertain speakers can reduce the number of notes. Weekly updates look back four weeks, so delayed captions and anything a rate limit cut off get another chance, and an expert with only old notes does not bring in years of uploads. Use `--since` or `--backfill` for those. Three refusals in a row stop the run; the next one picks up the rest.
 
 ## Personal channels
 

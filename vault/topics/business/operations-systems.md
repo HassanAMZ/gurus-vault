@@ -10,6 +10,7 @@ SOPs, automation, workflows, vendors and project management · [Theo Browne](../
 
 ## Latest
 
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · Favor a back-end offer that several clients can buy over a different add-on for each one, then hire one team to deliver it. ([19:01](../../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=1141s))
 - 2024-08-22 · **Graydon Ursel (Forever Booked)** · Call a hot lead immediately, text to arrange a time if there is no answer, and return them to AI follow-up if they go silent again. ([6:52](../../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=412s))
 - 2024-01-16 · **Ben Heath (Heath Media)** · On platforms other than WordPress, look for a partner integration first; if none exists and you are not technical, pay a freelancer a small amount to install the code. ([12:15](../../videos/ben-heath/WazafPAYdOo.md) [▶](https://www.youtube.com/watch?v=WazafPAYdOo&t=735s))
 - 2022-03-15 · **Graydon Ursel (Forever Booked)** · Have a real person own replies and follow up over the next couple of days, including with patients who say they need to think about it. ([5:26](../../videos/graydon-ursel/4HQI_WdBros.md) [▶](https://www.youtube.com/watch?v=4HQI_WdBros&t=326s))

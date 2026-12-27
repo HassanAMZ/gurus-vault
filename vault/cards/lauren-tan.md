@@ -1,13 +1,18 @@
 ---
 guru: lauren-tan
 channels: [@laurentanpoteto, @potetotes]
-videos: 0
+videos: 1
 built: 2026-12-12
 ---
 
 # Lauren Tan (@poteto)
 
 AI engineering · [Primary sources](lauren-tan-sources.md) · [All gurus](../README.md)
+
+## Latest
+
+- 2026-11-17 · **Lauren Tan (@poteto)** · Layer formal and property-based checks onto runtime verification for difficult behavior. Her team model-checks cross-device notification flows in TLA+, uses Lean for virtualization algorithms, and tries property-based testing on UIs. ([10:47](../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=647s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Ban nearly all code comments if agents use them to excuse quick fixes, and write lint errors that direct the agent to the root cause. ([8:13](../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=493s))
 
 ## Who they are
 
@@ -28,3 +33,5 @@ The [Atlas feature map](https://github.com/poteto/verification-skill-example/blo
 ## Look deeper
 
 [Testing and debugging](../topics/ai-engineering/testing-and-debugging.md) · [Architecture and software design](../topics/ai-engineering/architecture-and-software-design.md) · [Agent harnesses](../topics/ai-engineering/agent-harnesses.md) · [Design interactions and interface states](../topics/design/interaction-and-interface-states.md) · [Code review](../topics/ai-engineering/code-review.md)
+
+<!-- reviewed: Fnq63Zy8XOo -->

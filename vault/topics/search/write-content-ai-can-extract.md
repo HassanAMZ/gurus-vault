@@ -10,6 +10,7 @@ Structure clear, self-contained explanations that search and AI systems can read
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Answer detailed questions in equal detail, covering constraints such as budget, location, timing and past experience. ([8:59](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=539s))
 - 2025-12-10 · **Neil Patel** · Make your own pages easy to cite with clear headers, bullets, tables, schema markup, current updates with visible dates, and case studies or data that support your services. ([7:53](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=473s))
 
 ## In short

@@ -8,6 +8,10 @@ built: 2026-11-13
 
 Choose clear inputs and labels while preventing errors and supporting recovery. · [Michal Malewicz](../../cards/michal-malewicz.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2026-12-09 · **Jon Loomer** · List the specific traits of your bad leads, address the poor fit in copy, creative and form, and add qualifying questions that screen people out before a lead is registered. ([3:37](../../videos/jon-loomer/YFenekFn6kk.md) [▶](https://www.youtube.com/watch?v=YFenekFn6kk&t=217s))
+
 ## In short
 
 - **Keep labels persistent and attached to their own field.** Use real labels, not placeholder-only ones. Put each label closer to its input than to the field above (for example, an 8pt label gap and 24–32pt between groups). Make the gaps between sections larger still. ([0:34](../../videos/refactoring-ui/nJzKi6oIvBA.md) [▶](https://www.youtube.com/watch?v=nJzKi6oIvBA&t=34s)) ([0:31](../../videos/refactoring-ui/5gdYHlYAKDY.md) [▶](https://www.youtube.com/watch?v=5gdYHlYAKDY&t=31s)) ([45:16](../../videos/michal-malewicz/ThmHV38Ecqk.md) [▶](https://www.youtube.com/watch?v=ThmHV38Ecqk&t=2716s)) ([6:42](../../videos/michal-malewicz/i3eTxLbz9N8.md) [▶](https://www.youtube.com/watch?v=i3eTxLbz9N8&t=402s)) ([3:04](../../videos/refactoring-ui/BMHUKij1yUE.md) [▶](https://www.youtube.com/watch?v=BMHUKij1yUE&t=184s)) ([3:52:25](../../videos/michal-malewicz/w2mNSOWiZbU.md) [▶](https://www.youtube.com/watch?v=w2mNSOWiZbU&t=13945s)) ([3:57:58](../../videos/michal-malewicz/Kqg3vN1ms2E.md) [▶](https://www.youtube.com/watch?v=Kqg3vN1ms2E&t=14278s)) ([1:02](../../videos/refactoring-ui/5gdYHlYAKDY.md) [▶](https://www.youtube.com/watch?v=5gdYHlYAKDY&t=62s))

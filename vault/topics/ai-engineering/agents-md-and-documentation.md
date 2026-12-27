@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Writing docs and instruction files that agents and humans can follow · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-11-17 · **Lauren Tan (@poteto)** · Ban nearly all code comments if agents use them to excuse quick fixes, and write lint errors that direct the agent to the root cause. ([8:13](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=493s))
+
 ## December 2026 update
 
 - **Theo Browne** · Once you correct the same agent mistake twice, stop sitting in the loop and build a system, skill, or rule so it never recurs. ([10:21](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=621s))

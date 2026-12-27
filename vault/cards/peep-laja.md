@@ -125,3 +125,17 @@ Reject these patterns; they are anti-patterns, not quotations.
 <!-- reviewed: hfM4cNvRtBg -->
 
 <!-- reviewed: eFIeqH92r24 -->
+
+<!-- reviewed: tiIgSpWZ_bY -->
+
+<!-- reviewed: tX-jFeZ9V0A -->
+
+<!-- reviewed: oG3tENwtfQQ -->
+
+<!-- reviewed: eHXzLZ1V5JE -->
+
+<!-- reviewed: aXWmnv_UFco -->
+
+<!-- reviewed: YjLam77RJzk -->
+
+<!-- reviewed: RrZa2ZzqEMI -->

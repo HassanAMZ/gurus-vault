@@ -10,6 +10,7 @@ Keyword research, metadata and ranking in Google and YouTube search · [Ed Lawre
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Stop treating a top-10 ranking as universal; think about which audience segment you rank for. ([7:14](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=434s))
 - 2026-11-14 · **Steven Baterina** · Build middle-of-funnel videos around the specific questions your ideal customer types into YouTube, and judge them on long-term search views rather than launch performance. ([0:18](../../videos/steven-baterina/ZLaJdmajOPE.md) [▶](https://www.youtube.com/watch?v=ZLaJdmajOPE&t=18s))
 - 2026-11-05 · **Steven Baterina** · Make middle-of-funnel videos that answer questions your ideal customer searches for, and expect views to build over months or years. ([4:40](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=280s))
 - 2026-10-03 · **Steven Baterina** · If you sell something high ticket, make searchable videos on the exact pain points your ideal client looks up, using keyword tools as a rough guide rather than gospel. ([8:35](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=515s))

@@ -10,6 +10,7 @@ Keeping customers' trust through clear communication · [AI Engineer (@aiDotEngi
 
 ## Latest
 
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · If you sell services, keep visible signs of AI out of anything clients or their customers see, including captions, edits and thumbnails. Assume clients already expect you to use AI behind the scenes, and don't rely on a contract to keep them. ([1:57](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=117s))
 - 2026-12 · **AI Engineer (@aiDotEngineer)** · Wrap customer-facing agents with an error-handling presentation layer so raw tool failures never surface to end users. ([53:33](../../videos/ai-engineer/8ySD9XA19_Y.md) [▶](https://www.youtube.com/watch?v=8ySD9XA19_Y&t=3213s))
 - 2026-12 · **AI Engineer (@aiDotEngineer)** · Gate entity merges and ongoing agent writes with explicit confidence bands and human review (*Confidence router*). ([21:38](../../videos/ai-engineer/EQHbmhPT4oY.md) [▶](https://www.youtube.com/watch?v=EQHbmhPT4oY&t=1298s))
 - 2026-12 · **AI Engineer (@aiDotEngineer)** · Recognize that every new MCP connector increases routing ambiguity and the chance of silently returning the wrong metric. ([4:49](../../videos/ai-engineer/CPFzXqnxIfk.md) [▶](https://www.youtube.com/watch?v=CPFzXqnxIfk&t=289s))

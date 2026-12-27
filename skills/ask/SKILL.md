@@ -1,6 +1,6 @@
 ---
 name: ask
-description: Ask 37 marketing, sales, pricing, design, search and AI experts a business question and get one clear answer with links to the exact second of the video. Use when the user asks "what would Hormozi say", "what do the gurus say about…", names any expert in the vault, or wants advice on offers, pricing, leads, sales, hiring, content, ads, copy, landing pages, SEO or coding with AI.
+description: Ask leading marketing, sales, pricing, design, search and AI experts a business question and get one clear answer with links to the exact second of the video. Use when the user asks "what would Hormozi say", "what do the gurus say about…", names any expert in the vault, or wants advice on offers, pricing, leads, sales, hiring, content, ads, copy, landing pages, SEO or coding with AI.
 argument-hint: "<your question>"
 ---
 

@@ -10,6 +10,8 @@ Org design, roles, cofounders, remote teams, pay, equity and incentives · [Cale
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · When delivery work repeats across all your clients, build an in-house center of excellence for it instead of subcontracting. For about 30 clients she suggests around 10 internal people and five contractors. ([4:33](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=273s))
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Use higher fees to put people on payroll rather than relying only on contractors, and give them business development or content work when client deliverables are slow. ([3:26](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=206s))
 - 2026-12 · **Alex Hormozi** · Pay above market for A players and judge cost per unit of output, not salary: a $150k person doing 3 units costs $50k per unit versus $100k for a 1-unit person. ([4:36](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=276s))
 - 2026-12 · **Alex Hormozi** · Collapse straight-line reporting chains and accept more direct reports in a founder-led business, because management is a coordination tax. ([17:53](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1073s))
 - 2024-12-06 · **Barry Hott (Hott Growth)** · Have at least one internal and one external creative resource, then add more sources only when spend and conversion volume can support them. ([20:32](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=1232s))

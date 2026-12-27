@@ -8,6 +8,12 @@ built: 2026-12-05
 
 Review existing content, identify missing coverage, and decide what to create or update. · [Mike King](../../cards/mike-king.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-18 · **Glenn Gabe** · Prune a bloated site to a manageable set of indexable pages, using what customers actually buy to choose which product pages stay. ([10:56](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=656s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Start the 30-day plan by mapping customer questions, then review priority pages for outdated content, code problems and broken links. ([44:14](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2654s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Create content around very specific customer questions, using question research tools to find them. ([43:31](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2611s))
+
 ## In short
 
 - **Plan from audience needs, then from prompts and fan-out queries.** Start with who the customer is and what they need. Map that to the prompts they use, the sub-queries AI systems run, and the content that should answer them. Don't plan one isolated keyword or page at a time. ([21:08](../../videos/mike-king/FBZ6Z0VsoXQ.md) [▶](https://www.youtube.com/watch?v=FBZ6Z0VsoXQ&t=1268s)) ([3:36](../../videos/aleyda-solis/emZDDYrdaCw.md) [▶](https://www.youtube.com/watch?v=emZDDYrdaCw&t=216s)) ([2:33](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=153s)) ([5:10](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=310s)) ([18:09](../../videos/mike-king/8rr2IWofQ-8.md) [▶](https://www.youtube.com/watch?v=8rr2IWofQ-8&t=1089s))

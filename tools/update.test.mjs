@@ -4,7 +4,7 @@ import fs from "node:fs";
 import os from "node:os";
 import path from "node:path";
 import { execFileSync } from "node:child_process";
-import { confirmsSpeaker, lookback, validate, latest, quoteError } from "./update.mjs";
+import { confirmsSpeaker, validate, latest, quoteError, windowStart } from "./update.mjs";
 
 test("shared feeds need a named speaker in an actual caption fragment", () => {
   const lines = [{ text: "I am" }, { text: "Gia Laudi, welcome back." }];
@@ -14,10 +14,12 @@ test("shared feeds need a named speaker in an actual caption fragment", () => {
   assert.equal(confirmsSpeaker(["Gia"], "I am Giant", [{ text: "I am Giant" }]), false);
 });
 
-test("weekly retry window spans month and year boundaries", () => {
-  assert.equal(lookback("20270105"), "20261222");
-  assert.equal(lookback("20240314"), "20240229");
-  assert.equal(lookback(""), "");
+test("a routine run reads a month at most, and --since or a new channel can go further", () => {
+  const now = new Date("2027-01-20T12:00:00Z");
+  assert.equal(windowStart("20230323", undefined, now), "20261223");
+  assert.equal(windowStart("20270118", undefined, now), "20261223", "a new note must not hide older unread videos");
+  assert.equal(windowStart("20270118", "20260101", now), "20260101");
+  assert.equal(windowStart(undefined, undefined, now), "");
 });
 
 const lines = [{ t: 5, text: "a useful phrase " + "one two three four five six seven eight nine ten ".repeat(100) }];
@@ -83,12 +85,13 @@ test("offline update skips a failure, remembers empty videos and never duplicate
   write(
     "yt-dlp",
     `#!/usr/bin/env node
-const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11);
-if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape"])console.log(JSON.stringify({id,view_count:id.charCodeAt(0)}));
-else if(a.includes("--write-subs")){
+const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11),today=new Date().toISOString().slice(0,10).replaceAll("-","");
+if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape","nnnnnnnnnnn","ooooooooooo"])console.log(JSON.stringify({id,view_count:id.charCodeAt(0),upload_date:id[0]==="o"?"20200101":id[0]==="n"?undefined:today}));
+else{
  if(id.startsWith("a"))process.exit(1);
+ console.log(JSON.stringify({duration:90,title:"<img>",availability:"public",upload_date:today}));
  fs.writeFileSync("track.en.json3",JSON.stringify({events:[{tStartMs:5000,segs:[{utf8:id+" text ".repeat(100)}]}]}));
-}else console.log(JSON.stringify({duration:90,title:"<img>",availability:"public",upload_date:"20261222"}));`,
+}`,
   );
   write(
     "claude",
@@ -103,23 +106,61 @@ console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,
       env: { ...process.env, PATH: cwd + path.delimiter + process.env.PATH },
       encoding: "utf8",
     });
-  assert.match(run("update", "--dry-run"), /sam 3/);
-  assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ccccccccccc .*bbbbbbbbbbb/);
+  // A new channel starts with its newest videos, whatever their age.
+  assert.match(run("update", "--dry-run"), /sam 5 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc nnnnnnnnnnn ooooooooooo/);
+  fs.mkdirSync(path.join(cwd, "vault/videos/sam"), { recursive: true });
+  write("vault/videos/sam/zzzzzzzzzzz.md", "---\ndate: 20230101\n---\n");
+  assert.match(run("update", "--dry-run"), /sam 4 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc nnnnnnnnnnn /);
+  assert.match(run("update", "--since", "2019-12-01", "--dry-run"), /sam 5/);
+  assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ooooooooooo .*nnnnnnnnnnn/);
   assert.ok(!fs.existsSync(path.join(cwd, "calls")));
-  assert.match(run("update"), /sam 1 added/);
+  // The first video can't be read, so its place goes to the next one, which teaches nothing and uses it up.
+  assert.match(run("update", "--limit", "1", "--pause", "1"), /aaaaaaaaaaa skipped: yt-dlp[^]*bbbbbbbbbbb skipped: no teaching[^]*sam 0 added/);
+  assert.equal(read("calls"), "x");
+  assert.match(run("update"), /sam 2 added/);
   assert.match(run("update"), /sam 0 added/);
-  assert.equal(read("calls"), "xx");
-  assert.match(run("update", "--backfill", "3", "--dry-run"), /sam 1 aaaaaaaaaaa/);
+  assert.equal(read("calls"), "xxx");
+  assert.match(run("update", "--backfill", "3", "--dry-run"), /sam 2 ooooooooooo .*aaaaaaaaaaa/);
+  const sam = { slug: "sam", name: "Sam", channels: ["@sam"], tabs: ["videos"], videos: ["ooooooooooo"] };
+  write("vault/experts.json", JSON.stringify({ experts: [sam] }));
+  assert.match(run("update", "--dry-run"), /sam 2 ooooooooooo aaaaaaaaaaa/);
+  assert.match(run("update", "--backfill", "1", "--dry-run"), /sam 1 ooooooooooo/);
   write(
     "yt-dlp",
     `#!/usr/bin/env node
 const fs=require("fs");
-if(process.argv.includes("--flat-playlist"))console.log('{"id":"ddddddddddd","view_count":10}\\n{"id":"eeeeeeeeeee","view_count":9}');
+if(process.argv.includes("--flat-playlist"))for(const c of "defghijk")console.log(JSON.stringify({id:c.repeat(11),view_count:9}));
 else {fs.appendFileSync(${JSON.stringify(path.join(cwd, "attempts"))},"x"); console.error("HTTP 429"); process.exit(1)}`,
   );
-  assert.match(run("update", "--backfill", "2"), /rate limited/);
-  assert.equal(read("attempts"), "x");
-  assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 1);
+  assert.match(run("update", "--backfill", "8"), /rate limited/);
+  assert.ok(read("attempts").length <= 5, "three refusals in a row stop the queue");
+  // One refusal does not stop the rest, and a talk in another language is asked for only once.
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11);
+const today=new Date().toISOString().slice(0,10).replaceAll("-","");
+if(a.includes("--flat-playlist"))for(const c of "pqr")console.log(JSON.stringify({id:c.repeat(11),view_count:1,upload_date:today}));
+else{fs.appendFileSync(${JSON.stringify(path.join(cwd, "asked"))},id[0]);
+if(id[0]==="p"){console.error("HTTP 429");process.exit(1)}
+console.log(JSON.stringify({duration:90,title:"T",availability:"public",upload_date:today,language:id[0]==="q"?"ru":"en"}));}`,
+  );
+  assert.match(run("update", "--pause", "1"), /ppp skipped: yt-dlp: rate limited[^]*qqq skipped: no English captions[^]*rrr skipped: no English captions/);
+  assert.equal(read("asked").replace(/o/g, ""), "pqrr");
+  // A limit while listing one expert stops the run before anyone's videos are read.
+  write("vault/cards/zoe.md", "# Zoe\n## Beliefs\n");
+  write("vault/experts.json", JSON.stringify({ experts: [sam, { ...sam, slug: "zoe", channels: ["@zoe"], videos: [] }] }));
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs"),a=process.argv;
+if(!a.includes("--flat-playlist"))fs.appendFileSync(${JSON.stringify(path.join(cwd, "reads"))},"x");
+else if(a.at(-1).includes("@zoe")){console.error("HTTP 429");process.exit(1)}
+else console.log('{"id":"lllllllllll","view_count":1}');`,
+  );
+  assert.match(run("update"), /zoe listing skipped: yt-dlp: rate limited/);
+  assert.ok(!fs.existsSync(path.join(cwd, "reads")));
+  assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 2);
   assert.ok(!read("vault/videos/sam/ccccccccccc.md").includes("<img>"));
   assert.match(read("vault/cases/sam/ccccccccccc-1.md"), /Gym/);
   assert.match(run("doctor"), /0 issues/);

@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Using, contributing to and releasing open source · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Use spare limits to review old PRs and issues with one agent each, and tell the agents explicitly to be willing to close things because code is cheap to recreate. ([28:57](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1737s))
+
 ## December 2026 update
 
 - **Theo Browne** · When a UX direction is still unsettled, ask contributors for screenshots and 3-sentence problem pitches instead of giant PRs. ([13:50](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=830s))

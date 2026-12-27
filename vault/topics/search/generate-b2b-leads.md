@@ -10,6 +10,7 @@ Use search discovery and AI recommendations to attract qualified prospects for y
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Set a baseline, then judge impressions, clicks and conversions by whether they come from the right audience. ([46:31](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2791s))
 - 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · For lead capture, use your website if it is strong and converts well; otherwise use instant forms, adding questions on budget or time frame to pre-qualify people. ([27:18](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=1638s))
 

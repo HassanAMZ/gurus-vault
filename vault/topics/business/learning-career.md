@@ -10,6 +10,8 @@ Skill building, self-improvement, books and career paths · [Theo Browne](../../
 
 ## Latest
 
+- 2026-12-23 · **Jon Loomer** · Learn AI by doing basic, low-risk work such as text, images and repetitive tasks, and look critically at early results that impress you. ([1:45](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=105s))
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Use AI for complex work you hate, such as digging through a large pile of data, then do the thinking yourself. Avoid jobs where it goes off alone and returns with finished conclusions. ([10:29](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=629s))
 - 2026-01-15 · **Joanna Wiebe (Copyhackers)** · After each learning session, write a one-page summary in your own words saying what you will do differently, then apply one concept the same day. ([6:55](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=415s))
 - 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When learning or teaching a framework, draw it with simple circles, boxes and arrows, then label the parts and rate which are strong or weak. ([4:02](../../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=242s))
 - 2018-01-14 · **Neville Medhora (Copywriting Course)** · Copy out famous ads or the work of a writer you admire, preferably by hand, noticing sentence length, punctuation, spacing and bullets. ([6:40](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=400s))

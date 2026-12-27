@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Setting up infrastructure, AI infrastructure and platform work, and keeping it affordable · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Make agent work mergeable by letting agents run and check it themselves: support several dev servers per machine, share realistic data, and add CPU and RAM through extra machines over SSH. ([21:26](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1286s))
+
 ## December 2026 update
 
 - **Theo Browne** · Peer-to-peer multi-machine agent fleets need a peer-leader machine to hold settings and proxy mobile clients. ([22:02](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=1322s))

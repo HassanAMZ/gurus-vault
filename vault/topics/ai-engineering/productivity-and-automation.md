@@ -8,6 +8,11 @@ built: 2026-12-22
 
 Automating work and improving daily workflows · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Set your coding tools to keep history for at least six months, then ask agents to audit it for slow tool calls, compute bottlenecks and avoidable blockers. ([24:43](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1483s))
+- 2026-12-24 · **Theo Browne** · To run many agents in parallel, treat threads like an inbox: hide the ones still working, settle finished ones, snooze the rest, and keep visible only what needs your response. ([8:01](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=481s))
+
 ## December 2026 update
 
 - **Theo Browne** · Once you correct the same agent mistake twice, stop sitting in the loop and build a system, skill, or rule so it never recurs. ([10:21](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=621s))

@@ -10,6 +10,10 @@ Identify buyer prompts and the additional queries AI systems may use to assemble
 
 # Research prompts and related queries
 
+## Latest
+
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Create content around very specific customer questions, using question research tools to find them. ([43:31](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2611s))
+
 ## In short
 
 - **Research buyer needs before building a prompt list.** Organize prompts around personas, customer-journey stages, product lines, and positioning; use real sales questions where available. Audit tool suggestions for branded-query bias rather than importing them unchanged. ([21:08](../../videos/mike-king/FBZ6Z0VsoXQ.md) [▶](https://www.youtube.com/watch?v=FBZ6Z0VsoXQ&t=1268s)) ([34:17](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=2057s)) ([6:43](../../videos/aleyda-solis/LSWiNMV1KM4.md) [▶](https://www.youtube.com/watch?v=LSWiNMV1KM4&t=403s)) ([10:17](../../videos/aleyda-solis/LSWiNMV1KM4.md) [▶](https://www.youtube.com/watch?v=LSWiNMV1KM4&t=617s)) ([20:06](../../videos/aleyda-solis/o2I3UXbGFNE.md) [▶](https://www.youtube.com/watch?v=o2I3UXbGFNE&t=1206s))

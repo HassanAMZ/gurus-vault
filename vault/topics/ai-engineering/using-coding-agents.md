@@ -10,6 +10,12 @@ How to get real work done with AI coding agents, including agents that operate a
 
 # Using coding agents
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Use spare limits to review old PRs and issues with one agent each, and tell the agents explicitly to be willing to close things because code is cheap to recreate. ([28:57](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1737s))
+- 2026-12-24 · **Theo Browne** · To run many agents in parallel, treat threads like an inbox: hide the ones still working, settle finished ones, snooze the rest, and keep visible only what needs your response. ([8:01](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=481s))
+- 2026-12-23 · **Jon Loomer** · Publish nothing built with an AI coding tool until the builder has audited it and a different AI has audited it again. He uses Claude, then Codex. ([5:43](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=343s))
+
 ## December 2026 update
 
 - **Theo Browne** · Programming by hand is over as the majority of a paid engineer's daily work. ([1:02](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=62s))

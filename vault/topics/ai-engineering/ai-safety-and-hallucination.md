@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Preventing unsafe agent behavior, AI-specific attacks and made-up answers · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md) · [Theo Browne](../../cards/theo-browne.md)
 
+## Latest
+
+- 2026-12-23 · **Jon Loomer** · Don't rely on AI as the subject expert on fast-changing topics, especially in fields where you can't spot the errors yourself. ([1:13](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=73s))
+
 ## December 2026 update
 
 - **AI Engineer (@aiDotEngineer)** · Always run an explicit evidence-review pass on AI-written PR descriptions—even Opus-class models make factual and ordering errors on a single pass. ([9:21](../../videos/ai-engineer/8DEN90VhnRo.md) [▶](https://www.youtube.com/watch?v=8DEN90VhnRo&t=561s))

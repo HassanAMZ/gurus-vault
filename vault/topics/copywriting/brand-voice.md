@@ -10,6 +10,7 @@ Choose a consistent tone and personality that make your writing memorable. · [H
 
 ## Latest
 
+- 2026-12-23 · **Jon Loomer** · Before AI drafts ad copy, landing pages or emails, have it study samples you wrote yourself and give it a list of banned words and phrases. Keep writing much of your own content. ([3:59](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=239s))
 - 2018-01-14 · **Neville Medhora (Copywriting Course)** · Rewrite safe, formal paragraphs in a more casual and energetic voice, then watch whether your market responds well. ([8:02](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=482s))
 
 ## In short

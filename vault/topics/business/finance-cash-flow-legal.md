@@ -10,6 +10,7 @@ Cash flow, profit, budgeting, taxes, debt, contracts and compliance · [Alex Hor
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Sell new front-end offers in quarterly installments, such as $25,000 a quarter instead of $10,000 a month, and use the upfront cash to hire. ([20:14](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1214s))
 - 2026-12 · **Alex Hormozi** · For bootstrapped companies, treat the business itself as a high-return vehicle for reinvested profits rather than pulling all profit out into passive markets. ([15:58](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=958s))
 - 2026-12 · **Alex Hormozi (case)** · Raising Cane's (bootstrapped restaurant chain): Building multi-billion-dollar enterprise value without raising venture capital. -> Reinvested operating profits back into owning 100% of locations outright to compound enterprise value without dilution. ([case](../../cases/alex-hormozi/D_Np8NOkkXA-raising-cane-s-bootstrapped-restaurant-chain-2.md), [14:55](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=895s))
 - 2026-12 · **Alex Hormozi** · Diagnose a 'Money' constraint into one of four LTV/CAC leaks: lead cost, sales close rate, lifetime gross profit (back-end upsell), or cash-collection timing. ([28:59](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=1739s))

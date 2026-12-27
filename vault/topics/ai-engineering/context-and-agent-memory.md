@@ -10,6 +10,11 @@ Managing context windows and what agents remember between sessions · [AI Engine
 
 # Context and agent memory
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Set your coding tools to keep history for at least six months, then ask agents to audit it for slow tool calls, compute bottlenecks and avoidable blockers. ([24:43](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1483s))
+- 2026-12-23 · **Jon Loomer** · Overshare before AI starts: describe your setup, software, problem and goal, add screenshots, then ask what clarifying questions it has. ([7:06](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=426s))
+
 ## December 2026 update
 
 - **AI Engineer (@aiDotEngineer)** · 80% of a personal agent is commodity plumbing (memory, model, search, browser); the real 20% moat is proactivity without spamming. ([8:24](../../videos/ai-engineer/ENfIOhcxbWg.md) [▶](https://www.youtube.com/watch?v=ENfIOhcxbWg&t=504s))

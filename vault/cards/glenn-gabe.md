@@ -1,16 +1,18 @@
 ---
 guru: glenn-gabe
 channels: [@GlennGabe]
-videos: 6
+videos: 7
 built: 2026-12-22
 ---
 
 # Glenn Gabe
 
-JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour · from 6 videos and streams · [all gurus](../README.md)
+JavaScript and Next.js testing: server HTML, rendering, crawling and AI-citation behaviour · from 7 videos and streams · [all gurus](../README.md)
 
 ## Latest
 
+- 2026-12-18 · **Glenn Gabe** · Watch indexing counts in Search Console and investigate as soon as they start falling, especially when URLs move into crawled or discovered but not indexed. ([18:03](../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1083s))
+- 2026-12-18 · **Glenn Gabe** · Prune a bloated site to a manageable set of indexable pages, using what customers actually buy to choose which product pages stay. ([10:56](../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=656s))
 - 2026-12-01 · **Glenn Gabe** · If you paywall content, add paywall structured data so Google knows the barrier is there. ([18:36](../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1116s))
 - 2026-12-01 · **Glenn Gabe** · Do not switch domains to escape an algorithmic hit; fix the underlying problems. ([13:36](../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=816s))
 

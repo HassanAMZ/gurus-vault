@@ -10,7 +10,10 @@ Splitting work across sub-agents and running agents in long loops · [Theo Brown
 
 ## Latest
 
+- 2026-12-24 · **Theo Browne** · For long runs, write a bolder prompt with a numeric target, such as cutting bytes over the wire by 50%, instead of relying on the goal command. Have the agent label every resulting PR so you can close them together. ([18:57](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1137s))
+- 2026-12-24 · **Theo Browne** · Have one lead thread recheck that each issue is still real, spawn a thread per fix, and return only when the fix is verified, the PR is ready and merge risk is low. Cap cross-model review at about three to five rounds. ([11:41](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=701s))
 - 2026-12-22 · **Theo Browne** · For AI-built games, try Opus as the planner and orchestrator and Astra for implementation details. ([35:17](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2117s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Strengthen the codebase and verification before automating an outer loop of agents. Only then add steps such as fuzzing each release and auto-merging fixes. ([15:09](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=909s))
 
 ## December 2026 update
 

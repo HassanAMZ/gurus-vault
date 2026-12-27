@@ -10,6 +10,7 @@ Measuring model and system quality with benchmarks and evals · [Theo Browne](..
 
 ## Latest
 
+- 2026-12-24 · **Theo Browne** · Turn recurring agent failures from your history into evals, confirm they still fail, then iterate on prompts, skills and tools. After reaching a perfect score, trim the context without lowering it and commit the evals to the repo. ([34:23](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2063s))
 - 2026-12-22 · **Theo Browne** · When benchmarking models with an agent, check that every model had the same tool access before trusting the scores. ([35:58](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2158s))
 
 ## December 2026 update

@@ -11,7 +11,7 @@ const at = (...p) => path.join(vault, ...p);
 const show = (file) => { const rel = path.relative(process.cwd(), file); return rel.startsWith("..") ? file : rel; };
 
 const USAGE = `usage:
-  node gurus.mjs update [--expert slug] [--limit N | --backfill N] [--dry-run]
+  node gurus.mjs update [--expert slug] [--limit N] [--since YYYY-MM-DD | --backfill N] [--pause SECONDS] [--dry-run]
   node gurus.mjs doctor
   node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10]
   node gurus.mjs seats "<question>" [--limit 7]   experts who talk most about a subject
@@ -106,10 +106,12 @@ function search(words, opts) {
     const { fields, lines: skip } = frontmatter(text);
     const lines = text.split("\n");
     const heading = lines.find((l) => l.startsWith("# "))?.slice(2) || path.basename(file, ".md");
+    // A case links to its moment only on the last line.
+    const link = fields.url || (info.type === "case" && /\((https?:\/\/[^)\s]+)\)\s*$/.exec(text)?.[1]);
     let best = null;
     for (let i = skip; i < lines.length; i++) {
       const line = lines[i];
-      if (line.startsWith("# ") || line.startsWith("<!--") || /^\[[^\]]*\]\(\.\.\/\.\.\/cards\//.test(line) || line.startsWith("tags:")) continue;
+      if (line.startsWith("# ") || line.startsWith("<!--") || line.startsWith("Source: [") || /^\[[^\]]*\]\(\.\.\/\.\.\/cards\//.test(line) || line.startsWith("tags:")) continue;
       if (opts.expert && !info.expert && !line.includes(`videos/${opts.expert}/`)) continue;
       const shown = clean(line);
       const found = res.filter((r) => r.test(shown)).length;
@@ -119,14 +121,14 @@ function search(words, opts) {
         + res.filter((r) => r.test(heading)).length * 2
         + Math.min(3, res.reduce((n, r) => n + (shown.match(new RegExp(r.source, "giu"))?.length || 0), 0) - found)
         - (shown.length > 600 ? 2 : 0);
-      const hit = { file, info, line: i + 1, raw: line, shown, heading, score, found, date: fields.date || fields.built || "", url: fields.url };
+      const hit = { file, info, line: i + 1, raw: line, shown, heading, score, found, date: fields.date || fields.built || "", url: link };
       if (found === res.length) hits.push(hit);
       if (!best || hit.found > best.found || (hit.found === best.found && hit.score > best.score)) best = hit;
     }
     if (best && best.found < res.length) loose.push(best);
     // A note whose title matches but whose lines do not (yet) still counts.
     if (!best && (!opts.expert || info.expert) && res.every((r) => r.test(heading))) {
-      hits.push({ file, info, line: skip + 1, raw: "", shown: heading, heading, score: TYPE_WEIGHT[info.type], found: res.length, date: fields.date || "", url: fields.url });
+      hits.push({ file, info, line: skip + 1, raw: "", shown: heading, heading, score: TYPE_WEIGHT[info.type], found: res.length, date: fields.date || "", url: link });
     }
   }
   // Fall back to "all words somewhere in the note" when no single line has them all.

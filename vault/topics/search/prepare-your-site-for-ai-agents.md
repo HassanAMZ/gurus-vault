@@ -12,6 +12,7 @@ Understand how autonomous agents access information and interact with websites. 
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Set a separate goal for each search type: rank in traditional results, get cited in AI answers, and get chosen by agents. ([7:34](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=454s))
 - 2025-12-10 · **Neil Patel** · Prepare your site to be read inside AI browsers by using structured data, clean formatting and clearly separated sections that can be summarized without a visit. ([12:18](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=738s))
 
 ## In short
