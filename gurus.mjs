@@ -129,17 +129,94 @@ const escapeRe = (s) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const stem = (w) => (w.length > 4 ? w.replace(/(ing|es|ed|s|e)$/, "") : w);
 const TYPE_WEIGHT = { topic: 4, card: 3, video: 2, case: 1, framework: 1 };
 
-const clean = (line) => line
-  .replace(/\[case\]\([^)]*\),?\s*/g, "")
-  .replace(/\s*\(?\[[\d:]+\]\([^)]*\.md\) \[▶\]\([^)]*\)\)?/g, "")
-  .replace(/\[▶\]\([^)]*\)/g, "")
-  .replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, "$1")
-  .replace(/\\([\[\]])/g, "$1")
-  .replace(/\(\s*\)/g, "")
-  .replace(/^\s*(?:[-#>]+|\d+\.)\s*/, "")
-  .replace(/\*\*/g, "")
-  .replace(/\s+/g, " ")
-  .trim();
+// Markdown removals are ordered: deleting a citation can join two halves
+// of a link. Never retry an unterminated destination at its inner openers.
+function removeLinks(text, prefix, isCase = false) {
+  let out = "", from = 0;
+  for (;;) {
+    const start = text.indexOf(prefix, from);
+    if (start < 0) break;
+    const end = text.indexOf(")", start + prefix.length);
+    if (end < 0) break;
+    out += text.slice(from, start);
+    from = end + 1;
+    if (isCase) {
+      if (text[from] === ",") from++;
+      while (from < text.length && /\s/.test(text[from])) from++;
+    }
+  }
+  return out + text.slice(from);
+}
+
+function removeMoments(text) {
+  const start = /\(?\[[\d:]+\]\(/g;
+  let out = "", from = 0, match;
+  while ((match = start.exec(text))) {
+    const end = text.indexOf(")", start.lastIndex);
+    if (end < 0) break;
+    // All starts inside this destination share the same first ')'.
+    if (end - start.lastIndex < 3 || !text.startsWith(".md) [▶](", end - 3)) {
+      start.lastIndex = end + 1;
+      continue;
+    }
+    const play = text.indexOf(")", end + ") [▶](".length);
+    if (play < 0) break;
+    out += text.slice(from, match.index).trimEnd();
+    from = start.lastIndex = play + (text[play + 1] === ")" ? 2 : 1);
+  }
+  return out + text.slice(from);
+}
+
+// Also used by the site. A '[' inside a label is literal, so if the
+// first unescaped ']' fails, none of the inner '[' can fare any better.
+export function linkText(text) {
+  if (!text.includes("[")) return text;
+  if (text.includes("[▶](")) text = removeLinks(text, "[▶](");
+  const label = /(?:\\.|[^\]\\])*/y;
+  let out = "", from = 0, pos = 0;
+  while ((pos = text.indexOf("[", pos)) >= 0) {
+    label.lastIndex = pos + 1;
+    label.test(text);
+    const close = label.lastIndex;
+    if (close === text.length) break;
+    if (!text.startsWith("](", close)) {
+      pos = close + 1;
+      continue;
+    }
+    const end = text.indexOf(")", close + 2);
+    if (end < 0) break;
+    out += text.slice(from, pos) + text.slice(pos + 1, close);
+    from = pos = end + 1;
+  }
+  return out + text.slice(from);
+}
+
+function normalizeSpaces(text) {
+  // Most vault lines already use single ASCII spaces.
+  return /[^\S ]|  /.test(text) ? text.replace(/\s+/g, " ").trim() : text.trim();
+}
+
+export function clean(line) {
+  if (line.includes("[case](")) line = removeLinks(line, "[case](", true);
+  if (line.includes(".md) [▶](")) line = removeMoments(line);
+  line = linkText(line);
+  if (line.includes("\\")) line = line.replace(/\\([\[\]])/g, "$1");
+  if (line.includes("(")) line = line.replace(/\(\s*\)/g, "");
+  line = line.replace(/^\s*(?:[-#>]+|\d+\.)\s*/, "");
+  if (line.includes("**")) line = line.replace(/\*\*/g, "");
+  return normalizeSpaces(line);
+}
+
+export function searchUrl(text, trailing = false) {
+  // Consume the whole candidate before checking its terminator. Nested
+  // openers share that terminator, including when it's missing.
+  const url = /\(https?:\/\/[^)\s]+/g;
+  const last = trailing ? text.trimEnd().length - 1 : -1;
+  let match;
+  while ((match = url.exec(text))) {
+    if (text[url.lastIndex] === ")" && (!trailing || url.lastIndex === last)) return match[0].slice(1);
+  }
+}
 
 const newest = (a, b) => a < b ? 1 : a > b ? -1 : 0;
 const patterns = (terms) => terms.map((t) => new RegExp(`(?<![\\p{L}\\p{N}])${escapeRe(stem(t))}`, "iu"));
@@ -149,13 +226,12 @@ function describe(info, text, lines) {
   const { fields, lines: skip } = frontmatter(text);
   const heading = lines.find((l) => l.startsWith("# "))?.slice(2) || path.basename(info.rel, ".md");
   // A case links to its moment only on the last line.
-  const url = fields.url || (info.type === "case" && /\((https?:\/\/[^)\s]+)\)\s*$/.exec(text)?.[1]);
+  const url = fields.url || (info.type === "case" && searchUrl(text, true));
   return { ...info, skip, heading, url, date: fields.date || "", built: fields.built || "" };
 }
 
 const ignored = (line) => !line || line.startsWith("# ") || line.startsWith("<!--") || line.startsWith("Source: [")
   || /^\[[^\]]*\]\(\.\.\/\.\.\/cards\//.test(line) || line.startsWith("tags:");
-const firstUrl = (line) => /\((https?:\/\/[^)\s]+)\)/.exec(line)?.[1];
 
 // Cleaning can join fragments such as **pri**cing and [pri](url)cing.
 // A raw hit is only a candidate. It might be inside a URL that disappears.
@@ -222,7 +298,7 @@ function search(words, opts, index, experts) {
           const line = lines[i];
           if (ignored(line) || (opts.expert && !info.expert && !line.includes(`videos/${opts.expert}/`))) continue;
           if (!mayMatch(line, res)) continue;
-          emit(i + 1, clean(line), firstUrl(line));
+          emit(i + 1, clean(line), searchUrl(line));
         }
       });
     }
@@ -765,7 +841,7 @@ function buildIndex(fd) {
       }
       if (skip || !shown) continue;
       const cites = !expert && [...line.matchAll(/videos\/([\w-]+)\//g)].map(m => m[1]);
-      store.add(Buffer.from(JSON.stringify([i + 1, shown, firstUrl(line), cites])));
+      store.add(Buffer.from(JSON.stringify([i + 1, shown, searchUrl(line), cites])));
       vocabs.lines.add(shown, lineId++);
     }
     note.end = lineId;
@@ -1044,7 +1120,7 @@ tags: []
   console.log(`added ${show(file)}: fill in the summary and lessons (see CONTRIBUTING.md)`);
 }
 
-try {
+async function main() {
   const args = process.argv.slice(2);
   const maintenance = ["update", "doctor"].includes(args[0]);
   const { pos, opts, queries } = parseArgs(maintenance ? args.slice(0, 1) : args);
@@ -1073,7 +1149,13 @@ try {
   else if (cmd === "add" && rest[0] === "expert") addExpert(rest[1], opts);
   else if (cmd === "add" && rest[0] === "video") addVideo(rest[1], rest[2], opts);
   else { console.error(USAGE); process.exit(2); }
-} catch (e) {
-  console.error(`gurus: ${e.message}`);
-  process.exit(1);
+}
+
+// The site imports the Markdown scanner. Only run commands for direct invocations.
+if (process.argv[1] && fs.existsSync(process.argv[1]) && fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
+  try { await main(); }
+  catch (e) {
+    console.error(`gurus: ${e.message}`);
+    process.exit(1);
+  }
 }

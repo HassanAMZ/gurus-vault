@@ -2,6 +2,7 @@
 // Builds the landing page into site/dist. Plain Node 18+, nothing to install.
 // Counts, names, skills, the panel replay and the search index all come from
 // the repo above this folder, so the page stays true as the vault grows.
+import { linkText } from "../gurus.mjs";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -71,15 +72,81 @@ const experts = JSON.parse(read(repo, "vault", "experts.json")).experts;
 const skills = [...read(repo, "README.md").matchAll(/^\| `([a-z-]+)` \| (.+?) \|$/gm)].map(([, name, use]) => ({ name, use }));
 if (!skills.length) throw new Error("no skills table found in README.md");
 
-// Same cleaning as gurus.mjs: links become their text.
-const clean = (line) => line
-  .replace(/\[▶\]\([^)]*\)/g, "")
-  .replace(/\[((?:\\.|[^\]\\])*)\]\([^)]*\)/g, "$1")
-  .replace(/\\([\[\]])/g, "$1")
-  .replace(/\*\*?/g, "")
-  .replace(/(\s#[a-z0-9-]+)+\s*$/i, "")
-  .replace(/\s+/g, " ")
-  .trim();
+// Same cleaning as gurus.mjs, with all emphasis and trailing tags hidden.
+// Each tag consumes exactly one separator. Two spaces stop the suffix.
+function tagStart(text, end, boundary = 0) {
+  let start = end;
+  while (start > boundary) {
+    let i = start;
+    while (i && /[a-z0-9-]/i.test(text[i - 1])) i--;
+    if (i === start || i < 2 || text[i - 1] !== "#" || !/\s/.test(text[i - 2])) break;
+    start = i - 2;
+  }
+  return start;
+}
+
+function lessonTags(text) {
+  if (!text.includes("#")) return "";
+  const end = text.trimEnd().length;
+  return text.slice(tagStart(text, end), end).replace(/#/g, "");
+}
+
+function clean(line) {
+  const text = linkText(line);
+  // Skip ordinary single spaces. Stars between spaces disappear before
+  // tag removal, so " #a * #b" has two separators and keeps #a.
+  const token = /\\([\[\]])|\*+| [\s*]+|[^\S ][\s*]*/g;
+  let out = "", from = 0, boundary = 0, match;
+  while ((match = token.exec(text))) {
+    out += text.slice(from, match.index);
+    from = token.lastIndex;
+    if (match[1]) out += match[1];
+    else if (match[0][0] !== "*") {
+      if (from < text.length && /\s/.test(match[0].slice(1))) boundary = out.length;
+      out += " ";
+    }
+  }
+  out = (out + text.slice(from)).trimEnd();
+  if (out.includes("#")) out = out.slice(0, tagStart(out, out.length, boundary));
+  return out.trim();
+}
+
+function expertName(name) {
+  const start = name.indexOf("(@");
+  if (start < 0) return name;
+  const end = name.indexOf(")", start + 2);
+  return end < 0 ? name : name.slice(0, start).trimEnd() + name.slice(end + 1);
+}
+
+function stripHtml(html) {
+  let out = "", from = 0, pos = 0;
+  while ((pos = html.indexOf("<", pos)) >= 0) {
+    const end = html.indexOf(">", pos + 1);
+    if (end < 0) break;
+    if (end > pos + 1) {
+      out += html.slice(from, pos);
+      from = end + 1;
+    }
+    pos = end + 1;
+  }
+  return out + html.slice(from);
+}
+
+function roomBlock(html, id) {
+  let first = Infinity, body;
+  for (const tag of ["script", "style"]) {
+    const open = `<${tag} id="${id}">`;
+    const start = html.indexOf(open);
+    if (start < 0 || start > first) continue;
+    const end = html.indexOf(`</${tag}>`, start + open.length);
+    if (end >= 0) {
+      first = start;
+      body = html.slice(start + open.length, end);
+    }
+  }
+  return body;
+}
+
 const field = (text, key) => new RegExp(`^${key}: (.*)$`, "m").exec(text)?.[1]?.trim() || "";
 const unquote = (s) => { try { return s.startsWith('"') ? JSON.parse(s) : s; } catch { return s.replace(/^"|"$/g, ""); } };
 
@@ -117,7 +184,7 @@ function parse({ videos, cases }) {
     for (const line of text.split("\n")) {
       const m = /^- \[[\d:]+\]\((https?:\/\/[^)\s]+)\) (.+)$/.exec(line);
       if (m) note(id, Number(/[?&]t=(\d+)/.exec(m[1])?.[1] || 0), clean(m[2]),
-        (/((?:\s#[a-z0-9-]+)+)\s*$/i.exec(m[2])?.[1] || "").replace(/#/g, ""), 0);
+        lessonTags(m[2]), 0);
     }
   }
   for (const file of cases) {
@@ -259,7 +326,7 @@ async function buildSearch(videoFiles, caseFiles) {
     fs.mkdirSync(dir, { recursive: true });
     for (const [name, bytes] of Object.entries(files)) fs.writeFileSync(path.join(dir, name + ".bin"), bytes);
     const pb = first.map((word, i) => [word, spans[i].length]);
-    const ex = experts.map(e => e.name.replace(/\s*\(@[^)]*\)/, ""));
+    const ex = experts.map(e => expertName(e.name));
     return { lessons, search: { h, n: docs.length, ex, pb, aux: aux.length } };
   } finally {
     await Promise.all(pool.map(worker => worker.terminate()));
@@ -291,14 +358,14 @@ async function main() {
   // ------------------------------------------------------------ the page
 
   const roomFile = read(repo, "skills", "panel", "room.html");
-  const block = (id) => new RegExp(`<(style|script) id="${id}">([\\s\\S]*?)</\\1>`).exec(roomFile)?.[2] ?? (() => { throw new Error(`room.html has no #${id}`); })();
+  const block = (id) => roomBlock(roomFile, id) ?? (() => { throw new Error(`room.html has no #${id}`); })();
   const panels = Object.fromEntries(EXAMPLES.map(([slug]) => [slug, JSON.parse(read(repo, "examples", `${slug}.json`))]));
 
   const expertsHtml = FIELDS.map(([team, label]) => {
     const people = experts.filter((e) => e.team === team);
     if (!people.length) return "";
     return `<div class="field"><h3>${esc(label)}</h3><ul>${people.map((e) =>
-      `<li><span>${esc(e.name.replace(/\s*\(@[^)]*\)/, ""))}</span><span class="n">${perExpert.get(e.slug) ? num(perExpert.get(e.slug)) : "profile only"}</span></li>`).join("")}</ul></div>`;
+      `<li><span>${esc(expertName(e.name))}</span><span class="n">${perExpert.get(e.slug) ? num(perExpert.get(e.slug)) : "profile only"}</span></li>`).join("")}</ul></div>`;
   }).join("");
   const unlisted = experts.filter((e) => !FIELDS.some(([t]) => t === e.team));
   if (unlisted.length) throw new Error(`no field heading for team "${unlisted[0].team}": add it to FIELDS in site/build.mjs`);
@@ -322,7 +389,7 @@ async function main() {
     site: SITE, repo: REPO, setup: esc(SETUP), year: String(new Date().getFullYear()),
   };
   const faqHtml = faq.map((f, i) => `<details${i === 0 ? " open" : ""}><summary><h3>${esc(fill(f.q))}</h3></summary><p>${fill(f.a)}</p></details>`).join("");
-  const strip = (html) => html.replace(/<[^>]+>/g, "").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
+  const strip = (html) => stripHtml(html).replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&lt;/g, "<").replace(/&gt;/g, ">");
   const description = `Notes on ${vars.videos} public videos by ${vars.withVideos} marketing, sales, design, search and AI experts, inside Claude Code or Codex. Every answer links to the exact second it was said. Free and open source.`;
   const ld = [
     { "@context": "https://schema.org", "@type": "SoftwareApplication", name: "Gurus Vault", url: SITE, applicationCategory: "BusinessApplication", operatingSystem: "macOS, Windows, Linux", description,
