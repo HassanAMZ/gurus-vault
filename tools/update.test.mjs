@@ -326,7 +326,7 @@ log("start");
 setTimeout(()=>{
   log("end");
   console.log(JSON.stringify({lessons:[{t:0,lesson:"Lesson "+id,why:"Evidence",card:true,topics:["sales"]}]}));
-},id==="a"?1800:100);`);
+},id==="a"?3500:100);`);
   assert.match(run("update", "--pause", "1"), /sam 3 added/);
   const events = read("events").trim().split("\n");
   const requests = events.filter((l) => l.startsWith("yt ")).map((l) => l.split(" "));
@@ -377,4 +377,44 @@ require("fs").appendFileSync(__dirname+"/attempts",process.argv.at(-1).slice(-11
 console.error("HTTP 429"); process.exit(1);`);
   assert.match(run("update", "--pause", "1"), /rate limited/);
   assert.equal(read("attempts"), "axb");
+});
+
+test("429 in yt-dlp stdout does not trigger false rate limit, listing 429 keeps dry-run output, and empty en-orig falls back cleanly", (t) => {
+  const { write, read, run } = fixture(t);
+  selected(write, "a");
+  write("yt-dlp", `#!/usr/bin/env node
+const fs=require("fs"), args=process.argv, langs=args[args.indexOf("--sub-langs")+1];
+const log=__dirname+"/hits";
+const n=fs.existsSync(log)?readCount():0;
+function readCount(){return fs.readFileSync(log,"utf8").length;}
+fs.appendFileSync(log,"x");
+if(n===0){
+  console.log(JSON.stringify({title:"How I made $429k",duration:90,availability:"public",upload_date:"20261201"}));
+  console.error("The read operation timed out");
+  process.exit(1);
+}
+console.log(JSON.stringify({title:"How I made $429k",duration:90,availability:"public",upload_date:"20261201",language:"en"}));
+if(langs==="en-orig") fs.writeFileSync("track.en-orig.json3", JSON.stringify({events:[]}));
+else fs.writeFileSync("track.en.json3", JSON.stringify({events:[{tStartMs:0,segs:[{utf8:"caption ".repeat(100)}]}]}));`);
+  write("claude", '#!/usr/bin/env node\nconsole.log(JSON.stringify({lessons:[{t:0,lesson:"Lesson.",why:"Evidence."}]}));');
+  assert.match(run("update"), /sam 1 added/);
+  assert.equal(read("hits").length, 3);
+
+  write("vault/cards/zoe.md", "# Zoe\n## Beliefs\n");
+  write("vault/experts.json", JSON.stringify({
+    experts: [
+      { slug: "sam", name: "Sam", channels: ["@sam"], tabs: ["videos"] },
+      { slug: "zoe", name: "Zoe", channels: ["@zoe"], tabs: ["videos"] },
+    ],
+  }));
+  write("yt-dlp", `#!/usr/bin/env node
+const a=process.argv;
+if(a.at(-1).includes("@zoe")){setTimeout(()=>{console.error("HTTP 429");process.exit(1);},150);}
+else console.log(JSON.stringify({id:"bbbbbbbbbbb",view_count:142901,upload_date:"20261201"}));`);
+  const dry = run("update", "--dry-run");
+  assert.match(dry, /zoe listing skipped: yt-dlp: rate limited/);
+  assert.match(dry, /sam 1 bbbbbbbbbbb/);
+  const full = run("update");
+  assert.match(full, /sam 0 added/);
+  assert.match(full, /0 pages changed/);
 });

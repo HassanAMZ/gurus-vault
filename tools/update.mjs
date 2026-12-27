@@ -31,7 +31,7 @@ function run(bin, args, { cwd = os.tmpdir(), input = "", env = process.env, sign
         let reason = "blocked or unavailable";
         if (err.code === "ENOENT") reason = "missing executable";
         else if (/members.only|join this channel/i.test(stderr)) reason = "members only";
-        else if (/429|rate.limit|usage limit|hit your limit|quota exceeded|confirm you.re not a bot/i.test(stderr + out))
+        else if (/429|rate.limit|usage limit|hit your limit|quota exceeded|confirm you.re not a bot/i.test(bin === "claude" ? stderr + out : stderr))
           reason = "rate limited";
         else if (!/unavailable/i.test(stderr) && (err.killed || (bin === "yt-dlp" && /timed? ?out|ETIMEDOUT/i.test(stderr))))
           reason = "timeout";
@@ -87,6 +87,7 @@ function discover(e, { limit, backfill, since }) {
   // Chosen by hand, so only the expert's own start date applies. A backfill ranks them with the rest.
   const chosen = [];
   for (const id of backfill ? [] : e.videos || []) {
+    check(typeof id === "string" && videoId.test(id), "invalid video ID");
     if (seen.has(id)) continue;
     seen.add(id);
     chosen.push({ id, channel: "", kind: "video", cutoff: floor });
@@ -199,7 +200,6 @@ export async function update(args) {
     }
     return !signal.aborted;
   });
-  if (signal.aborted) return;
   for (const plan of plans.values()) mergeListings(plan, backfill);
   if (values["dry-run"]) {
     for (const [e, { cap, videos }] of plans)
@@ -231,7 +231,7 @@ export async function update(args) {
     signal.throwIfAborted();
     const dir = fs.mkdtempSync(path.join(os.tmpdir(), "gurus-"));
     try {
-      const lines = await captions(e, v, dir, request);
+      const lines = await captions(e, v, dir, request, signal);
       refused = 0;
       return lines;
     } catch (err) {
@@ -240,7 +240,7 @@ export async function update(args) {
       if (refused >= 3) controller.abort();
       throw err;
     } finally {
-      fs.rmSync(dir, { recursive: true, force: true });
+      fs.rmSync(dir, { recursive: true, force: true, maxRetries: 3 });
     }
   }
   // A video that can't be read gives its place to the next one, for two more rounds at most.
@@ -357,7 +357,11 @@ export async function doctor() {
   if (errors) process.exitCode = 1;
 }
 
-async function captions(e, v, dir, request) {
+async function captions(e, v, dir, request, signal) {
+  const clearTracks = () => {
+    for (const f of fs.readdirSync(dir))
+      if (f.endsWith(".json3") || f.endsWith(".part")) fs.rmSync(path.join(dir, f), { force: true });
+  };
   for (const langs of ["en-orig", "en,en-US,en-GB"]) {
     const args = [
       "--no-playlist",
@@ -376,11 +380,13 @@ async function captions(e, v, dir, request) {
       watch(v.id),
     ];
     let metadata;
+    clearTracks();
     try {
       metadata = await request(args, dir);
     } catch (err) {
       if (err.message !== "yt-dlp: timeout") throw err;
-      await sleep(300);
+      clearTracks();
+      await sleep(300, undefined, { signal });
       metadata = await request(args, dir);
     }
     const [info] = rows(metadata);
