@@ -384,7 +384,7 @@ test("tiny single-thread build and failure cleanup stay inside the chosen output
   const repo = fs.mkdtempSync(path.join(os.tmpdir(), "gurus-fixture-"));
   t.after(() => fs.rmSync(repo, { recursive: true, force: true }));
   const out = path.join(repo, "output"), site = path.join(repo, "site");
-  for (const file of ["README.md", "examples", "skills/panel/room.html", "site/build.mjs", "site/src", "site/package.json"]) {
+  for (const file of ["README.md", "gurus.mjs", "examples", "skills/panel/room.html", "site/build.mjs", "site/src", "site/package.json"]) {
     fs.cpSync(path.join(here, "..", file), path.join(repo, file), { recursive: true });
   }
   fs.mkdirSync(path.join(site, "public"));

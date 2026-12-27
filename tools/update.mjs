@@ -27,7 +27,7 @@ function run(bin, args, { cwd = os.tmpdir(), input = "", env = process.env, sign
       { cwd, env, signal, timeout: bin === "claude" ? 600000 : 90000, maxBuffer: 16 << 20 },
       (err, out, stderr) => {
         if (err?.name === "AbortError") return reject(err);
-        if (!err || (bin === "yt-dlp" && /does not have a .* tab/i.test(stderr))) return resolve(out);
+        if (!err || (bin === "yt-dlp" && missingTab(stderr))) return resolve(out);
         let reason = "blocked or unavailable";
         if (err.code === "ENOENT") reason = "missing executable";
         else if (/members.only|join this channel/i.test(stderr)) reason = "members only";
@@ -369,6 +369,86 @@ export function quoteError(text) {
   }
 }
 
+// Linear scans over prose. Pair line-start fences first (even when the
+// closing fence has a suffix), then pair inline ticks on the remaining lines.
+export function stripCode(text) {
+  if (!text.includes("`")) return text;
+  const fences = /^```/gm;
+  let out = "", from = 0, open;
+  while ((open = fences.exec(text)) && fences.test(text)) {
+    out += text.slice(from, open.index);
+    from = fences.lastIndex;
+  }
+  const prose = out + text.slice(from);
+  out = "";
+  from = 0;
+  let tick = -1;
+  for (let i = 0; i < prose.length; i++) {
+    if (prose[i] === "\n") tick = -1;
+    else if (prose[i] === "`") {
+      if (tick < 0) tick = i;
+      else {
+        out += prose.slice(from, tick);
+        from = i + 1;
+        tick = -1;
+      }
+    }
+  }
+  return out + prose.slice(from);
+}
+
+export function* hrefs(prose) {
+  // A definition may span lines. Consume its whole label even on failure:
+  // all nested line-start '[' share its first ']', which may itself start ']('.
+  const marker = /\]\(|^\[[^\]]+/gm;
+  const definition = /\]:\s*/y, target = /<?([^\s)>]+)/y;
+  let match;
+  while ((match = marker.exec(prose))) {
+    if (match[0] !== "](") {
+      definition.lastIndex = marker.lastIndex;
+      if (!definition.test(prose)) continue;
+      marker.lastIndex = definition.lastIndex;
+    }
+    target.lastIndex = marker.lastIndex;
+    const link = target.exec(prose);
+    if (link) {
+      marker.lastIndex = target.lastIndex;
+      yield link[1];
+    }
+  }
+}
+
+export function stripReviewed(text) {
+  const prefix = "<!-- reviewed: ";
+  let out = "", from = 0, pos = 0;
+  while ((pos = text.indexOf(prefix, pos)) >= 0) {
+    const end = text.indexOf(">", pos + prefix.length);
+    if (end < 0) break;
+    if (text.startsWith("--", end - 2)) {
+      out += text.slice(from, pos);
+      from = end + 1;
+    }
+    pos = end + 1;
+  }
+  return out + text.slice(from);
+}
+
+export function missingTab(stderr) {
+  return stderr.split(/[\r\n\u2028\u2029]/).some((line) => {
+    const prefix = /does not have a /i.exec(line);
+    return prefix && / tab/i.test(line.slice(prefix.index + prefix[0].length));
+  });
+}
+
+// Only try a suffix once per run, including runs with thousands separators.
+export function refreshCounts(text, videos, cases, subjects, others) {
+  return text
+    .replace(/(?<![\d,])[\d,]+(?= (?:of their )?public videos)/g, videos)
+    .replace(/(?<![\d,])[\d,]+(?= real business cases)/g, cases)
+    .replace(/(?<![\d,])[\d,]+(?= subjects)/g, subjects)
+    .replace(/(?<!\d)\d+(?= other experts)/g, others);
+}
+
 export async function doctor() {
   let errors = 0;
   const report = (file, issue) => {
@@ -408,10 +488,7 @@ export async function doctor() {
     const dir = path.dirname(file);
     if (!links.has(dir)) links.set(dir, new Map());
     const checked = links.get(dir);
-    let prose = text;
-    if (text.includes("```")) prose = prose.replace(/^```[^]*?^```/gm, "");
-    if (text.includes("`")) prose = prose.replace(/`[^`\n]*`/g, "");
-    for (const [, href] of prose.matchAll(/(?:\]\(|^\[[^\]]+\]:\s*)<?([^\s)>]+)/gm)) {
+    for (const href of hrefs(stripCode(text))) {
       if (/^(?:[a-z]+:|\/\/|#)/i.test(href)) continue;
       if (!checked.has(href)) {
         let issue = "";
@@ -611,9 +688,7 @@ Today is ${new Date().toISOString().slice(0, 10)}. Upload date (YYYYMMDD): ${v.d
 ${e.shared ? "Shared channel. Only accept if the named expert personally teaches. Include speakerEvidence as an exact caption fragment of at least three words naming that expert as speaker (introduction or self-identification). Look for these names: " + e.shared.join(" or ") + '. A mention, question, host credit or channel name is insufficient. Otherwise return {"skip":true}.' : ""}
 Select ${v.duration >= 3600 ? "at most 12 distinct points spread across the full talk and at most 5 cases" : "a few distinct points, fewer for shorter clips"}.
 Card excerpt:
-${read(cardFile(e))
-  .replace(/<!-- reviewed: [^>]*-->/g, "")
-  .slice(0, 8000)}
+${stripReviewed(read(cardFile(e))).slice(0, 8000)}
 Video: ${v.title}
 ${lines.map((l) => "[" + l.t + "] " + l.text).join("\n")}`;
   const env = { ...process.env };
@@ -646,6 +721,8 @@ ${lines.map((l) => "[" + l.t + "] " + l.text).join("\n")}`;
 }
 
 const words = (s) => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+// The domain starts at a word boundary. Phone separators exclude digits,
+// so only the preceding nine digits can lead to a retry within a run.
 const plain = (s) =>
   typeof s === "string" &&
   s.trim() &&
@@ -893,11 +970,7 @@ export function refresh() {
   for (const rel of ["README.md", "vault/README.md", ".claude-plugin/plugin.json", ".claude-plugin/marketplace.json"]) {
     const file = path.join(root, rel);
     const before = read(file);
-    let text = before
-      .replace(/[\d,]+(?= (?:of their )?public videos)/g, videos)
-      .replace(/[\d,]+(?= real business cases)/g, cases)
-      .replace(/[\d,]+(?= subjects)/g, String(topics.length))
-      .replace(/\d+(?= other experts)/g, String(experts.length - 3))
+    let text = refreshCounts(before, videos, cases, String(topics.length), String(experts.length - 3))
       .replace(/Ask \d+ /g, "Ask " + experts.length + " ")
       .replace(/"version": "[^"]+"/, `"version": "${version}"`);
     if (rel === "README.md") {
