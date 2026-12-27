@@ -109,7 +109,7 @@ function search(words, opts) {
     let best = null;
     for (let i = skip; i < lines.length; i++) {
       const line = lines[i];
-      if (line.startsWith("# ") || line.startsWith("<!--") || /^\[[^\]]*\]\(\.\.\/\.\.\/cards\//.test(line) || line.startsWith("tags:")) continue;
+      if (line.startsWith("# ") || line.startsWith("<!--") || line.startsWith("Source: [") || /^\[[^\]]*\]\(\.\.\/\.\.\/cards\//.test(line) || line.startsWith("tags:")) continue;
       if (opts.expert && !info.expert && !line.includes(`videos/${opts.expert}/`)) continue;
       const shown = clean(line);
       const found = res.filter((r) => r.test(shown)).length;
