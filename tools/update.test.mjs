@@ -68,7 +68,7 @@ test("Latest is bounded, newest first, repeatable and preserves the body", () =>
   assert.ok(page.endsWith("## In short\nbody"));
 });
 
-test("offline update skips a failure, remembers empty videos and never duplicates", (t) => {
+function fixture(t) {
   const cwd = fs.mkdtempSync(path.join(os.tmpdir(), "vault-test-"));
   t.after(() => fs.rmSync(cwd, { recursive: true, force: true }));
   const write = (f, s) => fs.writeFileSync(path.join(cwd, f), s, { mode: 0o755 });
@@ -82,6 +82,18 @@ test("offline update skips a failure, remembers empty videos and never duplicate
   write("vault/topics/test/sales.md", "# Sales\n## In short\n");
   for (const f of ["README.md", "vault/README.md", ".claude-plugin/marketplace.json", ".claude-plugin/plugin.json"])
     write(f, "{}");
+  const run = (...args) =>
+    execFileSync(process.execPath, ["gurus.mjs", ...args], {
+      cwd,
+      env: { PATH: cwd + path.delimiter + path.dirname(process.execPath) },
+      stdio: "pipe",
+      encoding: "utf8",
+    });
+  return { cwd, read, write, run };
+}
+
+test("offline update skips a failure, remembers empty videos and never duplicates", (t) => {
+  const { cwd, read, write, run } = fixture(t);
   write(
     "yt-dlp",
     `#!/usr/bin/env node
@@ -100,12 +112,6 @@ const fs=require("fs"),p=fs.readFileSync(0,"utf8");
 fs.appendFileSync(${JSON.stringify(path.join(cwd, "calls"))},"x");
 console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,lesson:"Test.",why:"Evidence.",topics:["sales","../escape"],card:true}],cases:[{t:5,business:"Gym",problem:"Loss",advice:"Test."}]}));`,
   );
-  const run = (...args) =>
-    execFileSync(process.execPath, ["gurus.mjs", ...args], {
-      cwd,
-      env: { ...process.env, PATH: cwd + path.delimiter + process.env.PATH },
-      encoding: "utf8",
-    });
   // A new channel starts with its newest videos, whatever their age.
   assert.match(run("update", "--dry-run"), /sam 5 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc nnnnnnnnnnn ooooooooooo/);
   fs.mkdirSync(path.join(cwd, "vault/videos/sam"), { recursive: true });
@@ -164,4 +170,211 @@ else console.log('{"id":"lllllllllll","view_count":1}');`,
   assert.ok(!read("vault/videos/sam/ccccccccccc.md").includes("<img>"));
   assert.match(read("vault/cases/sam/ccccccccccc-1.md"), /Gym/);
   assert.match(run("doctor"), /0 issues/);
+});
+
+test("speaker search stops before irrelevant captions and keeps complete words across splits", () => {
+  const unreadable = { get text() { throw Error("unnecessary read"); } };
+  for (const evidence of [null, "Gia speaks", "I am Giant", "I am Susan"])
+    assert.equal(confirmsSpeaker(["Gia"], evidence, [unreadable]), false);
+  const parts = ["Hi, I'M", "—", "Gia", "Laudi!", "Welcome"].map((text) => ({ text }));
+  assert.equal(confirmsSpeaker(["Gia Laudi"], "i m Gia Laudi welcome", [...parts, unreadable]), true);
+  assert.equal(confirmsSpeaker(["Gia"], "m Gia Laud", parts), false);
+  assert.equal(confirmsSpeaker(["Gia"], "I am Gia Laudi", parts), false);
+});
+
+test("copied prose matches ten whole Unicode words at every alignment, from 10 minutes to 12 hours", () => {
+  const phrase = "Été 三 ٧ über 𝟠 İstanbul Αθήνα déjà café 東京";
+  const tokens = (s) => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
+  const exact = tokens(phrase).join(" ");
+  for (const duration of [600, 3600, 10800, 21600, 43200]) {
+    const captions = Array.from({ length: duration / 4 }, (_, i) => ({
+      t: 4 * i, text: "a different caption number" + i + " talks about making something useful",
+    }));
+    const middle = captions.length / 2;
+    captions[0].text = "first second third fourth fifth sixth seventh eighth ninth tenth";
+    captions[middle].text = "ÉTÉ—三,٧/über 𝟠";
+    captions[middle + 1].text = "İstanbul…Αθήνα déjà café 東京";
+    captions.at(-1).text = "the last ten words of this talk are very memorable";
+    const source = tokens(captions.map((l) => l.text).join(" "));
+    // Reference the old ten-word test independently, including caption boundaries.
+    const runs = new Set();
+    for (let i = 0; i + 10 <= source.length; i++) runs.add(source.slice(i, i + 10).join(" "));
+    const candidates = [
+      captions[0].text, captions.at(-1).text, phrase, exact.split(" ").slice(0, 9).join(" ") + " different",
+      "x" + captions[0].text, captions.at(-1).text + "ly",
+      ...Array.from({ length: 5 }, (_, i) => "prefix ".repeat(i) + exact + " suffix"),
+    ];
+    const lessons = candidates.map((lesson) => ({ ...good, t: 0, lesson }));
+    const expected = lessons.filter(({ lesson }) => {
+      const w = tokens(lesson);
+      return !w.some((_, i) => runs.has(w.slice(i, i + 10).join(" ")));
+    });
+    assert.equal(expected.length, 3);
+    const result = validate({
+      lessons: [...lessons, { ...good, t: 0, why: phrase }],
+      summary: phrase,
+      cases: ["business", "problem", "advice"].map((key) => ({
+        t: 0, business: "Store", problem: "Loss", advice: "Test", [key]: phrase,
+      })),
+    }, captions, duration);
+    assert.deepEqual(result, { lessons: expected, summary: "", cases: [], quotes: [] });
+  }
+});
+
+test("quote windows include duplicate start times, exclude 30 seconds and preserve unsorted input order", () => {
+  const start = { t: 5, text: "start here" }, second = { t: 5, text: "and now" };
+  const end = { t: 34, text: "the end" }, late = { t: 35, text: "too late " + "more ".repeat(80) };
+  for (const captions of [[start, second, end, late], [late, start, second, end]]) {
+    const quotes = ["too late", "start here and now", "now the end", "THE END"].map((quote) => ({ t: 5, quote }));
+    quotes.push({ get t() { throw Error("read past three valid quotes"); } });
+    assert.deepEqual(validate({ lessons: [good], quotes }, captions, 60).quotes, quotes.slice(1, 4));
+  }
+  assert.throws(() => validate({ lessons: [good] }, [start], 60), /too long/);
+});
+
+test("doctor reports cached failures per file in walk order, checks metadata and ignores code", (t) => {
+  const { cwd, write, run } = fixture(t);
+  fs.mkdirSync(path.join(cwd, "vault/videos/sam"), { recursive: true });
+  write("docs/a b.md", "ok");
+  write("docs/data.txt", "ok");
+  write("docs/links.md", "[good](a%20b.md?x=1#anchor) [text](data.txt) [root](../README.md)\n" +
+    "`[ignored](missing.md)`\n```md\n[ignored](also-missing.md)\n```\n");
+  assert.match(run("doctor"), /0 issues/);
+  write("vault/cards/other.md", "# Unexpected");
+  write("vault/topics/test/other.md", "# Unexpected");
+  write("vault/videos/sam/bad.md", "## Quotes\n- no timestamp\n");
+  write("vault/experts.json", JSON.stringify({ experts: [{ slug: "sam" }, { slug: "BAD" }] }));
+  write("docs/x.md", "[bad](missing.md) [invalid](%zz)\n");
+  write("docs/y.md", "[bad](missing.md) [text](missing.txt)\n");
+  assert.throws(() => run("doctor"), (err) => {
+    assert.equal(err.status, 1);
+    assert.match(err.stdout, /9 issues/);
+    assert.match(err.stderr, /invalid slug or video ID/);
+    assert.match(err.stderr, /BAD.md missing/);
+    assert.match(err.stderr, /unknown expert/);
+    assert.match(err.stderr, /unknown topic/);
+    assert.match(err.stderr, /quote missing timestamp/);
+    assert.match(err.stderr, /x.md broken link missing.md\n.*x.md invalid link %zz\n.*y.md broken link missing.md\n.*y.md broken link missing.txt/);
+    return true;
+  });
+});
+
+test("undated notes leave the discovery window open and long front matter still supplies a date", (t) => {
+  const { cwd, write, run } = fixture(t);
+  fs.mkdirSync(path.join(cwd, "vault/videos/sam"), { recursive: true });
+  write("yt-dlp", '#!/usr/bin/env node\nconsole.log(\'{"id":"aaaaaaaaaaa","upload_date":"20000101","view_count":9}\');');
+  write("vault/videos/sam/u.md", "---\ntitle: Undated\n---\n" + "text ".repeat(200));
+  assert.match(run("update", "--since", "2020-01-01", "--dry-run"), /sam 1 aaaaaaaaaaa/);
+  write("vault/videos/sam/v.md", "---\ntitle: " + "X".repeat(600) + "\ndate: 20200101\n---\n");
+  assert.match(run("update", "--since", "2020-01-01", "--dry-run"), /sam 0/);
+  assert.match(run("update", "--backfill", "1", "--dry-run"), /sam 1 aaaaaaaaaaa/);
+});
+
+test("tab listings overlap, preserve configured tie order and stop dispatching on 429", (t) => {
+  const { cwd, read, write, run } = fixture(t);
+  const sam = { slug: "sam", name: "Sam", channels: ["@a", "@b", "@c", "@d"] };
+  write("vault/experts.json", JSON.stringify({ experts: [sam] }));
+  write("yt-dlp", `#!/usr/bin/env node
+const fs = require("fs"), url = process.argv.at(-1), c = url.split("@")[1][0];
+const log = __dirname + "/tabs";
+fs.appendFileSync(log, "+" + c);
+setTimeout(() => {
+  fs.appendFileSync(log, "-" + c);
+  console.log(JSON.stringify({id:c.repeat(11),view_count:3}));
+  console.log(JSON.stringify({id:"zzzzzzzzzzz",view_count:3}));
+}, c === "a" ? 250 : 80);`);
+  assert.match(run("update", "--dry-run"), /sam 5 aaaaaaaaaaa zzzzzzzzzzz bbbbbbbbbbb ccccccccccc ddddddddddd/);
+  let active = 0, peak = 0;
+  for (const event of read("tabs").match(/[+-]/g)) {
+    active += event === "+" ? 1 : -1;
+    peak = Math.max(peak, active);
+  }
+  assert.ok(peak > 1 && peak <= 5);
+  write("yt-dlp", `#!/usr/bin/env node
+require("fs").appendFileSync(__dirname + "/attempts", process.argv.includes("--flat-playlist") ? "t" : "v");
+console.error("HTTP 429"); process.exit(1);`);
+  assert.match(run("update"), /listing skipped: yt-dlp: rate limited/);
+  assert.match(read("attempts"), /^t{1,5}$/);
+  write("vault/experts.json", JSON.stringify({ experts: [{ ...sam, tabs: ["bad"] }] }));
+  assert.match(run("update"), /invalid channel or tab/);
+});
+
+function selected(write, ids) {
+  const sam = { name: "Sam", slug: "sam", channels: [], videos: [...ids].map((c) => c.repeat(11)) };
+  write("vault/experts.json", JSON.stringify({ experts: [sam] }));
+  write("vault/cards/sam.md", "---\nvideos: 0\n---\n# Sam\n## Beliefs\n");
+}
+
+const download = `
+console.log(JSON.stringify({duration:90, title:id, availability:"public", upload_date:"20261201"}));
+fs.writeFileSync("track.en.json3", JSON.stringify({events:[{tStartMs:0,segs:[{utf8:"caption ".repeat(100)}]}]}));`;
+
+test("pause spaces caption attempts, retries once and overlaps Claude without losing shared edits", (t) => {
+  const { write, read, run } = fixture(t);
+  selected(write, "abc");
+  write("yt-dlp", `#!/usr/bin/env node
+const fs=require("fs"), args=process.argv, id=args.at(-1).slice(-11), log=__dirname+"/events";
+if(args[args.indexOf("--socket-timeout")+1] !== "12" || args[args.indexOf("--sub-langs")+1] !== "en-orig") process.exit(1);
+const first=!fs.existsSync(log);
+fs.appendFileSync(log,"yt "+id[0]+" "+Date.now()+"\\n");
+if(first){console.error("The read operation timed out");process.exit(1);}
+${download}`);
+  write("claude", `#!/usr/bin/env node
+const fs=require("fs"), id=fs.readFileSync(0,"utf8").split("Video: ")[1][0];
+const log=event=>fs.appendFileSync(__dirname+"/events",event+" "+id+" "+Date.now()+"\\n");
+log("start");
+setTimeout(()=>{
+  log("end");
+  console.log(JSON.stringify({lessons:[{t:0,lesson:"Lesson "+id,why:"Evidence",card:true,topics:["sales"]}]}));
+},id==="a"?1800:100);`);
+  assert.match(run("update", "--pause", "1"), /sam 3 added/);
+  const events = read("events").trim().split("\n");
+  const requests = events.filter((l) => l.startsWith("yt ")).map((l) => l.split(" "));
+  assert.equal(requests.map(([, id]) => id).join(""), "aabc");
+  for (let i = 1; i < requests.length; i++) assert.ok(requests[i][2] - requests[i - 1][2] >= 900);
+  assert.match(events.join("\n"), /start a[^]*start b[^]*end a/);
+  assert.match(read("vault/cards/sam.md"), /videos: 3/);
+  for (const file of ["vault/cards/sam.md", "vault/topics/test/sales.md"])
+    for (const c of "abc") assert.ok(read(file).includes(c.repeat(11) + ".md"));
+  assert.match(run("doctor"), /0 issues/);
+});
+
+test("permanent caption errors are not retried and a second timeout ends the attempt", (t) => {
+  const { write, read, run } = fixture(t);
+  selected(write, "abcd");
+  write("yt-dlp", `#!/usr/bin/env node
+const id=process.argv.at(-1).slice(-11)[0];
+require("fs").appendFileSync(__dirname+"/requests",id);
+console.error({a:"timeout",b:"members only",c:"unavailable",d:"HTTP 429 timeout"}[id]);
+process.exit(1);`);
+  assert.match(run("update"), /yt-dlp: timeout/);
+  assert.equal([...read("requests")].sort().join(""), "aabcd");
+});
+
+test("a Claude limit cancels the pending caption pause and queued videos", (t) => {
+  const { write, read, run } = fixture(t);
+  selected(write, "abcd");
+  write("yt-dlp", `#!/usr/bin/env node
+const fs=require("fs"), id=process.argv.at(-1).slice(-11);
+fs.appendFileSync(__dirname+"/requests",id[0]);
+${download}`);
+  write("claude", '#!/usr/bin/env node\nconsole.log("usage limit");');
+  assert.match(run("update", "--pause", "2"), /claude: rate limited/);
+  assert.equal(read("requests"), "a");
+});
+
+test("paced refusals stop after three requests made in round-robin expert order", (t) => {
+  const { write, read, run } = fixture(t);
+  write("vault/cards/zoe.md", "# Zoe\n## Beliefs\n");
+  write("vault/experts.json", JSON.stringify({
+    experts: [
+      { slug: "sam", name: "Sam", channels: [], videos: ["aaaaaaaaaaa", "bbbbbbbbbbb", "ccccccccccc"] },
+      { slug: "zoe", name: "Zoe", channels: [], videos: ["xxxxxxxxxxx", "yyyyyyyyyyy"] },
+    ],
+  }));
+  write("yt-dlp", `#!/usr/bin/env node
+require("fs").appendFileSync(__dirname+"/attempts",process.argv.at(-1).slice(-11)[0]);
+console.error("HTTP 429"); process.exit(1);`);
+  assert.match(run("update", "--pause", "1"), /rate limited/);
+  assert.equal(read("attempts"), "axb");
 });
