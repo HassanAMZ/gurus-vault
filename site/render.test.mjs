@@ -164,7 +164,7 @@ const loaded = (video, poster) => {
 };
 
 test("the one matching poster and the captions load when the film gets near", () => {
-  for (const [phone, poster] of [[true, "/film/gurus-vault-poster-phone.jpg"], [false, "/film/gurus-vault-poster.jpg"]]) {
+  for (const [phone, poster] of [[true, "/film/gurus-vault-poster-phone.v2.webp"], [false, "/film/gurus-vault-poster.v2.webp"]]) {
     const { video, observers: [io] } = runFilm({ phone });
     assert.equal(io.opts.rootMargin, "400px 0px");
     io.fn([{ isIntersecting: false }]);
@@ -178,7 +178,12 @@ test("the one matching poster and the captions load when the film gets near", ()
 });
 
 test("the poster matches the cut the browser picked, even after a resize", () => {
-  for (const [phone, file, poster] of [[false, "gurus-vault-phone.mp4", "gurus-vault-poster-phone.jpg"], [true, "gurus-vault.mp4", "gurus-vault-poster.jpg"]]) {
+  for (const [phone, file, poster] of [
+    [false, "gurus-vault-phone.mp4", "gurus-vault-poster-phone.v2.webp"],
+    [false, "gurus-vault-phone.v2.av1.mp4", "gurus-vault-poster-phone.v2.webp"],
+    [true, "gurus-vault.mp4", "gurus-vault-poster.v2.webp"],
+    [true, "gurus-vault.v2.av1.mp4", "gurus-vault-poster.v2.webp"],
+  ]) {
     const { video, observers: [io] } = runFilm({ phone, currentSrc: `https://gurus-vault.crisper.io/film/${file}` });
     io.fn([{ isIntersecting: true }]);
     loaded(video, `/film/${poster}`);
@@ -189,9 +194,9 @@ test("play, focus or hover attaches the default captions track early, and so doe
   for (const type of ["play", "focus", "pointerenter"]) {
     const { video } = runFilm();
     video.fire(type);
-    loaded(video, "/film/gurus-vault-poster.jpg");
+    loaded(video, "/film/gurus-vault-poster.v2.webp");
   }
-  loaded(runFilm({ observer: false }).video, "/film/gurus-vault-poster.jpg");
+  loaded(runFilm({ observer: false }).video, "/film/gurus-vault-poster.v2.webp");
 });
 
 test("the stylesheet keeps the costly effects out", () => {
