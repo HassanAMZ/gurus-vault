@@ -80,7 +80,7 @@ node gurus.mjs update
 node gurus.mjs doctor
 ```
 
-Use `--expert <slug> --limit 3` to try a smaller batch. A new channel starts with its 15 newest eligible videos by default. For guest appearances on shared channels, add individual YouTube IDs to the expert’s `videos` list in [experts.json](vault/experts.json). The updater uses English captions and one Claude call per video. Set `GURUS_MODEL` to change the default model, `claude-opus-5-6`. Review the notes and timestamps before sharing. The command leaves scheduling and publication to you.
+Use `--expert <slug> --limit 3` to try a smaller batch. A run looks back 30 days at most and reads up to 15 videos per expert. If your clone is older than that, add `--since 2026-11-01` and a higher `--limit`. A new channel starts with its 15 newest eligible videos. For guest appearances on shared channels, add individual YouTube IDs to the expert’s `videos` list in [experts.json](vault/experts.json). The updater uses English captions and one Claude call per video. Set `GURUS_MODEL` to change the default model, `claude-opus-5-6`. Review the notes and timestamps before sharing. The command leaves scheduling and publication to you.
 
 ## Use it without an agent
 
