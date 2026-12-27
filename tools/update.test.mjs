@@ -22,7 +22,7 @@ test("weekly retry window spans month and year boundaries", () => {
 
 test("a routine run reads a month at most, and --since or a new channel can go further", () => {
   const now = new Date("2027-01-20T12:00:00Z");
-  assert.equal(windowStart("20230323", undefined, now), "20261221");
+  assert.equal(windowStart("20230323", undefined, now), "20261223");
   assert.equal(windowStart("20270118", undefined, now), "20270104");
   assert.equal(windowStart("20270118", "20260101", now), "20260101");
   assert.equal(windowStart(undefined, undefined, now), "");
@@ -121,7 +121,7 @@ console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,
   assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ooooooooooo .*nnnnnnnnnnn/);
   assert.ok(!fs.existsSync(path.join(cwd, "calls")));
   // The first video can't be read, so its place goes to the next one, which teaches nothing and uses it up.
-  assert.match(run("update", "--limit", "1"), /aaaaaaaaaaa skipped: yt-dlp[^]*bbbbbbbbbbb skipped: no teaching[^]*sam 0 added/);
+  assert.match(run("update", "--limit", "1", "--pause", "1"), /aaaaaaaaaaa skipped: yt-dlp[^]*bbbbbbbbbbb skipped: no teaching[^]*sam 0 added/);
   assert.equal(read("calls"), "x");
   assert.match(run("update"), /sam 2 added/);
   assert.match(run("update"), /sam 0 added/);

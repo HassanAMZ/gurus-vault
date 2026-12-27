@@ -58,12 +58,12 @@ export function lookback(date) {
   return day.toISOString().slice(0, 10).replaceAll("-", "");
 }
 
-// A routine run reads the last 30 days. Older gaps are for --since or --backfill.
+// A routine run reads the last four weeks, just short of what a listing calls "1 month ago". Older gaps are for --since or --backfill.
 export function windowStart(newest, since, now = new Date()) {
   if (!newest) return "";
   if (since) return since;
   const month = new Date(now);
-  month.setUTCDate(month.getUTCDate() - 30);
+  month.setUTCDate(month.getUTCDate() - 28);
   return [lookback(newest), month.toISOString().slice(0, 10).replaceAll("-", "")].sort().at(-1);
 }
 
@@ -105,7 +105,7 @@ async function discover(e, { limit, backfill, since }, skip) {
           if ((duration && duration < (e.minMinutes || 0) * 60) || ["is_live", "is_upcoming"].includes(live_status)) continue;
           // Listings round ages down, so a video dated before the window is truly older.
           // The exact date is checked again with the captions before any model call.
-          if (upload_date && upload_date < lookback(cutoff)) continue;
+          if (upload_date && upload_date < cutoff) continue;
           if (backfill && !Number.isFinite(view_count)) continue;
           seen.add(id);
           found.push({ id, channel, kind: tab === "streams" ? "stream" : "video", cutoff, views: view_count, listed });
@@ -137,6 +137,7 @@ export async function update(args) {
       expert: { type: "string" },
       limit: { type: "string" },
       since: { type: "string" },
+      pause: { type: "string" },
       "dry-run": { type: "boolean" },
     },
   });
@@ -146,6 +147,8 @@ export async function update(args) {
   check(backfill === undefined || (Number.isSafeInteger(backfill) && backfill > 0 && !limit), "use --backfill N or --limit N");
   check(values.since === undefined || (/^\d{4}-\d{2}-\d{2}$/.test(values.since) && !backfill), "use --since YYYY-MM-DD, without --backfill");
   const since = values.since?.replaceAll("-", "");
+  const pause = Number(values.pause ?? 0);
+  check(Number.isSafeInteger(pause) && pause >= 0 && pause <= 3600, "use --pause SECONDS");
   const chosen = experts.filter((e) => values.expert === undefined || e.slug === values.expert);
   check(chosen.length && chosen.every((e) => slug.test(e.slug)), "unknown expert");
   const limited = (err) => err.message.includes("rate limited");
@@ -180,7 +183,8 @@ export async function update(args) {
     const jobs = [...plans]
       .flatMap(([e, plan]) => plan.videos.splice(0, plan.cap).map((v, turn) => ({ e, plan, v, turn })))
       .sort((a, b) => a.turn - b.turn);
-    await pool(jobs, 3, async ({ e, plan, v }) => {
+    await pool(jobs, pause ? 1 : 3, async ({ e, plan, v }) => {
+      if (pause) await new Promise((done) => setTimeout(done, pause * 1000));
       try {
         if (await add(e, v, pages)) {
           added.set(e, added.get(e) + 1);
