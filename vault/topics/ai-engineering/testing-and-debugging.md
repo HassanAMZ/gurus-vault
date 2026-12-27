@@ -8,6 +8,11 @@ built: 2026-12-22
 
 Verifying that code works and finding bugs · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Make agent work mergeable by letting agents run and check it themselves: support several dev servers per machine, share realistic data, and add CPU and RAM through extra machines over SSH. ([21:26](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1286s))
+- 2026-12-23 · **Jon Loomer** · Use AI to work out why something is broken, not only to build new things. ([6:05](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=365s))
+
 ## December 2026 update
 
 - **Theo Browne** · Earn the right to swarms by building CPU/RAM capacity, realistic multi-OS test environments, and self-verification first. ([8:11](../../videos/theo-browne/XR8DKGE-fMM.md) [▶](https://www.youtube.com/watch?v=XR8DKGE-fMM&t=491s))

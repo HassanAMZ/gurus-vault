@@ -10,6 +10,8 @@ Use consultative questions to uncover buyer needs and qualify opportunities. · 
 
 ## Latest
 
+- 2026-12-22 · **Alex Beck** · Build the prospect's own details into scripted questions, such as asking why Facebook ads are the next lever for going from $100,000 to $200,000 a month. ([16:58](../../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=1018s))
+- 2026-12-22 · **Alex Beck** · Run discovery in reverse: open with future goals, then ask where they stand now and finish on the problems blocking them before pitching. ([10:29](../../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=629s))
 - 2025-02-04 · **Josh Steinberg (WellnessLeads)** · Open the consultation by asking what prompted the visit, how long the issue has lasted, what they tried and why now. Then ask for their ideal look, summarize it all and check whether you missed anything. ([5:45](../../videos/josh-steinberg/i9J3XBNIkcI.md) [▶](https://www.youtube.com/watch?v=i9J3XBNIkcI&t=345s))
 - 2024-08-20 · **Josh Steinberg (WellnessLeads)** · After brief rapport, dig past the surface complaint: ask how long it has bothered them, what they tried, what another three to six months untreated would mean, and why it is a priority now. ([16:43](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1003s))
 - 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Use a quick, mostly checkbox intake form covering the specific issue, past treatments tried, ideal outcome and reason for coming in now, then base the consultation on it. ([13:09](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=789s))

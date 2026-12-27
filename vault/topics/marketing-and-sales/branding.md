@@ -12,6 +12,7 @@ Building company and founder brands, naming and rebranding · [Michal Malewicz](
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Once the team and offers are in place, invest in founder authority through a book and one or more podcasts, aiming to be a category of one. Use the service you sell in your own business. ([8:35](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=515s))
 - 2026-09-03 · **Steven Baterina** · Look for thumbnail ideas outside YouTube, such as Instagram reel covers, album covers and magazine layouts, then adapt them to your video. ([3:49](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=229s))
 - 2025-01-27 · **Barry Hott (Hott Growth)** · Treat ugly as less polished than your marketing instinct wants, not as ugly as possible. Luxury brands can shoot on a phone while the setting signals luxury, such as a yacht or private plane. ([1:44:17](../../videos/barry-hott/0Jm7uL05yO4.md) [▶](https://www.youtube.com/watch?v=0Jm7uL05yO4&t=6257s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · For luxury or fashion, shoot on a phone in natural light but surround the product with elegant accessories, props and an aspirational setting. ([1:26:19](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5179s))

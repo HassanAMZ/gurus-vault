@@ -10,6 +10,7 @@ Explain what buyers get and what it costs in a compelling offer. · [Harry Dry (
 
 ## Latest
 
+- 2026-12-22 · **Alex Beck** · Close in order: exhaust questions with short answers, confirm they believe the product fits, then recap the value, state the price and go straight into next steps. With sophisticated buyers, give the price after the core promise and before the pillars. ([36:44](../../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=2204s))
 - 2018-01-14 · **Neville Medhora (Copywriting Course)** · When an offer uses an abstract number, add a sentence explaining what it gets the customer, such as saying 50,000 airline points covers two free round trips. ([4:08](../../videos/neville-medhora/9sxINAQ25PY.md) [▶](https://www.youtube.com/watch?v=9sxINAQ25PY&t=248s))
 
 ## In short

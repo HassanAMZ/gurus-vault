@@ -10,6 +10,11 @@ Choose targeting, personalization, and campaign formats for reaching the right a
 
 ## Latest
 
+- 2026-12-22 · **Ben Heath (Heath Media)** · Optimize for the event closest to the final result you want, such as a purchase or a paying client, provided it happens often enough for Meta to learn from it. ([0:20](../../videos/ben-heath/QF5QI3llQzY.md) [▶](https://www.youtube.com/watch?v=QF5QI3llQzY&t=20s))
+- 2026-12-15 · **Ben Heath (Heath Media)** · Include a column showing how much each customer has spent, then create a value-based lookalike. If you lack that data, a standard list still works. ([10:39](../../videos/ben-heath/Es2xtQcfH-I.md) [▶](https://www.youtube.com/watch?v=Es2xtQcfH-I&t=639s))
+- 2026-12-15 · **Ben Heath (Heath Media)** · Build the source audience from data Meta lacks, ideally a customer list exported from your CRM or email platform, instead of Instagram followers or Facebook video viewers. ([9:11](../../videos/ben-heath/Es2xtQcfH-I.md) [▶](https://www.youtube.com/watch?v=Es2xtQcfH-I&t=551s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Aim for 20 or more good ads per ad set, mixing statics, carousels and video styles such as founder-led, user-generated, testimonial and animated. Do not delay a launch if you have fewer. ([15:20](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=920s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Cap live ad sets by dividing weekly Meta budget by average cost per conversion, then dividing by 50. If the result is a fraction below one, run one; at about 1.3, still run one. ([2:47](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=167s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · Keep the performance goal on conversions, or on conversion value when purchase amounts are tracked; never switch it to link clicks, reach or impressions. ([28:10](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=1690s))
 - 2025-01-14 · **Ben Heath (Heath Media)** · As a beginner, pick only the leads or sales objective: sales if people can check out directly on your site, leads if a call or other step comes before buying. ([16:10](../../videos/ben-heath/BZrio_G_1Cs.md) [▶](https://www.youtube.com/watch?v=BZrio_G_1Cs&t=970s))
 

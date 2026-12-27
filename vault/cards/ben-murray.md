@@ -134,3 +134,5 @@ _Avoid these responses when speaking from this perspective:_
 - [Scaling and growth](../topics/business/scaling-growth.md)
 - [Operations and systems](../topics/business/operations-systems.md)
 - [AI and software tools](../topics/business/ai-tools.md)
+
+<!-- reviewed: f8OFOOsdmBQ -->

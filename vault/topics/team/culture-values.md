@@ -10,11 +10,12 @@ Defining values, standards, mission and recognition on a team · [Leila Hormozi]
 
 # Culture and values
 
-## December 2026 update
+## Latest
 
-- **Leila Hormozi** · Screen founders and leaders primarily for three core values—sincere candor, unimpeachable character, and competitive greatness—before hard skills. ([0:00](../../videos/leila-hormozi/vJtHtWhB8uw.md) [▶](https://www.youtube.com/watch?v=vJtHtWhB8uw))
-- **Leila Hormozi** · Test values with indirect behavioral questions and judge how quickly and specifically the candidate recalls real examples. ([1:31](../../videos/leila-hormozi/vJtHtWhB8uw.md) [▶](https://www.youtube.com/watch?v=vJtHtWhB8uw&t=91s))
-- **Alex Hormozi** · Treat the worst performer on the team as the standard you actually accept, whatever you say about excellence. ([1:04](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=64s))
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Make onboarding a shared process with common standards that every hire goes through, lasting three to six months rather than a day or two. The founder should stay actively involved until about $3 million, when a COO is well integrated. ([17:59](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1079s))
+- 2026-12 · **Leila Hormozi** · Screen founders and leaders primarily for three core values—sincere candor, unimpeachable character, and competitive greatness—before hard skills. ([0:00](../../videos/leila-hormozi/vJtHtWhB8uw.md) [▶](https://www.youtube.com/watch?v=vJtHtWhB8uw))
+- 2026-12 · **Leila Hormozi** · Test values with indirect behavioral questions and judge how quickly and specifically the candidate recalls real examples. ([1:31](../../videos/leila-hormozi/vJtHtWhB8uw.md) [▶](https://www.youtube.com/watch?v=vJtHtWhB8uw&t=91s))
+- 2026-12 · **Alex Hormozi** · Treat the worst performer on the team as the standard you actually accept, whatever you say about excellence. ([1:04](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=64s))
 
 ## In short
 - **Culture is the reward-and-punishment rules people actually see enforced, not the values you announce.** Staff learn the rules by watching what happens to others: lateness that goes unremarked becomes the norm, and a rude top performer who is kept tells everyone that output beats behavior. ([0:31](../../videos/alex-hormozi/H8QfAfCbOXs.md) [▶](https://www.youtube.com/watch?v=H8QfAfCbOXs&t=31s)) ([1:30](../../videos/leila-hormozi/9OkBN4uor5M.md) [▶](https://www.youtube.com/watch?v=9OkBN4uor5M&t=90s)) ([6:07](../../videos/alex-hormozi/-UzJOk85OZI.md) [▶](https://www.youtube.com/watch?v=-UzJOk85OZI&t=367s)) ([4:14:58](../../videos/alex-hormozi/vhOV_Od0A3M.md) [▶](https://www.youtube.com/watch?v=vhOV_Od0A3M&t=15298s)) ([12:11](../../videos/leila-hormozi/T9Rn-vhGBPY.md) [▶](https://www.youtube.com/watch?v=T9Rn-vhGBPY&t=731s))

@@ -12,6 +12,8 @@ Establish repeatable checks for accuracy, usefulness, and publishing quality. ·
 
 ## Latest
 
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Never let an AI agent publish or send on your behalf without a person in control. If you outsource thought leadership, choose an agency that may use AI over an agent that posts by itself. ([5:56](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=356s))
+- 2026-12-18 · **Glenn Gabe** · If you use programmatic pages, supplement the assembled data with your own data, analysis, images or video that genuinely helps users. ([17:28](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1048s))
 - 2026-12-01 · **Glenn Gabe** · Do not bulk up commodity pages with AI-generated FAQs mined from People Also Ask or AI prompts. ([5:24](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=324s))
 - 2025-12-10 · **Neil Patel** · Use AI for ideas and first drafts, then check the source and date of every statistic or claim, and keep strategic decisions under human oversight. ([5:07](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=307s))
 

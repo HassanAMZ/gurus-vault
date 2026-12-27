@@ -8,6 +8,10 @@ built: 2026-12-22
 
 What models really cost to run, including reasoning-token spend · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Build at least 10 evals from past tasks you ran on high, extra-high or max reasoning, then test where low or medium finishes them without a meaningful quality drop. ([36:31](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2191s))
+
 ## December 2026 update
 
 - **Theo Browne** · Shared team agent threads stay blocked by single-user subscription ToS until API pricing drops sharply. ([19:26](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=1166s))

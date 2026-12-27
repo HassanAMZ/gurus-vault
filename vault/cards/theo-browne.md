@@ -1,18 +1,20 @@
 ---
 guru: theo-browne
 channels: [@theo]
-videos: 139
+videos: 140
 built: 2026-12-22
 ---
 
 # Theo Browne
 
-AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks · @theo · from 139 videos and streams · [all gurus](../README.md)
+AI engineering and developer tools: model choice and cost, coding agents and harnesses, usage limits, TypeScript and web stacks · @theo · from 140 videos and streams · [all gurus](../README.md)
 
 # Theo Browne
 
 ## Latest
 
+- 2026-12-24 · **Theo Browne** · Turn recurring agent failures from your history into evals, confirm they still fail, then iterate on prompts, skills and tools. After reaching a perfect score, trim the context without lowering it and commit the evals to the repo. ([34:23](../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2063s))
+- 2026-12-24 · **Theo Browne** · For long runs, write a bolder prompt with a numeric target, such as cutting bytes over the wire by 50%, instead of relying on the goal command. Have the agent label every resulting PR so you can close them together. ([18:57](../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1137s))
 - 2026-12-22 · **Theo Browne** · Theo switched his default for long tasks to Opus 5.6 on high because he can leave it running in the background. He still recommends Astra for fast, interactive work. ([40:33](../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2433s))
 
 ## Who they are

@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Turn hypotheses into tests that reveal which changes actually improve results. · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2026-12-08 · **Ben Heath (Heath Media)** · Put one creative in each ad rather than bundling several images or videos together, even when Meta suggests it. ([19:10](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=1150s))
+
 ## In short
 
 - **Start every experiment from a written hypothesis.** State the customer problem, where it happens, why it likely happens, the proposed change, and the business effect you expect. Fix the success metric (form starts, qualified leads, purchases) before launch so nobody can cherry-pick results afterward. ([34:15](../../videos/talia-wolf/aZWJ-OYTd3Y.md) [▶](https://www.youtube.com/watch?v=aZWJ-OYTd3Y&t=2055s)) ([7:44](../../videos/talia-wolf/c1cngv7zAH0.md) [▶](https://www.youtube.com/watch?v=c1cngv7zAH0&t=464s)) ([11:21](../../videos/talia-wolf/Q8ynSDxBXkg.md) [▶](https://www.youtube.com/watch?v=Q8ynSDxBXkg&t=681s)) ([12:55](../../videos/talia-wolf/bNMvvN19-9g.md) [▶](https://www.youtube.com/watch?v=bNMvvN19-9g&t=775s)) ([7:46](../../videos/talia-wolf/dpDJnOSSS_0.md) [▶](https://www.youtube.com/watch?v=dpDJnOSSS_0&t=466s))

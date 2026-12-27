@@ -10,6 +10,7 @@ Making good calls under uncertainty, tradeoffs and mental models · [Alex Hormoz
 
 ## Latest
 
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Don't treat AI as a trusted adviser on your biggest business decisions; review which decisions you are asking it to help make. ([7:01](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=421s))
 - 2026-12 · **Alex Hormozi** · Do more of what already works before inventing new initiatives, because repeating proven actions has the highest risk-adjusted return. ([3:04](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=184s))
 - 2026-12 · **Alex Hormozi** · Price a ~20% fixed productivity cost into every human-process change and never stack multiple operational changes at once. ([5:37](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=337s))
 - 2026-12 · **Alex Hormozi** · Optimize for absolute return (maximizer) rather than peak percentage efficiency (optimizer) when your goal is winning. ([10:09](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=609s))

@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Giving agents reusable skills and tool access through MCP · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · Turn recurring agent failures from your history into evals, confirm they still fail, then iterate on prompts, skills and tools. After reaching a perfect score, trim the context without lowering it and commit the evals to the repo. ([34:23](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2063s))
+
 ## December 2026 update
 
 - **Theo Browne** · Once you correct the same agent mistake twice, stop sitting in the loop and build a system, skill, or rule so it never recurs. ([10:21](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=621s))

@@ -12,12 +12,14 @@ Split tests, iteration and feedback loops · [Ed Lawrence (Film Booth)](../../ca
 
 ## Latest
 
+- 2026-12-22 · **Ben Heath (Heath Media)** · If you are using the wrong event, pause the existing campaign, duplicate it, change the conversion event in the copy, and run that, allowing for a few volatile days. ([6:17](../../videos/ben-heath/QF5QI3llQzY.md) [▶](https://www.youtube.com/watch?v=QF5QI3llQzY&t=377s))
+- 2026-12-16 · **Jon Loomer** · Use both images and videos, all five primary text and headline options, and visibly different messaging angles, but skip huge ad batches and a separate creative testing campaign in most cases. ([7:35](../../videos/jon-loomer/gUIsRdP-KtI.md) [▶](https://www.youtube.com/watch?v=gUIsRdP-KtI&t=455s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Do not write off ads just because Meta gives them little spend, and accept slower data when running many ads on a small budget. ([13:49](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=829s))
+- 2026-12-08 · **Ben Heath (Heath Media)** · Put new ads in the existing ad set unless your conversion volume supports another one. Only then consider a separate testing ad set, or splits by country or branch location. ([9:41](../../videos/ben-heath/_9viSgy23N8.md) [▶](https://www.youtube.com/watch?v=_9viSgy23N8&t=581s))
 - 2026-11-15 · **Steven Baterina** · When a posted video stays flat, change its title and thumbnail instead of writing it off, even weeks after launch. ([0:05](../../videos/steven-baterina/g6CyiKQjI6E.md) [▶](https://www.youtube.com/watch?v=g6CyiKQjI6E&t=5s))
 - 2026-11-05 · **Steven Baterina** · If a flat video is still getting impressions, replace its cluttered packaging with one or two focal points, a curiosity-building power word, and cues showing the audience and desired result. ([16:20](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=980s))
 - 2026-10-03 · **Steven Baterina** · On channels under about 10,000, launch with your most confident packaging instead of relying on A/B tests. Check after 24 to 48 hours and change the thumbnail if click-through is under roughly 6 to 7 percent or views trail your average. ([25:13](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=1513s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · Do not measure creative teams on hit rate; look at what it costs to produce winners at scale and how repeatable they are. ([1:24:45](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=5085s))
-- 2024-12-11 · **Barry Hott (Hott Growth)** · Once an angle works, put more energy into remaking it with different people, settings, speeds and formats than into hunting for new angles; use other angles on your site and in email. ([7:34](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=454s))
-- 2024-12-06 · **Barry Hott (Hott Growth)** · Prioritize a compelling story over trying to predict which small visual detail will make an ad work before launch. ([25:08](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=1508s))
 
 ## December 2026 update
 

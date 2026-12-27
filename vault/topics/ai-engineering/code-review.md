@@ -8,6 +8,12 @@ built: 2026-12-22
 
 Reviewing human-written and AI-written code · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-12-24 · **Theo Browne** · If you have several subscriptions and a tool that can call them, ask different models to check that a change is sound and find ways to simplify it. ([26:07](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1567s))
+- 2026-12-24 · **Theo Browne** · Have one lead thread recheck that each issue is still real, spawn a thread per fix, and return only when the fix is verified, the PR is ready and merge risk is low. Cap cross-model review at about three to five rounds. ([11:41](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=701s))
+- 2026-12-23 · **Jon Loomer** · Publish nothing built with an AI coding tool until the builder has audited it and a different AI has audited it again. He uses Claude, then Codex. ([5:43](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=343s))
+
 ## December 2026 update
 
 - **Theo Browne** · When a UX direction is still unsettled, ask contributors for screenshots and 3-sentence problem pitches instead of giant PRs. ([13:50](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=830s))

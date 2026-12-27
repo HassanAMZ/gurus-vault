@@ -8,6 +8,10 @@ built: 2026-12-22
 
 Time management, deep work, calendars and avoiding distraction · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Mike King](../../cards/mike-king.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Alex Beck](../../cards/alex-beck.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Peep Laja (Wynter)](../../cards/peep-laja.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Georgiana Laudi](../../cards/georgiana-laudi.md) · [Jacco van der Kooij](../../cards/jacco-van-der-kooij.md) · [Josh Braun](../../cards/josh-braun.md) · [Jen Simmons (Layout Land)](../../cards/jen-simmons.md)
 
+## Latest
+
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Keep a written not-to-do list for unproven ideas. An idea earns your attention only when it is worth more than pitching back-end offers and selling and delivering front-end ones. ([21:16](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1276s))
+
 ## December 2026 update
 
 - **Theo Browne** · Verify stale agent threads against freshly fetched origin/main and live GitHub before resuming work. ([6:37](../../videos/theo-browne/oOSVfJ3PUIs.md) [▶](https://www.youtube.com/watch?v=oOSVfJ3PUIs&t=397s))

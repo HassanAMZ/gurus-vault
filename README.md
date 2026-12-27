@@ -2,7 +2,7 @@
 
 **Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 35 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
 
-Notes on 2,209 public videos, 235 subjects and 3,423 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
+Notes on 2,219 public videos, 235 subjects and 3,425 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
 
 [gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 
@@ -80,7 +80,7 @@ node gurus.mjs update
 node gurus.mjs doctor
 ```
 
-Use `--expert <slug> --limit 3` to try a smaller batch. A run looks back 30 days at most and reads up to 15 videos per expert. If your clone is older than that, add `--since 2026-11-01` and a higher `--limit`. A new channel starts with its 15 newest eligible videos. For guest appearances on shared channels, add individual YouTube IDs to the expert’s `videos` list in [experts.json](vault/experts.json). The updater uses English captions and one Claude call per video. Set `GURUS_MODEL` to change the default model, `claude-opus-5-6`. Review the notes and timestamps before sharing. The command leaves scheduling and publication to you.
+Use `--expert <slug> --limit 3` to try a smaller batch. If YouTube blocks you after a few videos, add `--pause 60` to read one at a time with a minute in between. A run looks back four weeks at most and reads up to 15 videos per expert. If your clone is older than that, add `--since 2026-11-01` and a higher `--limit`. A new channel starts with its 15 newest eligible videos. For guest appearances on shared channels, add individual YouTube IDs to the expert’s `videos` list in [experts.json](vault/experts.json). The updater uses English captions and one Claude call per video. Set `GURUS_MODEL` to change the default model, `claude-opus-5-6`. Review the notes and timestamps before sharing. The command leaves scheduling and publication to you.
 
 ## Use it without an agent
 

@@ -10,6 +10,8 @@ Assess visibility changes and decide whether algorithm updates warrant changes t
 
 ## Latest
 
+- 2026-12-18 · **Glenn Gabe** · Do not change domain names to escape deindexing or an algorithmic hit; fix the site itself. ([19:37](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1177s))
+- 2026-12-18 · **Glenn Gabe** · After full or partial deindexing, get the site into its best state quickly, then keep improving content, user experience and digital PR for months instead of waiting. ([18:59](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1139s))
 - 2026-12-01 · **Glenn Gabe** · Before fixing anything, establish whether the drop came from quality problems, a relevancy adjustment or an intent shift, and do not expect last-minute changes to affect the next core update. ([20:48](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1248s))
 - 2026-12-01 · **Glenn Gabe** · After a quality-related hit, improve as much as possible across content, user experience and technical problems instead of cherry-picking fixes. ([9:08](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=548s))
 

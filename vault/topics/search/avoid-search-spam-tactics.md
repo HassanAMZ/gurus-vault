@@ -12,6 +12,8 @@ Recognize manipulative optimization approaches and evaluate their policy and rep
 
 ## Latest
 
+- 2026-12-18 · **Glenn Gabe** · Launch large page sets in stages: publish a small group, let it get indexed and rank well, then expand gradually while checking results. Leave out categories and part pages you do not need indexed. ([16:54](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=1014s))
+- 2026-12-18 · **Glenn Gabe** · Do not respond to deindexing by running the existing pages through AI at scale. ([10:01](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=601s))
 - 2026-12-01 · **Glenn Gabe** · Do not switch domains to escape an algorithmic hit; fix the underlying problems. ([13:36](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=816s))
 - 2026-12-01 · **Glenn Gabe** · Do not bulk up commodity pages with AI-generated FAQs mined from People Also Ask or AI prompts. ([5:24](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=324s))
 

@@ -12,6 +12,9 @@ How to write prompts and set reasoning effort for better output · [Theo Browne]
 
 ## Latest
 
+- 2026-12-24 · **Theo Browne** · Build at least 10 evals from past tasks you ran on high, extra-high or max reasoning, then test where low or medium finishes them without a meaningful quality drop. ([36:31](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=2191s))
+- 2026-12-24 · **Theo Browne** · For long runs, write a bolder prompt with a numeric target, such as cutting bytes over the wire by 50%, instead of relying on the goal command. Have the agent label every resulting PR so you can close them together. ([18:57](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1137s))
+- 2026-12-23 · **Jon Loomer** · Overshare before AI starts: describe your setup, software, problem and goal, add screenshots, then ask what clarifying questions it has. ([7:06](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=426s))
 - 2026-12-22 · **Theo Browne** · Run Opus 5.6 on high, step up to xhigh only for deeper work, and avoid max. ([36:57](../../videos/theo-browne/ezKv7ToxU60.md) [▶](https://www.youtube.com/watch?v=ezKv7ToxU60&t=2217s))
 
 ## December 2026 update

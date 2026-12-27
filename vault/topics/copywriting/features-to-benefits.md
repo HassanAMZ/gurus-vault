@@ -10,6 +10,7 @@ Connect capabilities, integrations, and use cases to outcomes buyers value. · [
 
 ## Latest
 
+- 2026-12-22 · **Alex Beck** · Keep the pitch to seven or eight minutes: a core promise in their words, then three pillars that each recall a problem they shared, name the feature and explain how it solves the problem. Confirm agreement after each pillar. ([31:07](../../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=1867s))
 - 2024-12-06 · **Barry Hott (Hott Growth)** · If a product's advantage is not visible in a catalog image, use ads that explain the problem and solution rather than relying on dynamic product ads. ([39:54](../../videos/barry-hott/qoOBIPWH_qw.md) [▶](https://www.youtube.com/watch?v=qoOBIPWH_qw&t=2394s))
 - 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Pitch the plan in under two minutes as three pillars of one to three sentences each: preparation or assessment, the treatment and what sets you apart, and how results will be maintained. Tie each feature to a personal benefit. ([23:51](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=1431s))
 - 2020-06-25 · **Harry Dry (Marketing Examples)** · Let the demonstration show the features while your words sell the outcomes the buyer wants, then add scarcity if it applies. ([2:23](../../videos/harry-dry/_OMrvqU4Blk.md) [▶](https://www.youtube.com/watch?v=_OMrvqU4Blk&t=143s))

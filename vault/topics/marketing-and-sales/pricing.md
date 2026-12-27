@@ -10,6 +10,7 @@ Setting prices, tiers, trials, discounts, anchoring and payment terms · [Alex H
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Sell new front-end offers in quarterly installments, such as $25,000 a quarter instead of $10,000 a month, and use the upfront cash to hire. ([20:14](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1214s))
 - 2026-12 · **Alex Hormozi** · Shift from LTV-to-CAC cash arbitrage to the CAC-to-ARR-to-Enterprise-Value (EV) wealth equation. ([5:11](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=311s))
 - 2026-12 · **Alex Hormozi** · Trace manpower and hiring constraints two or three layers deep to uncover root causes like commodity pricing or weak sales differentiation. ([34:04](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=2044s))
 - 2026-12 · **Alex Hormozi (case)** · $2M/year chiropractor marketing agency: Owner believed he had saturated the chiropractic market after stalling at $20k/month in Meta ad spend. -> Diagnosed that a $2M agency had not saturated a $10B industry—the real cap was churn, sales conversion, or mispricing rather than market size. ([case](../../cases/alex-hormozi/tHSsOquoU5U-2m-year-chiropractor-marketing-agency-4.md), [20:46](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=1246s))

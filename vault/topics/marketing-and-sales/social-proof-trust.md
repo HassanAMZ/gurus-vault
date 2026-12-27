@@ -12,6 +12,7 @@ Testimonials, case studies, reviews and building credibility · [Michal Malewicz
 
 ## Latest
 
+- 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Once the team and offers are in place, invest in founder authority through a book and one or more podcasts, aiming to be a category of one. Use the service you sell in your own business. ([8:35](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=515s))
 - 2026-10-16 · **Steven Baterina** · Teach the full solution instead of holding back the details to protect your paid offer. ([10:49](../../videos/steven-baterina/pD-86In2VV4.md) [▶](https://www.youtube.com/watch?v=pD-86In2VV4&t=649s))
 - 2026-10-03 · **Steven Baterina** · For a how-to video, start the thumbnail from the end result the viewer wants and show proof of it, such as a revenue dashboard screenshot, provided the video delivers on it. ([32:25](../../videos/steven-baterina/NlIkBuBOXJY.md) [▶](https://www.youtube.com/watch?v=NlIkBuBOXJY&t=1945s))
 - 2025-11-10 · **Steven Baterina** · Prove you are qualified to teach the topic with specific client wins or numbers, not vague statements that a strategy worked well. ([5:07](../../videos/steven-baterina/nR7i0QTaEQk.md) [▶](https://www.youtube.com/watch?v=nR7i0QTaEQk&t=307s))
@@ -19,7 +20,6 @@ Testimonials, case studies, reviews and building credibility · [Michal Malewicz
 - 2024-09-07 · **Josh Steinberg (WellnessLeads)** · With permission, photograph or film clients after they get results, post it to your story and tag them. Optionally offer a small bonus on their next visit for resharing. ([11:23](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=683s))
 - 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Stock your profile with recent before-and-afters, treatment demonstrations, testimonials and videos showing the team's personality, instead of stock photos and graphics. ([4:53](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=293s))
 - 2024-08-20 · **Josh Steinberg (WellnessLeads)** · Set up the space to show authority and demand before anyone speaks: framed before-and-after photos, awards, staff credentials, a visibly full sign-in sheet and a countdown of remaining promotion spots. ([11:07](../../videos/josh-steinberg/FDLbi6wKyJw.md) [▶](https://www.youtube.com/watch?v=FDLbi6wKyJw&t=667s))
-- 2018-10-29 · **Neville Medhora (Copywriting Course)** · Put your selling effort into making sure the product is good and the customer is helped by it, rather than into pressure tactics. ([10:50](../../videos/neville-medhora/e-lWvcEECTY.md) [▶](https://www.youtube.com/watch?v=e-lWvcEECTY&t=650s))
 
 ## December 2026 update
 

@@ -1,15 +1,20 @@
 ---
 guru: alex-beck
 channels: [@alex1beck]
-videos: 55
+videos: 56
 built: 2026-12-22
 ---
 
 # Alex Beck
 
-Sales calls and closing: high-ticket call structure, discovery, objection handling, tonality, recorded live calls, building sales teams · @alex1beck · from 55 videos and streams · [all gurus](../README.md)
+Sales calls and closing: high-ticket call structure, discovery, objection handling, tonality, recorded live calls, building sales teams · @alex1beck · from 56 videos and streams · [all gurus](../README.md)
 
 # Alex Beck
+
+## Latest
+
+- 2026-12-22 · **Alex Beck** · Close in order: exhaust questions with short answers, confirm they believe the product fits, then recap the value, state the price and go straight into next steps. With sophisticated buyers, give the price after the core promise and before the pillars. ([36:44](../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=2204s))
+- 2026-12-22 · **Alex Beck** · Run discovery in reverse: open with future goals, then ask where they stand now and finish on the problems blocking them before pitching. ([10:29](../videos/alex-beck/uYBpvLXxUWA.md) [▶](https://www.youtube.com/watch?v=uYBpvLXxUWA&t=629s))
 
 ## Who they are
 A high-ticket closer turned sales manager and trainer. He collected his first million dollars in sales from his parents' garage in front of a blank wall ([11:48](../videos/alex-beck/Pi3ooigCifA.md) [▶](https://www.youtube.com/watch?v=Pi3ooigCifA&t=708s)) and reports $40-50k commission months ([1:31](../videos/alex-beck/ulhzPNzOx4g.md) [▶](https://www.youtube.com/watch?v=ulhzPNzOx4g&t=91s)). He teaches call structure, discovery, objection handling and tonality by breaking down recorded live calls and role-plays, and he hires and builds closer teams ([0:30](../videos/alex-beck/AkdvG90j-1k.md) [▶](https://www.youtube.com/watch?v=AkdvG90j-1k&t=30s)) ([1:00](../videos/alex-beck/fBkPkS3BD4g.md) [▶](https://www.youtube.com/watch?v=fBkPkS3BD4g&t=60s)) ([3:07](../videos/alex-beck/_55Kshkxoc4.md) [▶](https://www.youtube.com/watch?v=_55Kshkxoc4&t=187s)).

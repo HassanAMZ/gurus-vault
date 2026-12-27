@@ -10,6 +10,10 @@ Use AI to assist content creation while retaining human editorial review. · [Ne
 
 ## Latest
 
+- 2026-12-23 · **Jon Loomer** · Before AI drafts ad copy, landing pages or emails, have it study samples you wrote yourself and give it a list of banned words and phrases. Keep writing much of your own content. ([3:59](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=239s))
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Never let an AI agent publish or send on your behalf without a person in control. If you outsource thought leadership, choose an agency that may use AI over an agent that posts by itself. ([5:56](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=356s))
+- 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Don't hand positioning, campaign creative or branding to AI when the goal is to stand out; light tweaks to its output are probably not enough. ([4:01](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=241s))
+- 2026-12-18 · **Glenn Gabe** · Do not respond to deindexing by running the existing pages through AI at scale. ([10:01](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=601s))
 - 2025-12-10 · **Neil Patel** · Use AI for ideas and first drafts, then check the source and date of every statistic or claim, and keep strategic decisions under human oversight. ([5:07](../../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=307s))
 
 ## In short
