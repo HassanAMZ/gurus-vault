@@ -92,7 +92,7 @@ test("offline update skips a failure, remembers empty videos and never duplicate
     "yt-dlp",
     `#!/usr/bin/env node
 const fs=require("fs"),a=process.argv,id=a.at(-1).slice(-11),today=new Date().toISOString().slice(0,10).replaceAll("-","");
-if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape","ooooooooooo"])console.log(JSON.stringify({id,view_count:id.charCodeAt(0),upload_date:id[0]==="o"?"20200101":today}));
+if(a.includes("--flat-playlist"))for(const id of ["aaaaaaaaaaa","bbbbbbbbbbb","ccccccccccc","../../escape","nnnnnnnnnnn","ooooooooooo"])console.log(JSON.stringify({id,view_count:id.charCodeAt(0),upload_date:id[0]==="o"?"20200101":id[0]==="n"?undefined:today}));
 else{
  if(id.startsWith("a"))process.exit(1);
  console.log(JSON.stringify({duration:90,title:"<img>",availability:"public",upload_date:today}));
@@ -113,17 +113,24 @@ console.log(JSON.stringify(p.includes("bbbbbbbbbbb")?{skip:true}:{lessons:[{t:5,
       encoding: "utf8",
     });
   // A new channel starts with its newest videos, whatever their age.
-  assert.match(run("update", "--dry-run"), /sam 4/);
+  assert.match(run("update", "--dry-run"), /sam 5 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc nnnnnnnnnnn ooooooooooo/);
   fs.mkdirSync(path.join(cwd, "vault/videos/sam"), { recursive: true });
   write("vault/videos/sam/zzzzzzzzzzz.md", "---\ndate: 20230101\n---\n");
-  assert.match(run("update", "--dry-run"), /sam 3 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc/);
-  assert.match(run("update", "--since", "2019-12-01", "--dry-run"), /sam 4/);
-  assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ooooooooooo .*ccccccccccc/);
+  assert.match(run("update", "--dry-run"), /sam 4 aaaaaaaaaaa bbbbbbbbbbb ccccccccccc nnnnnnnnnnn /);
+  assert.match(run("update", "--since", "2019-12-01", "--dry-run"), /sam 5/);
+  assert.match(run("update", "--backfill", "2", "--dry-run"), /sam 2 ooooooooooo .*nnnnnnnnnnn/);
   assert.ok(!fs.existsSync(path.join(cwd, "calls")));
-  assert.match(run("update"), /sam 1 added/);
+  // The first video can't be read, so its place goes to the next one, which teaches nothing and uses it up.
+  assert.match(run("update", "--limit", "1"), /aaaaaaaaaaa skipped: yt-dlp[^]*bbbbbbbbbbb skipped: no teaching[^]*sam 0 added/);
+  assert.equal(read("calls"), "x");
+  assert.match(run("update"), /sam 2 added/);
   assert.match(run("update"), /sam 0 added/);
-  assert.equal(read("calls"), "xx");
+  assert.equal(read("calls"), "xxx");
   assert.match(run("update", "--backfill", "3", "--dry-run"), /sam 2 ooooooooooo .*aaaaaaaaaaa/);
+  const sam = { slug: "sam", name: "Sam", channels: ["@sam"], tabs: ["videos"], videos: ["ooooooooooo"] };
+  write("vault/experts.json", JSON.stringify({ experts: [sam] }));
+  assert.match(run("update", "--dry-run"), /sam 2 ooooooooooo aaaaaaaaaaa/);
+  assert.match(run("update", "--backfill", "1", "--dry-run"), /sam 1 ooooooooooo/);
   write(
     "yt-dlp",
     `#!/usr/bin/env node
@@ -133,7 +140,20 @@ else {fs.appendFileSync(${JSON.stringify(path.join(cwd, "attempts"))},"x"); cons
   );
   assert.match(run("update", "--backfill", "8"), /rate limited/);
   assert.ok(read("attempts").length <= 3, "a limit stops the queue");
-  assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 1);
+  // A limit while listing one expert stops the run before anyone's videos are read.
+  write("vault/cards/zoe.md", "# Zoe\n## Beliefs\n");
+  write("vault/experts.json", JSON.stringify({ experts: [sam, { ...sam, slug: "zoe", channels: ["@zoe"], videos: [] }] }));
+  write(
+    "yt-dlp",
+    `#!/usr/bin/env node
+const fs=require("fs"),a=process.argv;
+if(!a.includes("--flat-playlist"))fs.appendFileSync(${JSON.stringify(path.join(cwd, "reads"))},"x");
+else if(a.at(-1).includes("@zoe")){console.error("HTTP 429");process.exit(1)}
+else console.log('{"id":"lllllllllll","view_count":1}');`,
+  );
+  assert.match(run("update"), /zoe listing skipped: yt-dlp: rate limited/);
+  assert.ok(!fs.existsSync(path.join(cwd, "reads")));
+  assert.equal(read("vault/topics/test/sales.md").match(/Test\./g).length, 2);
   assert.ok(!read("vault/videos/sam/ccccccccccc.md").includes("<img>"));
   assert.match(read("vault/cases/sam/ccccccccccc-1.md"), /Gym/);
   assert.match(run("doctor"), /0 issues/);

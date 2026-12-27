@@ -77,8 +77,8 @@ async function discover(e, { limit, backfill, since }, skip) {
   const cap = Math.min(backfill ?? limit ?? 15, e.max ?? Infinity);
   const seen = new Set(known.keys());
   for (const [, id] of read(cardFile(e)).matchAll(/<!-- reviewed: ([\w-]{11}) -->/g)) seen.add(id);
-  // Chosen by hand, so only the expert's own start date applies.
-  const chosen = (e.videos || []).filter((id) => !seen.has(id)).map((id) => ({ id, channel: "", kind: "video", cutoff: floor }));
+  // Chosen by hand, so only the expert's own start date applies. A backfill ranks them with the rest.
+  const chosen = (backfill ? [] : e.videos || []).filter((id) => !seen.has(id)).map((id) => ({ id, channel: "", kind: "video", cutoff: floor }));
   for (const v of chosen) seen.add(v.id);
   const found = [];
   for (const channel of e.channels)
@@ -97,7 +97,10 @@ async function discover(e, { limit, backfill, since }, skip) {
             `https://www.youtube.com/${channel}/${tab}`,
           ),
         );
+        // Channels list newest first, so an undated video is as new as the one above it.
+        let listed = "99999999";
         for (const { id, duration, live_status, view_count, upload_date } of list) {
+          listed = upload_date || listed;
           if (typeof id !== "string" || !videoId.test(id) || seen.has(id)) continue;
           if ((duration && duration < (e.minMinutes || 0) * 60) || ["is_live", "is_upcoming"].includes(live_status)) continue;
           // Listings round ages down, so a video dated before the window is truly older.
@@ -105,15 +108,15 @@ async function discover(e, { limit, backfill, since }, skip) {
           if (upload_date && upload_date < lookback(cutoff)) continue;
           if (backfill && !Number.isFinite(view_count)) continue;
           seen.add(id);
-          found.push({ id, channel, kind: tab === "streams" ? "stream" : "video", cutoff, views: view_count, listed: upload_date || "" });
+          found.push({ id, channel, kind: tab === "streams" ? "stream" : "video", cutoff, views: view_count, listed });
         }
       } catch (err) {
         if (err.message.includes("rate limited")) throw err;
         skip(channel + "/" + tab, err.message);
       }
     }
-  if (backfill) return found.sort((a, b) => b.views - a.views).slice(0, cap);
-  return [...chosen, ...found.sort((a, b) => b.listed.localeCompare(a.listed))].slice(0, cap);
+  found.sort((a, b) => (backfill ? b.views - a.views : b.listed.localeCompare(a.listed)));
+  return { cap, videos: [...chosen, ...found] };
 }
 
 // Runs a job for each item, a few at a time. A job that returns false stops the rest.
@@ -149,39 +152,47 @@ export async function update(args) {
   const skip = (e) => (id, reason) => console.log(e.slug, id, "skipped:", reason);
 
   const plans = new Map();
+  let stopped = false;
+  const stop = (err) => limited(err) && ((stopped = true), false);
   await pool(chosen, 5, async (e) => {
     try {
       plans.set(e, await discover(e, { limit, backfill, since }, skip(e)));
     } catch (err) {
       skip(e)("listing", err.message);
-      if (limited(err)) return false;
+      return stop(err);
     }
   });
   if (values["dry-run"]) {
-    for (const [e, videos] of plans)
+    for (const [e, { cap, videos }] of plans)
       console.log(
         e.slug,
-        videos.length,
-        videos.map((v) => (backfill ? v.id + " (" + v.views + " views)" : v.id)).join(" "),
+        Math.min(cap, videos.length),
+        videos.slice(0, cap).map((v) => (backfill ? v.id + " (" + v.views + " views)" : v.id)).join(" "),
         e.channels.length ? "" : e.videos ? "(selected IDs)" : "(no source)",
       );
     return;
   }
   const pages = new Set(),
     added = new Map([...plans.keys()].map((e) => [e, 0]));
-  // Take turns between experts, so a busy channel does not hold up the rest when a limit cuts the run short.
-  const jobs = [...plans].flatMap(([e, videos]) => videos.map((v, turn) => ({ e, v, turn }))).sort((a, b) => a.turn - b.turn);
-  await pool(jobs, 3, async ({ e, v }) => {
-    try {
-      if (await add(e, v, pages)) {
-        added.set(e, added.get(e) + 1);
-        console.log(e.slug, v.id, "written:", v.title);
-      } else skip(e)(v.id, "no teaching");
-    } catch (err) {
-      skip(e)(v.id, err.message);
-      if (limited(err)) return false;
-    }
-  });
+  // A video that can't be read gives its place to the next one, for two more rounds at most.
+  for (let round = 0; round < 3 && !stopped; round++) {
+    // Take turns between experts, so a busy channel does not hold up the rest when a limit cuts the run short.
+    const jobs = [...plans]
+      .flatMap(([e, plan]) => plan.videos.splice(0, plan.cap).map((v, turn) => ({ e, plan, v, turn })))
+      .sort((a, b) => a.turn - b.turn);
+    await pool(jobs, 3, async ({ e, plan, v }) => {
+      try {
+        if (await add(e, v, pages)) {
+          added.set(e, added.get(e) + 1);
+          console.log(e.slug, v.id, "written:", v.title);
+        } else skip(e)(v.id, "no teaching");
+        plan.cap--;
+      } catch (err) {
+        skip(e)(v.id, err.message);
+        return stop(err);
+      }
+    });
+  }
   for (const [e, n] of added) console.log(e.slug, n, "added");
   refresh();
   console.log(pages.size, "pages changed", [...pages].join(" "));
