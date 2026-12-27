@@ -91,16 +91,22 @@ test("real vault stdout matches pre-index CLI, scan and warm index", t => {
   assert.equal(fs.statSync(index).mtimeMs, built, "warm commands must reuse the index");
 });
 
-test("batch output is ordered concatenation and filters apply to every query", t => {
-  const { run, tmp } = sandbox(t);
+test("batch output labels each query and rejects malformed flags", t => {
+  const { run, options, tmp } = sandbox(t);
   const flags = ["--expert", "sam", "--limit", "1"];
   const queries = ["pricing", "missing", "apple", "pricing"];
-  const expected = queries.map(q => run(["search", q, ...flags, "--no-index"])).join("");
+  const expected = queries.map(q => `=== ${q} ===\n${run(["search", q, ...flags, "--no-index"])}`).join("\n");
   const batch = ["search", "-q", "pricing", "--query", "missing", "-q", "apple", "-q", "pricing", ...flags];
   assert.equal(run(batch, "gurus.mjs", { GURUS_NO_INDEX: "1" }), expected);
   assert.deepEqual(fs.readdirSync(tmp), []);
   assert.equal(run(batch), expected);
   assert.equal(run(batch), expected);
+  // Single -q keeps exact non-batch formatting and --queries does not collide with internal state.
+  assert.equal(run(["search", "-q", "pricing", "--queries", "ignored", "--no-index"]), run(["search", "pricing", "--no-index"]));
+  for (const bad of [["search", "-q=pricing"], ["search", "-q", "raise", "prices"]]) {
+    const p = spawnSync(process.execPath, ["gurus.mjs", ...bad], options);
+    assert.equal(p.status, 1);
+  }
 });
 
 test("warm seats, list and ordinary searches never open Markdown", t => {
@@ -188,6 +194,34 @@ test("mutable files, structural edits and add commands invalidate the cache", t 
   run(["add", "video", "kim", "https://youtu.be/01234567890", "--title", "Example"]);
   assert.deepEqual(fs.readdirSync(tmp), []);
   assert.match(run(["list", "kim"]), /Example/);
+  // In-place edits to existing video notes also invalidate the cache automatically (CONTRIBUTING.md flow).
+  fs.appendFileSync(file("install/vault/videos/kim/01234567890.md"), "- [0:10](https://youtu.be/01234567890&t=10s) Dragonfruit strategy.\n");
+  assert.match(run(["search", "dragonfruit"]), /Dragonfruit/);
+  assert.match(run(["seats", "dragonfruit"]), /kim/);
+});
+
+test("named pipe at cache path does not hang and stale lock files are recovered", t => {
+  const { run, tmp, cache, options } = sandbox(t);
+  const expected = run(["search", "pricing", "--no-index"]);
+  // Warm once to learn the exact cache path, then replace it with a FIFO (POSIX).
+  run(["list"]);
+  const index = cache();
+  fs.unlinkSync(index);
+  const mk = spawnSync("mkfifo", [index]);
+  if (!mk.status) {
+    const p = spawnSync(process.execPath, ["gurus.mjs", "search", "pricing"], { ...options, timeout: 4000 });
+    assert.equal(p.status, 0, p.stderr);
+    assert.equal(p.stdout, expected);
+    fs.unlinkSync(index);
+  }
+  // A stale lock file (>10 min old) is cleaned up and replaced cleanly.
+  const lock = index + ".building.tmp";
+  fs.writeFileSync(lock, "stale");
+  const old = new Date(Date.now() - 20 * 60 * 1000);
+  fs.utimesSync(lock, old, old);
+  assert.equal(run(["search", "pricing"]), expected);
+  assert.ok(fs.existsSync(index));
+  assert.ok(!fs.existsSync(lock));
 });
 
 test("bad cache pages, truncated headers and unusable temporary directories fall back", t => {

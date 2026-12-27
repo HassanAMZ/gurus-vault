@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Search, list and add to the vault. Plain Node 18+, no install.
 import os from "node:os";
-import { createHash, randomUUID } from "node:crypto";
+import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -15,14 +15,14 @@ const show = (file) => { const rel = path.relative(process.cwd(), file); return 
 const USAGE = `usage:
   node gurus.mjs update [--expert slug] [--limit N] [--since YYYY-MM-DD | --backfill N] [--pause SECONDS] [--dry-run]
   node gurus.mjs doctor
-  node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10]
-  node gurus.mjs search -q "<words>" -q "<more words>" [--no-index]
-  node gurus.mjs seats "<question>" [--limit 7]   experts who talk most about a subject
-  node gurus.mjs check <file.md>           are the cited video moments in the vault?
+  node gurus.mjs search "<words>" [--expert <slug>] [--type topic|card|video|case] [--limit 10] [--no-index]
+  node gurus.mjs search -q "<words>" -q "<more words>" [--expert <slug>] [--type ...] [--limit 10] [--no-index]
+  node gurus.mjs seats "<question>" [--limit 7] [--no-index]   experts who talk most about a subject
+  node gurus.mjs check <file.md> [--no-index]   are the cited video moments in the vault?
   node gurus.mjs room <panel.json> [--out panel.html]   a page that replays a panel meeting
-  node gurus.mjs list                      experts
-  node gurus.mjs list topics               topics
-  node gurus.mjs list <slug>               one expert's video notes
+  node gurus.mjs list [--no-index]         experts
+  node gurus.mjs list topics [--no-index]  topics
+  node gurus.mjs list <slug> [--no-index]  one expert's video notes
   node gurus.mjs add expert <slug> --name "Full Name" [--role "What they teach"] [--team business] [--channel @handle]
   node gurus.mjs add video <slug> <url> --title "Video title" [--date YYYY-MM-DD]`;
 
@@ -59,12 +59,13 @@ function* notes({ type, expert } = {}) {
 }
 
 function parseArgs(argv) {
-  const pos = [], opts = { queries: [] };
+  const pos = [], opts = {}, queries = [];
   for (let i = 0; i < argv.length; i++) {
     if (argv[i] === "--no-index") { opts.noIndex = true; continue; }
-    if (pos[0] === "search" && ["-q", "--query"].includes(argv[i])) {
-      if (!argv[i + 1] || /^(--|-q$)/.test(argv[i + 1])) fail(`${argv[i]} needs a value`);
-      opts.queries.push(argv[++i]);
+    if (pos[0] === "search" && (/^-q=|^--query=/.test(argv[i]))) fail(`use -q "<words>", not ${argv[i]}`);
+    if (pos[0] === "search" && (argv[i] === "-q" || argv[i] === "--query")) {
+      if (!argv[i + 1] || /^(--|-q(?:=|$))/.test(argv[i + 1])) fail(`${argv[i]} needs a value`);
+      queries.push(argv[++i]);
       continue;
     }
     if (!argv[i].startsWith("--")) { pos.push(argv[i]); continue; }
@@ -72,7 +73,7 @@ function parseArgs(argv) {
     if (argv[i + 1] === undefined || argv[i + 1].startsWith("--")) fail(`--${key} needs a value`);
     opts[key] = argv[++i];
   }
-  return { pos, opts };
+  return { pos, opts, queries };
 }
 
 const frontmatter = (text) => {
@@ -269,23 +270,26 @@ function seats(question, opts, index) {
 function check(file, opts) {
   if (!file || !fs.existsSync(file)) fail("give a file to check");
   const links = [...fs.readFileSync(file, "utf8").matchAll(/(?:youtube\.com\/watch\?v=|youtu\.be\/)([\w-]{11})([^\s)"'<\]]*)/g)];
-  const paths = links.length && cached(opts, index => index ? new Map(index.json("ids"))
-    : new Map([...walk("videos", "video")].map(({ rel }) => [path.basename(rel, ".md"), rel])));
-  const lessons = new Map();
-  const seen = new Set();
-  let bad = 0;
-  for (const [, id, rest] of links) {
-    const t = Number(/[?&]t=(\d+)/.exec(rest)?.[1] || 0), key = `${id}@${t}`;
-    if (seen.has(key)) continue;
-    seen.add(key);
-    const note = paths.get(id);
-    if (note && !lessons.has(id)) lessons.set(id, fs.readFileSync(at(note), "utf8").split("\n").filter(l => l.startsWith("- [")));
-    const line = lessons.get(id)?.find(l => l.includes(t ? `v=${id}&t=${t}s)` : `v=${id})`));
-    if (note && (line || !t)) console.log(`ok       ${key}  ${line ? clean(line).slice(0, 160) : "(whole video)"}`);
-    else { bad++; console.log(`NOT IN VAULT  ${key}  ${note ? "the video has a note, but not at this moment" : "no note on this video"}`); }
-  }
-  console.log(`\n${seen.size} cited, ${bad} not in the vault`);
-  if (bad) process.exitCode = 1;
+  const runCheck = (paths) => {
+    const lessons = new Map(), seen = new Set(), out = [];
+    let bad = 0;
+    for (const [, id, rest] of links) {
+      const t = Number(/[?&]t=(\d+)/.exec(rest)?.[1] || 0), key = `${id}@${t}`;
+      if (seen.has(key)) continue;
+      seen.add(key);
+      const note = paths.get(id);
+      if (note && !lessons.has(id)) lessons.set(id, fs.readFileSync(at(note), "utf8").split("\n").filter(l => l.startsWith("- [")));
+      const line = lessons.get(id)?.find(l => l.includes(t ? `v=${id}&t=${t}s)` : `v=${id})`));
+      if (note && (line || !t)) out.push(`ok       ${key}  ${line ? clean(line).slice(0, 160) : "(whole video)"}`);
+      else { bad++; out.push(`NOT IN VAULT  ${key}  ${note ? "the video has a note, but not at this moment" : "no note on this video"}`); }
+    }
+    out.push(`\n${seen.size} cited, ${bad} not in the vault`);
+    return { text: out.join("\n") + "\n", bad };
+  };
+  const emit = ({ text, bad }) => { process.stdout.write(text); if (bad) process.exitCode = 1; };
+  if (!links.length) return emit(runCheck(new Map()));
+  cached(opts, index => runCheck(index ? new Map(index.json("ids"))
+    : new Map([...walk("videos", "video")].map(({ rel }) => [path.basename(rel, ".md"), rel]))), emit);
 }
 
 // ---------------------------------------------------------------- room
@@ -310,10 +314,12 @@ function room(file, opts) {
 function readStart(rel, size, complete) {
   const file = at(rel), fd = fs.openSync(file, "r");
   try {
-    const bytes = Buffer.allocUnsafe(size);
-    const n = fs.readSync(fd, bytes, 0, size, 0);
+    const total = fs.fstatSync(fd).size;
+    const target = Math.min(size, total);
+    const bytes = Buffer.allocUnsafe(target);
+    const n = fs.readSync(fd, bytes, 0, target, 0);
     const text = bytes.toString("utf8", 0, n);
-    return n < size || complete.test(text) ? text : fs.readFileSync(file, "utf8");
+    return (n >= total && target === total) || complete.test(text) ? text : fs.readFileSync(file, "utf8");
   } finally { fs.closeSync(fd); }
 }
 
@@ -346,30 +352,31 @@ function list(what, index) {
 // ---------------------------------------------------------------- local binary index
 // The fixed header points at a checksummed directory at EOF. Verify only pages we
 // actually use, so a list or a rare prefix never has to read the whole index.
-const VERSION = 1, PAGE = 16384, HEADER = 40;
+const VERSION = 1, PAGE = 16384, HEADER = 40, STALE_LOCK_MS = 10 * 60 * 1000;
 const digest = data => createHash("sha256").update(data).digest();
 function cachePath() {
   const dir = fs.realpathSync(os.tmpdir());
   if (dir === root || dir.startsWith(root + path.sep)) fail("temporary directory inside installation");
-  return path.join(dir, `gurus-vault-idx-${digest(fs.realpathSync(vault)).toString("hex")}.bin`);
+  const uid = process.getuid ? String(process.getuid()) : "";
+  return path.join(dir, `gurus-vault-idx-${digest(uid + "\0" + fs.realpathSync(vault)).toString("hex")}.bin`);
 }
 
 function invalidate() {
   try { fs.unlinkSync(cachePath()); } catch { /* optional cache */ }
 }
 
-// Video/case notes are append-only. Check directory mtimes for structural
-// changes, and stat each editable page as well, including metadata.
+// Track every vault directory and Markdown/metadata file so both structural
+// changes and in-place edits invalidate the cache automatically.
 function snapshot() {
   const dirs = [""], files = ["experts.json", "topics.json", "frameworks.md"];
-  function visit(dir, mutable) {
+  function visit(dir) {
     dirs.push(dir);
     for (const e of entries(at(dir))) {
-      if (e.isDirectory()) visit(path.join(dir, e.name), mutable);
-      else if (mutable && e.name.endsWith(".md")) files.push(path.join(dir, e.name));
+      if (e.isDirectory()) visit(path.join(dir, e.name));
+      else if (e.name.endsWith(".md")) files.push(path.join(dir, e.name));
     }
   }
-  for (const dir of ["topics", "cards", "videos", "cases"]) visit(dir, dir === "topics" || dir === "cards");
+  for (const dir of ["topics", "cards", "videos", "cases"]) visit(dir);
   return { dirs, files };
 }
 
@@ -538,7 +545,9 @@ function buildIndex(fd) {
   out.section("ids", ids);
   out.section("topics", topics.sort(([a], [b]) => a < b ? -1 : a > b ? 1 : 0));
   for (const [i, e] of experts.entries()) out.section("videos/" + e.slug, videos[i].sort(videoOrder));
-  if (stamp !== fingerprint(paths)) fail("vault changed during build");
+  const after = snapshot();
+  if (after.dirs.length !== paths.dirs.length || after.files.length !== paths.files.length || stamp !== fingerprint(after))
+    fail("vault changed during build");
   out.finish(paths, stamp);
 }
 
@@ -661,27 +670,56 @@ function indexedSearch(index, prefixes, punctuated, opts, res, scoreNote, hits, 
     if (candidate.bonus !== res.length * 2) visit(candidate, true);
 }
 
-function cached(opts, run) {
-  if (opts.noIndex || process.env.GURUS_NO_INDEX === "1") return run(null);
-  let file, fd;
+function openBuildLock(lock) {
+  for (let attempt = 0; attempt < 2; attempt++) {
+    try { return fs.openSync(lock, "wx", 0o600); }
+    catch (e) {
+      if (e.code !== "EEXIST" || attempt > 0) return -1;
+      try {
+        const st = fs.lstatSync(lock);
+        const owned = !process.getuid || st.uid === process.getuid();
+        if (st.isFile() && owned && Date.now() - st.mtimeMs > STALE_LOCK_MS) fs.unlinkSync(lock);
+        else return -1;
+      } catch { return -1; }
+    }
+  }
+  return -1;
+}
+
+function cached(opts, run, emit) {
+  if (opts.noIndex || process.env.GURUS_NO_INDEX === "1" || os.endianness() !== "LE") {
+    const out = run(null);
+    if (emit) emit(out);
+    return out;
+  }
+  let file, fd, canBuild = true;
   try {
     file = cachePath();
-    fd = fs.openSync(file, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW);
-    const stat = fs.fstatSync(fd);
-    if (!stat.isFile() || (process.getuid && stat.uid !== process.getuid())) fail("foreign cache");
-    return run(readIndex(fd));
+    const existing = fs.lstatSync(file, { throwIfNoEntry: false });
+    if (existing) {
+      const owned = !process.getuid || existing.uid === process.getuid();
+      if (!existing.isFile() || !owned) { canBuild = false; fail("unusable cache path"); }
+      fd = fs.openSync(file, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW | (fs.constants.O_NONBLOCK || 0));
+      const stat = fs.fstatSync(fd);
+      if (!stat.isFile() || (process.getuid && stat.uid !== process.getuid())) { canBuild = false; fail("foreign cache"); }
+      const out = run(readIndex(fd));
+      if (emit) emit(out);
+      return out;
+    }
   } catch { /* absent, stale, corrupt or inaccessible: scan the vault */ }
   finally { if (fd !== undefined) fs.closeSync(fd); }
 
   const result = run(null);
-  if (!file) return result;
-  const tmp = file + "." + randomUUID() + ".tmp";
+  if (emit) emit(result);
+  if (!file || !canBuild) return result;
+  const lock = file + ".building.tmp";
+  const out = openBuildLock(lock);
+  if (out < 0) return result;
   try {
-    const out = fs.openSync(tmp, "wx", 0o600);
     try { buildIndex(out); } finally { fs.closeSync(out); }
-    fs.renameSync(tmp, file);
+    fs.renameSync(lock, file);
   } catch {
-    try { fs.unlinkSync(tmp); } catch { /* cache writes are optional */ }
+    try { fs.unlinkSync(lock); } catch { /* cache writes are optional */ }
   }
   return result;
 }
@@ -772,18 +810,22 @@ tags: []
 try {
   const args = process.argv.slice(2);
   const maintenance = ["update", "doctor"].includes(args[0]);
-  const { pos, opts } = parseArgs(maintenance ? args.slice(0, 1) : args);
+  const { pos, opts, queries } = parseArgs(maintenance ? args.slice(0, 1) : args);
   const [cmd, ...rest] = pos;
+  const write = (text) => process.stdout.write(text);
   if (maintenance) await (await import("./tools/update.mjs"))[cmd](args.slice(1));
   else if (cmd === "search") {
-    const queries = rest.length || !opts.queries.length ? [rest.join(" "), ...opts.queries] : opts.queries;
+    if (queries.length && rest.length) fail("cannot mix positional search words with -q/--query");
+    const list = queries.length ? queries : [rest.join(" ")];
     const experts = loadExperts();
-    process.stdout.write(cached(opts, index => queries.map(q => search(q, opts, index, experts)).join("")));
+    cached(opts, index => list.length === 1
+      ? search(list[0], opts, index, experts)
+      : list.map(q => `=== ${q} ===\n${search(q, opts, index, experts)}`).join("\n"), write);
   }
-  else if (cmd === "seats") process.stdout.write(cached(opts, index => seats(rest.join(" "), opts, index)));
+  else if (cmd === "seats") cached(opts, index => seats(rest.join(" "), opts, index), write);
   else if (cmd === "check") check(rest[0], opts);
   else if (cmd === "room") room(rest[0], opts);
-  else if (cmd === "list") process.stdout.write(cached(opts, index => list(rest[0], index)));
+  else if (cmd === "list") cached(opts, index => list(rest[0], index), write);
   else if (cmd === "add" && rest[0] === "expert") addExpert(rest[1], opts);
   else if (cmd === "add" && rest[0] === "video") addVideo(rest[1], rest[2], opts);
   else { console.error(USAGE); process.exit(2); }

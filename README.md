@@ -97,7 +97,7 @@ node gurus.mjs list topics
 
 Repeat `-q` or `--query` to print several searches in order. Filters and limits apply to each search.
 
-The first lookup builds a local index in your system's temporary folder. It refreshes when notes are added or removed and when cards, topics, frameworks, or metadata change. If you edit an existing video or case in place, use `--no-index` to read the files directly. Set `GURUS_NO_INDEX=1` to skip the cache for every lookup.
+The first lookup builds a local index in your system's temporary folder and refreshes automatically whenever vault files change. Pass `--no-index` (or set `GURUS_NO_INDEX=1`) to skip the cache.
 
 The notes are plain Markdown. Read them here on GitHub, or open the `vault` folder in [Obsidian](https://obsidian.md).
 
