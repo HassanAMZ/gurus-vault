@@ -9,12 +9,29 @@ import os from "node:os";
 import { createHash } from "node:crypto";
 import { deflateRawSync } from "node:zlib";
 import { isMainThread, parentPort, Worker } from "node:worker_threads";
-import { STOP, stem, scorer, matching, termsFor, selectRows } from "./src/site.js";
+import { STOP, stem, scorer, matching, termsFor, chunksFor, selectRows } from "./src/site.js";
 
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.join(here, "..");
 const dist = path.resolve(process.env.GURUS_SITE_DIST || path.join(here, "dist"));
+function contains(parent, child) {
+  const rel = path.relative(parent, child);
+  return !path.isAbsolute(rel) && rel !== ".." && !rel.startsWith(".." + path.sep);
+}
+
+// Resolve symlinked ancestors even when the output directory doesn't exist yet.
+function canonical(dir) {
+  if (fs.existsSync(dir)) return fs.realpathSync(dir);
+  return path.join(canonical(path.dirname(dir)), path.basename(dir));
+}
+
 if (isMainThread) {
+  const target = canonical(dist);
+  const sources = ["public", "src"].map(dir => canonical(path.join(here, dir)));
+  if (contains(target, here) || contains(target, repo) ||
+      sources.some(src => contains(target, src) || contains(src, target))) {
+    throw new Error("Unsafe site output directory: " + dist);
+  }
   // Never recursively wipe an unrelated directory on a mistyped override.
   if (process.env.GURUS_SITE_DIST && fs.existsSync(dist)) {
     const outputs = new Set(["index.html", "robots.txt", "sitemap.xml", "llms.txt", "search", ...fs.readdirSync(path.join(here, "public"))]);
@@ -156,9 +173,10 @@ function encode(words) {
 
 function auxiliary(docs, chunks, words) {
   const bytes = [];
+  const ex = Uint8Array.from(docs, d => d.video.e);
   for (let i = 0, end; i < docs.length; i = end) {
-    const e = docs[i].video.e;
-    for (end = i + 1; end < docs.length && docs[end].video.e === e; end++);
+    const e = ex[i];
+    for (end = i + 1; end < docs.length && ex[end] === e; end++);
     bytes.push(e);
     put(bytes, end - i);
   }
@@ -167,9 +185,8 @@ function auxiliary(docs, chunks, words) {
   for (const [, q] of read(here, "src", "index.html").matchAll(/data-q="([^"]+)"/g)) {
     const terms = termsFor(q);
     const { ids, total, need } = rank(terms, terms.map(t => matching(words, t)));
-    // Preserve the original eight 40-note windows for the homepage examples.
-    const windows = [...new Set(ids.map(id => Math.floor(id / 40)))].slice(0, 8);
-    const rows = selectRows(q, ids, id => windows.includes(Math.floor(id / 40)) && [row(docs[id]), info(docs[id].video)]);
+    const selected = chunksFor(ids, ex, CHUNK);
+    const rows = selectRows(q, ids, id => selected.includes(Math.floor(id / CHUNK)) && [row(docs[id]), info(docs[id].video)]);
     presets[q] = { total, need, rows };
   }
   return deflateRawSync(Buffer.concat([Buffer.from(bytes), Buffer.from(JSON.stringify(presets))]), { level: 9 });

@@ -242,6 +242,7 @@ export function decodeAux(bytes, n, chunk) {
 }
 
 const controller = () => typeof AbortController === "undefined" ? null : new AbortController();
+class StaleIndex extends Error {}
 
 async function request(url, start, end, size, signal) {
   const abort = controller();
@@ -254,9 +255,16 @@ async function request(url, start, end, size, signal) {
     if (!combined) signal?.addEventListener("abort", cancel, { once: true });
   });
   async function download() {
-    const res = await fetch(url, { headers: { Range: "bytes=" + start + "-" + (end - 1) }, signal: combined || abort?.signal });
+    const options = { headers: { Range: "bytes=" + start + "-" + (end - 1) }, signal: combined || abort?.signal };
+    let res = await fetch(url, options);
+    // The immutable search headers can also cache a transient 404.
+    if (res.status === 404) {
+      res.body?.cancel().catch(() => {});
+      res = await fetch(url, { ...options, cache: "reload" });
+    }
     if (res.status !== 200 && res.status !== 206) {
       res.body?.cancel().catch(() => {});
+      if (res.status === 404) throw new StaleIndex("The notes were updated. Reload the page to search.");
       throw new Error("HTTP " + res.status);
     }
     const body = new Uint8Array(await res.arrayBuffer());
@@ -277,14 +285,15 @@ export function blocks(url, offsets, limit, decode) {
   let rangeOk = null, probe, full;
   async function load(i, signal) {
     const start = offsets[i], end = offsets[i + 1];
-    while (rangeOk === null && probe) {
-      try { await probe; } catch { /* a different chunk can still succeed */ }
-      if (signal?.aborted) throw new Error("Cancelled");
-    }
+    // All waiters share one failure and one deadline. A new submission
+    // can replace the probe of a search it just cancelled.
+    if (probe && !probe.signal?.aborted) await probe.response;
     if (signal?.aborted) throw new Error("Cancelled");
     if (rangeOk === false) return (await full).subarray(start, end);
-    const response = request(url, start, end, size, signal);
-    if (rangeOk === null) probe = response;
+    // Chromium serializes concurrent ranges with the same HTTP cache key.
+    // Keep the full-file fallback above keyed by the original URL.
+    const response = request(url + "?" + i, start, end, size, signal);
+    if (rangeOk === null) probe = { response, signal };
     try {
       const { span, full: body } = await response;
       if (body) {
@@ -295,7 +304,7 @@ export function blocks(url, offsets, limit, decode) {
       if (!full) rangeOk = true;
       return span;
     } finally {
-      if (probe === response) probe = null;
+      if (probe?.response === response) probe = null;
     }
   }
   return async function get(i, signal) {
@@ -344,6 +353,7 @@ export function engine({ search: { h, n, pb, aux }, chunk }) {
   }
   async function search(query, terms, signal) {
     const { ex, presets } = await warm();
+    query = query.toLowerCase().trim().replace(/\s+/g, " ");
     if (Object.prototype.hasOwnProperty.call(presets, query)) return presets[query];
     const reads = new Map();
     const groups = await Promise.all(terms.map(async term => {
@@ -359,6 +369,8 @@ export function engine({ search: { h, n, pb, aux }, chunk }) {
     const { ids, total, need } = rank(terms, groups);
     const chunks = chunksFor(ids, ex, chunk);
     const parts = await Promise.allSettled(chunks.map(c => docs(c, signal)));
+    const stale = parts.find(part => part.reason instanceof StaleIndex);
+    if (stale) throw stale.reason;
     const rows = selectRows(query, ids, id => {
       const part = parts[chunks.indexOf(Math.floor(id / chunk))]?.value;
       if (!part) return;
@@ -455,16 +467,10 @@ if (typeof window !== "undefined") {
     p.appendChild(document.createTextNode(text.slice(last)));
     return p;
   }
-  function cancel() {
-    run++;
-    active?.abort();
-    if (status.textContent === "Searching…") status.textContent = "";
-  }
-  input.addEventListener("input", cancel);
   function search(query) {
-    cancel();
+    active?.abort();
     active = controller();
-    const mine = run, terms = termsFor(query);
+    const mine = ++run, terms = termsFor(query);
     results.textContent = "";
     if (!terms.length) { status.textContent = "Type a word or two, like “raise prices”."; return; }
     status.textContent = "Searching…";
@@ -487,7 +493,9 @@ if (typeof window !== "undefined") {
       });
       var loose = need < terms.length ? " No single note has all your words, so these match " + need + " of " + terms.length + "." : "";
       status.textContent = (total > shown ? "Showing " + shown + " of " + total.toLocaleString("en-US") + " matching notes." : total + (total === 1 ? " matching note." : " matching notes.")) + loose;
-    }).catch(function () { if (mine === run) status.textContent = "Search didn't load. Check your connection and try again."; });
+    }).catch(function (err) {
+      if (mine === run) status.textContent = err instanceof StaleIndex ? err.message : "Search didn't load. Check your connection and try again.";
+    });
   }
   form.addEventListener("submit", function (e) { e.preventDefault(); search(input.value || input.placeholder); if (!input.value) input.value = input.placeholder; });
   all(".chips [data-q]").forEach(function (c) { c.addEventListener("click", function () { input.value = c.getAttribute("data-q"); search(input.value); }); });

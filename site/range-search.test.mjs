@@ -20,7 +20,7 @@ const suite = [...chips, ...queries, "123", "AI", "art", "pro", "test tests test
   "marketing for founders", "how to hire", "a landing page", "reply rate", "UI design", "price increase",
   "sales sales email", "client call", "hire zzzzz", "web design", "10x", "framework", "2024", "convert"];
 const digest = value => createHash("sha256").update(JSON.stringify(value)).digest("hex");
-const files = {}, docs = [], words = [], valid = new Set();
+const files = {}, docs = [], words = [], valid = new Map();
 let gv, aux, html;
 
 function build() {
@@ -40,8 +40,8 @@ function build() {
   return { search, chunk };
 }
 
-function unpack(file, start, end) {
-  valid.add(file + ":" + start + "-" + (end - 1));
+function unpack(file, start, end, index = 0) {
+  valid.set(file + ":" + start + "-" + (end - 1), index);
   const span = files[file].subarray(start, end);
   const raw = inflateRawSync(span);
   assert.ok(raw.equals(inflateRaw(span)), file + " at " + start);
@@ -53,15 +53,15 @@ before(() => {
   const { n, pb } = gv.search;
   aux = decodeAux(unpack("aux", 0, gv.search.aux), n, gv.chunk);
   let offset = 0;
-  for (const [first, length] of pb) {
-    const list = decodeWords(unpack("postings", offset, offset + length), n);
+  for (const [i, [first, length]] of pb.entries()) {
+    const list = decodeWords(unpack("postings", offset, offset + length, i), n);
     assert.equal(list[0][0], first);
     words.push(...list);
     offset += length;
   }
   assert.equal(offset, files.postings.length);
   for (let i = 1; i < aux.offsets.length; i++) {
-    const part = JSON.parse(unpack("docs", aux.offsets[i - 1], aux.offsets[i]));
+    const part = JSON.parse(unpack("docs", aux.offsets[i - 1], aux.offsets[i], i - 1));
     for (const d of part.d) {
       assert.equal(aux.ex[docs.length], part.v[d[0]][0]);
       docs.push([d, part.v[d[0]]]);
@@ -118,8 +118,7 @@ function reference(q) {
 
 function expected(q) {
   const { ids, total, need } = reference(q);
-  const preset = chips.includes(q), size = preset ? 40 : gv.chunk;
-  const chunks = preset ? [...new Set(ids.map(id => Math.floor(id / size)))].slice(0, 8) : chunksFor(ids, aux.ex, size);
+  const size = gv.chunk, chunks = chunksFor(ids, aux.ex, size);
   const phrase = q.toLowerCase().match(/[a-z0-9]+/g).join(" "), counts = {};
   const rows = ids.flatMap((id, rank) => {
     if (!chunks.includes(Math.floor(id / size))) return [];
@@ -157,15 +156,17 @@ const nativeFetch = globalThis.fetch;
 async function serve(t, mode = "range") {
   const log = [], faults = [];
   const server = http.createServer((req, res) => {
-    const name = path.basename(req.url, ".bin"), bytes = files[name];
+    const name = path.basename(req.url.split("?")[0], ".bin"), bytes = files[name];
     const range = req.headers.range;
-    assert.equal(req.url, "/search/" + gv.search.h + "/" + name + ".bin");
     assert.match(range, /^bytes=\d+-\d+$/);
-    assert.ok(valid.has(name + ":" + range.slice(6)), range);
+    const index = valid.get(name + ":" + range.slice(6));
+    assert.notEqual(index, undefined, range);
+    assert.equal(req.url, "/search/" + gv.search.h + "/" + name + ".bin?" + index);
     let [start, end] = range.slice(6).split("-").map(Number);
-    log.push({ name, range, bytes: mode === "full" ? bytes.length : end + 1 - start });
-    if (mode === "full") return res.writeHead(200).end(bytes);
+    log.push({ name, url: req.url, range, bytes: mode === "full" ? bytes.length : end + 1 - start });
     const fault = faults[0]?.name === name && faults.shift().type;
+    if (fault === "404") return res.writeHead(404, { "Cache-Control": "public, max-age=31536000, immutable" }).end();
+    if (mode === "full") return res.writeHead(200).end(bytes);
     if (fault === "500") return res.writeHead(500).end();
     if (fault === "reset") return req.socket.destroy();
     if (fault === "hang") return;
@@ -219,7 +220,11 @@ function dom() {
     assert.deepEqual(results.map(li => li.children[1].textContent), rows.map(({ d }) => d[2]));
     assert.deepEqual(results.map(li => li.children[0].text), rows.map(({ v }) => gv.search.ex[v[0]]));
   }
-  return { submit, check, idle };
+  function edit(value) {
+    nodes["#q"].value = value;
+    nodes["#q"].events.input?.();
+  }
+  return { submit, check, idle, edit, status: () => nodes["#status"].textContent };
 }
 
 for (const mode of ["range", "full"]) test(mode + " server, idle presets and rendered rows", async t => {
@@ -233,6 +238,71 @@ for (const mode of ["range", "full"]) test(mode + " server, idle presets and ren
   }
   if (mode === "full") assert.deepEqual(log.map(r => r.name), ["aux", "postings", "docs"]);
   else assert.ok(log.reduce((n, r) => n + r.bytes, 0) < 300000);
+});
+
+test("parallel ranges use a distinct cache key for every block", async t => {
+  const { log } = await serve(t);
+  const q = queries[2];
+  await engine(gv).search(q, termsFor(q));
+  for (const file of ["postings", "docs"]) {
+    const urls = log.filter(r => r.name === file).map(r => r.url);
+    assert.ok(urls.length > 1);
+    assert.equal(new Set(urls).size, urls.length);
+  }
+});
+
+for (const mode of ["range", "full"]) test("cached 404 retries once with reload on " + mode, async t => {
+  const { log, fail } = await serve(t, mode);
+  const fetchRange = globalThis.fetch, modes = [];
+  globalThis.fetch = (url, options) => {
+    modes.push(options.cache);
+    return fetchRange(url, options);
+  };
+  fail("aux", "404");
+  const client = engine(gv);
+  await client.warm();
+  await client.warm();
+  assert.deepEqual(modes, [undefined, "reload"]);
+  assert.equal(log[0].url, log[1].url);
+});
+
+for (const file of ["aux", "postings", "docs"]) test("persistent " + file + " 404 prompts a page reload", async t => {
+  const { log, fail } = await serve(t);
+  fail(file, "404");
+  fail(file, "404");
+  const page = dom();
+  page.submit("price");
+  for (let i = 0; i < 400 && page.status() === "Searching…"; i++) await delay(5);
+  assert.equal(page.status(), "The notes were updated. Reload the page to search.");
+  assert.equal(log.filter(r => r.name === file).length, 2);
+  page.submit("price");
+  await page.check("price");
+});
+
+test("normalized inputs use the same preset rows as chips and live ranking", async t => {
+  const { log } = await serve(t);
+  const page = dom();
+  await page.idle();
+  for (const q of chips) {
+    page.submit(" " + q.toUpperCase().replaceAll(" ", "  ") + " ");
+    await page.check(q);
+    assert.equal(log.length, 1);
+  }
+  // Punctuation bypasses the preset lookup but produces identical tokens.
+  for (const q of chips) {
+    page.submit(q + "!");
+    await page.check(q);
+  }
+  assert.ok(log.length > 1);
+});
+
+test("editing a submitted query keeps its status and results until the next submission", async t => {
+  await serve(t);
+  const page = dom();
+  page.submit("price");
+  page.edit("pricing");
+  assert.equal(page.status(), "Searching…");
+  await page.check("price");
 });
 
 test("corrupt, truncated and misaddressed blocks are evicted, covering spans are sliced", async t => {
@@ -253,13 +323,25 @@ for (const type of ["500", "reset", "hang"]) test("survive and retry one docs " 
   const { log, fail } = await serve(t);
   const client = engine(gv), q = "content";
   const start = performance.now();
+  fail("docs", "pass"); // Establish Range support before one concurrent chunk fails.
   fail("docs", type);
   const result = await client.search(q, termsFor(q));
   assert.ok(result.rows.length > 0);
   if (type === "hang") assert.ok(performance.now() - start >= 14900);
-  const failed = log.find(r => r.name === "docs");
+  const failed = log.filter(r => r.name === "docs")[1];
   assert.deepEqual(await client.search(q, termsFor(q)), expected(q));
   assert.equal(log.filter(r => r.range === failed.range && r.name === "docs").length, 2);
+});
+
+for (const type of ["500", "reset", "hang"]) test("initial docs " + type + " fails all waiters together", { timeout: 22000 }, async t => {
+  const { log, fail } = await serve(t);
+  const client = engine(gv), q = "content";
+  fail("docs", type);
+  const start = performance.now();
+  await assert.rejects(client.search(q, termsFor(q)), /No chunks loaded/);
+  if (type === "hang") assert.ok(performance.now() - start >= 14900);
+  assert.equal(log.filter(r => r.name === "docs").length, 1);
+  assert.deepEqual(await client.search(q, termsFor(q)), expected(q));
 });
 
 test("five rapid searches cancel stale fetches and render only the last one", async t => {
@@ -314,9 +396,20 @@ test("tiny single-thread build and failure cleanup stay inside the chosen output
     "---", "title: Example", "date: 20261228", "url: https://example.com", "---",
     ...["alpha", "beta", "gamma", "delta", "epsilon"].map(w => "- [0:00](https://example.com) " + w),
   ].join("\n"));
-  const run = () => execFileSync(process.execPath, [path.join(site, "build.mjs")], {
-    env: { ...process.env, GURUS_SITE_DIST: out }, stdio: "pipe",
+  const run = (output = out) => execFileSync(process.execPath, [path.join(site, "build.mjs")], {
+    cwd: site, env: { ...process.env, GURUS_SITE_DIST: output }, stdio: "pipe",
   });
+  const asset = path.join(site, "public", "index.html");
+  fs.writeFileSync(asset, "keep");
+  const source = path.join(site, "src", "index.html"), template = fs.readFileSync(source);
+  fs.symlinkSync(path.join(site, "public"), path.join(site, "alias"), "junction");
+  for (const output of ["public", "src", "public/nested", "src/nested", ".", "..", "alias/nested"]) {
+    assert.throws(() => run(output), /Unsafe site output directory/);
+    assert.equal(fs.readFileSync(asset, "utf8"), "keep");
+    assert.deepEqual(fs.readFileSync(source), template);
+    if (output.endsWith("/nested")) assert.ok(!fs.existsSync(path.join(site, output)));
+  }
+  fs.unlinkSync(asset);
   run();
   const index = path.join(out, "index.html");
   assert.match(fs.readFileSync(index, "utf8"), /"n":5,"ex":\["Sample"\]/);
