@@ -101,9 +101,8 @@
 .gv-move[data-m="bend"] { background: var(--gv-soft); color: #1d3264; }
 .gv-pick { display: flex; gap: .6rem; align-items: flex-start; padding: .75rem .85rem; border-radius: 1rem; background: #f4f5f8; margin-bottom: .95rem; font-size: .9375rem; line-height: 1.35; font-weight: 500; }
 .gv-pick small { display: block; font-size: .8125rem; font-weight: 400; color: #5f5e66; margin-top: .15rem; }
-.gv-says { margin: 0 0 1rem; font-size: 1.0625rem; line-height: 1.55; text-wrap: pretty; }
-.gv-says span { opacity: 0; animation: gv-in .28s ease-out forwards; animation-delay: calc(var(--i) * 28ms); }
-@keyframes gv-in { to { opacity: 1; } }
+.gv-says { margin: 0 0 1rem; font-size: 1.0625rem; line-height: 1.55; text-wrap: pretty; animation: gv-in .28s ease-out both; }
+@keyframes gv-in { from { opacity: 0; } }
 .gv-h { margin: 1.1rem 0 .4rem; font-size: .8125rem; font-weight: 600; color: #5f5e66; }
 .gv-ev { list-style: none; margin: 0; padding: 0; display: grid; gap: .45rem; }
 .gv-ev a { display: flex; gap: .6rem; align-items: baseline; color: inherit; text-decoration: none; font-size: .9375rem; line-height: 1.4; }
@@ -146,7 +145,7 @@
 .gv-room { border-radius: 1.75rem; }
 @media (min-width: 640px) { .gv-room { border-radius: 2.5rem; } }
 @media (prefers-reduced-motion: reduce) {
-  .gv-says span { opacity: 1; animation: none; }
+  .gv-says { animation: none; }
   .gv-piece, .gv-btn, .gv-seat { transition: none; }
   .gv-seat.is-on .gv-piece { transform: none; }
 }
@@ -240,6 +239,9 @@
     var dot = function (id) { return h("i", { class: "gv-dot", "data-o": id }, id); };
 
     // ---- the frame, built once
+    // A meeting still playing in this root would keep its timer, so stop it first.
+    if (typeof root._gvStop === "function") root._gvStop();
+    root._gvStop = stop;
     root.textContent = "";
     var room = h("div", { class: "gv-room" });
     var chap = h("div", { class: "gv-chap", role: "group", "aria-label": "Parts of the meeting" });
@@ -283,9 +285,10 @@
     });
 
     // ---- one step
+    // One text node and one fade, however long the turn is.
     function words(text) {
       var p = h("p", { class: "gv-says" });
-      str(text).split(/\s+/).filter(Boolean).forEach(function (w, i) { var s = h("span", { style: "--i:" + i }, w); p.appendChild(s); p.appendChild(document.createTextNode(" ")); });
+      p.textContent = str(text);
       return p;
     }
     function pickLine(id, sure, lead) {
@@ -338,7 +341,7 @@
       var win = optId(verdict.pick);
       card.appendChild(h("h3", { class: "gv-big" }, h("em", null, "Verdict:"), " " + (labelOf[win] || str(verdict.pick))));
       if (verdict.sure) card.appendChild(h("p", { class: "gv-h", style: "margin-top:0" }, "How sure: " + Number(verdict.sure) + " out of 10"));
-      card.appendChild(h("p", { class: "gv-says" }, str(verdict.why)));
+      card.appendChild(words(verdict.why));
       if (verdict.case_against) { card.appendChild(h("p", { class: "gv-h" }, "The best case against")); card.appendChild(h("p", { class: "gv-p" }, str(verdict.case_against))); }
       if (list(verdict.first_steps).length) {
         card.appendChild(h("p", { class: "gv-h" }, "Do this first"));
