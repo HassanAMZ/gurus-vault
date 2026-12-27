@@ -90,9 +90,14 @@ You need Node 18 or newer. There is nothing to install.
 git clone https://github.com/HassanAMZ/gurus-vault && cd gurus-vault
 node gurus.mjs search "raise prices"
 node gurus.mjs search "subject line" --expert josh-braun
+node gurus.mjs search -q "raise prices" -q "cheaper plan" --limit 5
 node gurus.mjs seats "hire a salesperson or keep selling myself"
 node gurus.mjs list topics
 ```
+
+Repeat `-q` or `--query` to print several searches in order. Filters and limits apply to each search.
+
+The first lookup builds a local index in your system's temporary folder and refreshes automatically whenever vault files change. Pass `--no-index` (or set `GURUS_NO_INDEX=1`) to skip the cache.
 
 The notes are plain Markdown. Read them here on GitHub, or open the `vault` folder in [Obsidian](https://obsidian.md).
 
