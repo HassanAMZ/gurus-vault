@@ -8,9 +8,10 @@ built: 2026-12-12
 
 Building an owned audience, newsletters, nurture sequences and deliverability · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Graydon Ursel (Forever Booked)](../../cards/graydon-ursel.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [Alex Beck](../../cards/alex-beck.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Jon Loomer](../../cards/jon-loomer.md) · [Josh Steinberg (WellnessLeads)](../../cards/josh-steinberg.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Harry Dry (Marketing Examples)](../../cards/harry-dry.md) · [Neville Medhora (Copywriting Course)](../../cards/neville-medhora.md) · [Georgiana Laudi](../../cards/georgiana-laudi.md) · [Joanna Wiebe (Copyhackers)](../../cards/joanna-wiebe.md) · [Josh Braun](../../cards/josh-braun.md) · [Steve Schoger and Adam Wathan (Refactoring UI, Tailwind Labs)](../../cards/refactoring-ui.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md)
 
-## December 2026 update
+## Latest
 
-- **Ed Lawrence (Film Booth)** · Send YouTube traffic to an email list and launch from the list with frequent emails (guest). ([27:46](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=1666s))
+- 2026-12-09 · **Jon Loomer** · Audit follow-up: how fast salespeople call, whether a text announces the call, script and salesperson quality, inbox placement and the nurture sequence. ([7:21](../../videos/jon-loomer/YFenekFn6kk.md) [▶](https://www.youtube.com/watch?v=YFenekFn6kk&t=441s))
+- 2026-12 · **Ed Lawrence (Film Booth)** · Send YouTube traffic to an email list and launch from the list with frequent emails (guest). ([27:46](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=1666s))
 
 ## In short
 

@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Measure visits and downstream actions while accounting for discovery that happens without a click. · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Mike King](../../cards/mike-king.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Do not expect Google Analytics to reveal everything about personalized search behavior. ([50:35](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=3035s))
+
 ## In short
 
 - **Don't use AI referral clicks as your measure of AI's value.** AI referrals are only about 1–3% of organic traffic ([11:21](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=681s)). More than 70% of AI traffic shows up as "direct" in analytics ([27:01](../../videos/kevin-indig/EG5QcTirpNs.md) [▶](https://www.youtube.com/watch?v=EG5QcTirpNs&t=1621s)). In Neil's review of 1,000 ChatGPT sessions, only 18% clicked through to the brand ([3:04](../../videos/neil-patel-eric-siu/lvQ91FEjCGE.md) [▶](https://www.youtube.com/watch?v=lvQ91FEjCGE&t=184s)). Expect AI-influenced buyers to arrive later through branded search or direct visits ([23:31](../../videos/kevin-indig/eMlXnMFMDcU.md) [▶](https://www.youtube.com/watch?v=eMlXnMFMDcU&t=1411s)) ([3:04](../../videos/neil-patel-eric-siu/lvQ91FEjCGE.md) [▶](https://www.youtube.com/watch?v=lvQ91FEjCGE&t=184s)).

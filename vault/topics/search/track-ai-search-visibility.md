@@ -12,6 +12,7 @@ Monitor relevant prompts and search results to see where your product appears ov
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Stop treating a top-10 ranking as universal; think about which audience segment you rank for. ([7:14](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=434s))
 - 2026-12-01 · **Glenn Gabe** · Measure core update impact beyond the blue links, including AI Overviews, AI Mode, Gemini, Discover, Images, video and News. ([21:57](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=1317s))
 - 2026-12-01 · **Glenn Gabe** · Check visibility-tool trends against Google Search Console, and give the tools extra time to settle before relying on them after an update. ([2:30](../../videos/glenn-gabe/Typ9bzmfk7Y.md) [▶](https://www.youtube.com/watch?v=Typ9bzmfk7Y&t=150s))
 

@@ -11,6 +11,7 @@ Keeping a codebase maintainable and paying down tech debt · [AI Engineer (@aiDo
 ## Latest
 
 - 2026-12-24 · **Theo Browne** · If you have several subscriptions and a tool that can call them, ask different models to check that a change is sound and find ways to simplify it. ([26:07](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1567s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Clean up workarounds, deprecated code and anti-patterns already in the codebase, and add a lint rule to stop new occurrences. ([4:15](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=255s))
 
 ## December 2026 update
 

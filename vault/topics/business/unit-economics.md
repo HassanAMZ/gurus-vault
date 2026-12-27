@@ -12,6 +12,7 @@ LTV, CAC, margins, AOV and funnel math · [Alex Hormozi](../../cards/alex-hormoz
 
 ## Latest
 
+- 2026-12-09 · **Jon Loomer** · Work out what share of qualified leads buy and their average purchase value, then use that to set the most you will pay per qualified lead. ([1:24](../../videos/jon-loomer/YFenekFn6kk.md) [▶](https://www.youtube.com/watch?v=YFenekFn6kk&t=84s))
 - 2024-08-22 · **Graydon Ursel (Forever Booked)** · Judge ads by the cost of acquiring a client who returns, not by profit on the first sale, provided you know your repeat visits and lifetime value. ([1:27](../../videos/graydon-ursel/6wgDTtHF7ps.md) [▶](https://www.youtube.com/watch?v=6wgDTtHF7ps&t=87s))
 
 ## December 2026 update

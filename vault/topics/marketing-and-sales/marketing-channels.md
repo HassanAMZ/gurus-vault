@@ -10,13 +10,14 @@ Choosing acquisition channels, organic vs inbound, PR and awareness · [Alex Hor
 
 ## Latest
 
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Keep marketing when client work is plentiful, and build a proper referral engine plus one or more funnels that you fill continuously. ([8:05](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=485s))
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · Once the offer, sales process and back-end offers are in place, put the extra back-end revenue into bringing in new front-end clients. ([22:50](../../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=1370s))
 - 2026-12 · **Alex Hormozi** · Protect your growth equation from rising CAC by investing in brand and built-in word of mouth. ([18:00](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=1080s))
 - 2026-12 · **Alex Hormozi (case)** · Skool (community marketplace): Scaling a software community platform from early traction to a multi-billion-dollar valuation. -> Paired predictable CAC-to-EV economics with marketplace network effects (31-32M users) so growth capital became abundant and each additional user strengthened the moat. ([case](../../cases/alex-hormozi/D_Np8NOkkXA-skool-community-marketplace-1.md), [12:50](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=770s))
 - 2026-12 · **Alex Hormozi** · Challenge claims of 'market saturation' before pivoting—usually the real bottleneck is conversion, pricing, churn, or channel breadth. ([20:15](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=1215s))
 - 2026-12 · **Alex Hormozi** · Keep attacking the same binding constraint from multiple angles rather than switching constraints—large businesses change attack vectors more often than constraints. ([36:07](../../videos/alex-hormozi/tHSsOquoU5U.md) [▶](https://www.youtube.com/watch?v=tHSsOquoU5U&t=2167s))
 - 2026-12 · **Ed Lawrence (Film Booth)** · Grow the platform that already works before starting another from zero, and keep other platforms to simple cross-posting (guest). ([22:07](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=1327s))
 - 2026-12 · **Alex Hormozi** · Find which channels drive returns and concentrate editing and ideas there; repurpose to the rest by automation. ([30:08](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=1808s))
-- 2024-09-07 · **Josh Steinberg (WellnessLeads)** · Treat organic social as lead nurture, not lead generation. Keep posting, but don't expect steady weekly or monthly consults from posting alone. ([5:52](../../videos/josh-steinberg/28amzBeXNOg.md) [▶](https://www.youtube.com/watch?v=28amzBeXNOg&t=352s))
 
 ## In short
 

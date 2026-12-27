@@ -148,3 +148,7 @@ These are synthesized counterexamples, not quotations or claims about every view
 <!-- reviewed: sGcqKh32Zr0 -->
 
 <!-- reviewed: PI_x5K1IoYE -->
+
+<!-- reviewed: un6OfRTq3S0 -->
+
+<!-- reviewed: xf5EWRpofNc -->

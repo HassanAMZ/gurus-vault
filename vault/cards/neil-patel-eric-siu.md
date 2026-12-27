@@ -1,16 +1,18 @@
 ---
 guru: neil-patel-eric-siu
 channels: [@neilpatel, @LevelingUpOfficial]
-videos: 6
+videos: 7
 built: 2026-12-22
 ---
 
 # Neil Patel and Eric Siu
 
-AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue · from 6 videos and streams · [all gurus](../README.md)
+AI search for lead generation: commercial discovery, recommendations, qualified enquiries and revenue · from 7 videos and streams · [all gurus](../README.md)
 
 ## Latest
 
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Create content around very specific customer questions, using question research tools to find them. ([43:31](../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2611s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Set a separate goal for each search type: rank in traditional results, get cited in AI answers, and get chosen by agents. ([7:34](../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=454s))
 - 2025-12-10 · **Neil Patel** · Target narrow category lists, such as agencies for SaaS, ecommerce or franchises, and use digital PR to get trusted industry sources to include you and explain why you fit better than competitors. ([6:28](../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=388s))
 - 2025-12-10 · **Neil Patel** · If social posts are meant to generate leads, capture them inside the platform: ask viewers to comment a keyword, then use an automation tool such as Manychat to send a DM and collect their details. ([1:28](../videos/neil-patel-eric-siu/hXPALnu3Y6I.md) [▶](https://www.youtube.com/watch?v=hXPALnu3Y6I&t=88s))
 
@@ -122,3 +124,13 @@ Question the workflow → eliminate unnecessary work → simplify → accelerate
 <!-- reviewed: hPaRxxhRrl0 -->
 
 <!-- reviewed: pYGSCxyf5C8 -->
+
+<!-- reviewed: 41ZM9AXdaP0 -->
+
+<!-- reviewed: RIhwegRclRo -->
+
+<!-- reviewed: mHeoV8B8_BA -->
+
+<!-- reviewed: R1EqUVzF-aM -->
+
+<!-- reviewed: _2e4whjfeaQ -->

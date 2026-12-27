@@ -8,6 +8,11 @@ built: 2026-12-22
 
 Structuring systems so they stay simple · [Theo Browne](../../cards/theo-browne.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md)
 
+## Latest
+
+- 2026-11-17 · **Lauren Tan (@poteto)** · Encode architectural boundaries in directory names and block forbidden imports with a dependency analyzer and lint rules, as her team does for Electron main and renderer code. ([6:03](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=363s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Ban APIs that take a lot of nuance to use well from product code, and allow them only inside a few framework internals. Her team does this with React's useEffect. ([5:17](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=317s))
+
 ## December 2026 update
 
 - **Theo Browne** · Peer-to-peer multi-machine agent fleets need a peer-leader machine to hold settings and proxy mobile clients. ([22:02](../../videos/theo-browne/8m89zd891xo.md) [▶](https://www.youtube.com/watch?v=8m89zd891xo&t=1322s))

@@ -136,3 +136,15 @@ _Avoid these responses when speaking from this perspective:_
 - [AI and software tools](../topics/business/ai-tools.md)
 
 <!-- reviewed: f8OFOOsdmBQ -->
+
+<!-- reviewed: yrT4qjERwik -->
+
+<!-- reviewed: xcMQ7jxFy9E -->
+
+<!-- reviewed: FW5wf4s9xOA -->
+
+<!-- reviewed: Fyzc-3kL2EM -->
+
+<!-- reviewed: mG246dy-aNs -->
+
+<!-- reviewed: 7C2_yzXe7Ck -->

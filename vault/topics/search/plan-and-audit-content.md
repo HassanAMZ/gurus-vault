@@ -11,6 +11,8 @@ Review existing content, identify missing coverage, and decide what to create or
 ## Latest
 
 - 2026-12-18 · **Glenn Gabe** · Prune a bloated site to a manageable set of indexable pages, using what customers actually buy to choose which product pages stay. ([10:56](../../videos/glenn-gabe/ByCb9tP8_SI.md) [▶](https://www.youtube.com/watch?v=ByCb9tP8_SI&t=656s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Start the 30-day plan by mapping customer questions, then review priority pages for outdated content, code problems and broken links. ([44:14](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2654s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Create content around very specific customer questions, using question research tools to find them. ([43:31](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2611s))
 
 ## In short
 

@@ -1,13 +1,13 @@
 ---
 guru: joanna-wiebe
 channels: [@joanna-wiebe]
-videos: 18
+videos: 20
 built: 2026-12-22
 ---
 
 # Joanna Wiebe (Copyhackers)
 
-Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells · from 18 videos and streams · [all gurus](../README.md)
+Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lines, headlines, clarity, button and call-to-action copy, testimonials, website copy that sells · from 20 videos and streams · [all gurus](../README.md)
 
 ## Latest
 
@@ -15,9 +15,10 @@ Conversion copy for SaaS and B2B: lead nurture and lifecycle emails, subject lin
 - 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Don't hand positioning, campaign creative or branding to AI when the goal is to stand out; light tweaks to its output are probably not enough. ([4:01](../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=241s))
 - 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Sell new front-end offers in quarterly installments, such as $25,000 a quarter instead of $10,000 a month, and use the upfront cash to hire. ([20:14](../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=1214s))
 - 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Work backward from the revenue target to a client count, then add a back-end offer to shrink that count. In her example, 40 clients at about $100,000 a year becomes roughly 30 once 15 of them also buy a $60,000 back-end offer. ([3:48](../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=228s))
-- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Plant an image, question or belief in the opening, then return to it at the end in a transformed way. Remove the ending as a test; if the story still feels complete, the bookend is only decorative. ([13:13](../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=793s))
-- 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Turn a vague pain into a specific villain in four steps: stack the consequences, blame external forces, list the solutions that already failed, and explain why they failed. ([10:21](../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=621s))
-- 2026-01-15 · **Joanna Wiebe (Copyhackers)** · When working through copy or messaging, write the claim down, read it back and ask whether it is accurate and true before keeping it. ([9:37](../videos/joanna-wiebe/w1Ydm-vpzjE.md) [▶](https://www.youtube.com/watch?v=w1Ydm-vpzjE&t=577s))
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Write a one-line promise that you drive a set percentage more leads or revenue every month using your deliverable, then use it as your headline wherever you describe the business and commit to delivering it. ([17:30](../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=1050s))
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Before promising a result, define your ideal client, the result they expect and the conditions that must already exist. Her example is a webinar funnel promising 30% more sales only when the client already spends over $1,000 a day on ads. ([16:22](../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=982s))
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · List your active clients, match each one to a back-end offer they could use, estimate a monthly price, then call them. ([16:03](../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=963s))
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · Use a diagnostic on sales calls that prospects fill in themselves, rating the areas your result depends on, instead of leading with a pitch. ([2:53](../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=173s))
 
 ## Who they are
 

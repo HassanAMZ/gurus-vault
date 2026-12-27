@@ -12,6 +12,8 @@ Verifying that code works and finding bugs · [Theo Browne](../../cards/theo-bro
 
 - 2026-12-24 · **Theo Browne** · Make agent work mergeable by letting agents run and check it themselves: support several dev servers per machine, share realistic data, and add CPU and RAM through extra machines over SSH. ([21:26](../../videos/theo-browne/vndWIXZtD1A.md) [▶](https://www.youtube.com/watch?v=vndWIXZtD1A&t=1286s))
 - 2026-12-23 · **Jon Loomer** · Use AI to work out why something is broken, not only to build new things. ([6:05](../../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=365s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Layer formal and property-based checks onto runtime verification for difficult behavior. Her team model-checks cross-device notification flows in TLA+, uses Lean for virtualization algorithms, and tries property-based testing on UIs. ([10:47](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=647s))
+- 2026-11-17 · **Lauren Tan (@poteto)** · Let agents run the app with real debugging tools, a feature map written from the user's point of view, and a reusable, testable CLI driver. Then review the resulting videos, screenshots and diagrams. ([9:58](../../videos/lauren-tan/hlmqHG-KDtw.md) [▶](https://www.youtube.com/watch?v=hlmqHG-KDtw&t=598s))
 
 ## December 2026 update
 

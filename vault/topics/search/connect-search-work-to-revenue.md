@@ -10,6 +10,11 @@ Judge search investments by business outcomes rather than visibility alone. · [
 
 # Connect search work to revenue
 
+## Latest
+
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Trace your deliverable step by step to money. For e-commerce email, follow opens and clicks to the product page, then cart, then checkouts or average order value, and consider improving those later steps too. ([18:29](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=1109s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Set a baseline, then judge impressions, clicks and conversions by whether they come from the right audience. ([46:31](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2791s))
+
 ## In short
 - Judge SEO and AI-search work by profitable sales, conversions and revenue. Rankings, clicks, mentions and visibility scores are not the goal. ([37:47](../../videos/neil-patel-eric-siu/c-vLAGKdi9k.md) [▶](https://www.youtube.com/watch?v=c-vLAGKdi9k&t=2267s)) ([9:55](../../videos/neil-patel-eric-siu/y67yweh1GuQ.md) [▶](https://www.youtube.com/watch?v=y67yweh1GuQ&t=595s)) ([26:37](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=1597s)) ([7:41](../../videos/aleyda-solis/emZDDYrdaCw.md) [▶](https://www.youtube.com/watch?v=emZDDYrdaCw&t=461s))
 - Build a measurement chain: inputs (assets shipped, bot activity, subquery rankings) lead to channel metrics (citations, AI-referred sessions), which lead to business results (conversions, revenue). ([26:37](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=1597s)) ([case](../../cases/mike-king/NVcLF2reldk-enterprise-self-storage-brand-1.md), [36:20](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=2180s))

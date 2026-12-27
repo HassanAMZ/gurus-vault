@@ -10,6 +10,7 @@ Capture attention with headlines that create interest without sacrificing meanin
 
 ## Latest
 
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Write a one-line promise that you drive a set percentage more leads or revenue every month using your deliverable, then use it as your headline wherever you describe the business and commit to delivering it. ([17:30](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=1050s))
 - 2026-11-05 · **Steven Baterina** · Take a winning title format from another industry and insert your own niche's keywords, rather than copying a video from your own niche. ([19:37](../../videos/steven-baterina/s2tXWkJ4tgY.md) [▶](https://www.youtube.com/watch?v=s2tXWkJ4tgY&t=1177s))
 - 2026-09-03 · **Steven Baterina** · When every title on a topic follows the same how-to formula, reword yours with a small, conversational twist that makes it feel approachable. ([2:50](../../videos/steven-baterina/nMiaaP4S3T8.md) [▶](https://www.youtube.com/watch?v=nMiaaP4S3T8&t=170s))
 - 2026-01-29 · **Joanna Wiebe (Copyhackers)** · Open with a line that sets up a pattern but leaves the outcome uncertain, such as a confession or a sensory detail. Read only that line to someone and ask whether they know what it is about and whether they are intrigued. ([1:16](../../videos/joanna-wiebe/oCnxnaVg0bY.md) [▶](https://www.youtube.com/watch?v=oCnxnaVg0bY&t=76s))

@@ -8,6 +8,11 @@ built: 2026-12-22
 
 Recruiting, interviewing, job ads, vetting and letting people go · [Theo Browne](../../cards/theo-browne.md) · [Leila Hormozi](../../cards/leila-hormozi.md) · [Alex Hormozi](../../cards/alex-hormozi.md) · [AI Engineer (@aiDotEngineer)](../../cards/ai-engineer.md) · [Ed Lawrence (Film Booth)](../../cards/ed-lawrence.md) · [Caleb Ralston](../../cards/caleb-ralston.md) · [Alex Beck](../../cards/alex-beck.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Talia Wolf (GetUplift)](../../cards/talia-wolf.md) · [Thisura Chandrarathna](../../cards/thisura-chandrarathna.md) · [Michal Malewicz](../../cards/michal-malewicz.md) · [Ava (Personal Brand Launch)](../../cards/ava.md) · [Georgiana Laudi](../../cards/georgiana-laudi.md) · [Vitaly Friedman (Smashing Magazine)](../../cards/vitaly-friedman.md) · [Elena Verna](../../cards/elena-verna.md) · [Josh Braun](../../cards/josh-braun.md)
 
+## Latest
+
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Use higher fees to put people on payroll rather than relying only on contractors, and give them business development or content work when client deliverables are slow. ([3:26](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=206s))
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · For an unfamiliar channel such as social, hire a good agency first and learn from it. Usually stay with it, but if results plateau, hire in-house, ideally before ending the agency contract. ([26:19](../../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=1579s))
+
 ## December 2026 update
 
 - **Theo Browne** · Agency and persistence now outweigh years of codebase experience and domain history. ([14:26](../../videos/theo-browne/4I3xRJ5xwtA.md) [▶](https://www.youtube.com/watch?v=4I3xRJ5xwtA&t=866s))

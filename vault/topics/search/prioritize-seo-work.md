@@ -8,6 +8,11 @@ built: 2026-12-05
 
 Choose which search improvements to implement first with limited founder time and resources. · [Kevin Indig](../../cards/kevin-indig.md) · [Mike King](../../cards/mike-king.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Improve one resource first, adding a direct answer, evidence, a supporting format and a link to the next step. ([44:36](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2676s))
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Start the 30-day plan by mapping customer questions, then review priority pages for outdated content, code problems and broken links. ([44:14](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2654s))
+
 ## In short
 - **Treat SEO as the foundation of AI visibility.** AI answers are grounded in Google and Bing results, so protect and improve classic rankings first. The #1 result for an important fan-out query was cited about 58% of the time, roughly 4x the rate at position 10. ([4:05](../../videos/kevin-indig/EG5QcTirpNs.md) [▶](https://www.youtube.com/watch?v=EG5QcTirpNs&t=245s)) ([3:02](../../videos/lily-ray/L5n5Gkg-QzM.md) [▶](https://www.youtube.com/watch?v=L5n5Gkg-QzM&t=182s)) ([13:53](../../videos/kevin-indig/vd69QTbrGuQ.md) [▶](https://www.youtube.com/watch?v=vd69QTbrGuQ&t=833s)) ([46:02](../../videos/lily-ray/gRfP9sM_ZfA.md) [▶](https://www.youtube.com/watch?v=gRfP9sM_ZfA&t=2762s)) ([14:16](../../videos/glenn-gabe/aHd4Sdll-xM.md) [▶](https://www.youtube.com/watch?v=aHd4Sdll-xM&t=856s)) ([20:01](../../videos/lily-ray/DKAGf2lk488.md) [▶](https://www.youtube.com/watch?v=DKAGf2lk488&t=1201s)) ([2:05](../../videos/glenn-gabe/DOOV8LbC97I.md) [▶](https://www.youtube.com/watch?v=DOOV8LbC97I&t=125s))
 - **Narrow the scope before doing anything.**

@@ -2,7 +2,7 @@
 
 **Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 35 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
 
-Notes on 2,219 public videos, 235 subjects and 3,425 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
+Notes on 2,224 public videos, 235 subjects and 3,430 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
 
 [gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 

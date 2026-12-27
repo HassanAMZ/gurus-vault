@@ -14,6 +14,7 @@ Getting out of the way, outsourcing, assistants and removing founder dependence 
 
 - 2026-12-23 · **Joanna Wiebe (Copyhackers)** · Map your process and circle the parts you are bad at, dislike or find technically complicated. For each, ask whether to hire AI or a human, and leave AI out if you are unsure. ([10:01](../../videos/joanna-wiebe/fjOVt_PkpVc.md) [▶](https://www.youtube.com/watch?v=fjOVt_PkpVc&t=601s))
 - 2026-12-19 · **Joanna Wiebe (Copyhackers)** · Bring in senior leaders, starting naturally with a COO, as you move from $1 million toward $4 million. Expect to lead alone until about $1 million, then add other C-level people around $2 million. ([6:50](../../videos/joanna-wiebe/4W-4OQI-4_o.md) [▶](https://www.youtube.com/watch?v=4W-4OQI-4_o&t=410s))
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · For an unfamiliar channel such as social, hire a good agency first and learn from it. Usually stay with it, but if results plateau, hire in-house, ideally before ending the agency contract. ([26:19](../../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=1579s))
 - 2026-12 · **Ed Lawrence (Film Booth)** · Expect hires meant to free your time to cost your time first while you train them (guest). ([39:28](../../videos/ed-lawrence/4gEy5oKaAec.md) [▶](https://www.youtube.com/watch?v=4gEy5oKaAec&t=2368s))
 
 ## In short

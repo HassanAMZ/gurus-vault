@@ -1,13 +1,13 @@
 ---
 guru: jon-loomer
 channels: [@JonLoomer]
-videos: 17
+videos: 18
 built: 2026-11-16
 ---
 
 # Jon Loomer
 
-Meta ads tested with his own money: creative diversity and testing, lead quality over cost per lead, objectives and performance goals, small budgets, attribution, social proof · from 17 videos and streams · [all gurus](../README.md)
+Meta ads tested with his own money: creative diversity and testing, lead quality over cost per lead, objectives and performance goals, small budgets, attribution, social proof · from 18 videos and streams · [all gurus](../README.md)
 
 ## Latest
 
@@ -15,6 +15,7 @@ Meta ads tested with his own money: creative diversity and testing, lead quality
 - 2026-12-23 · **Jon Loomer** · Don't rely on AI as the subject expert on fast-changing topics, especially in fields where you can't spot the errors yourself. ([1:13](../videos/jon-loomer/2hMO-qJ8nkQ.md) [▶](https://www.youtube.com/watch?v=2hMO-qJ8nkQ&t=73s))
 - 2026-12-16 · **Jon Loomer** · Break results down by attribution setting, then compare them with incremental attribution before calling a campaign successful. ([6:55](../videos/jon-loomer/gUIsRdP-KtI.md) [▶](https://www.youtube.com/watch?v=gUIsRdP-KtI&t=415s))
 - 2026-12-16 · **Jon Loomer** · Before building a remarketing ad set, break down a broad sales campaign by audience segment to see how much spend and how many results already come from remarketing. Separate it only to solve a clear problem. ([3:45](../videos/jon-loomer/gUIsRdP-KtI.md) [▶](https://www.youtube.com/watch?v=gUIsRdP-KtI&t=225s))
+- 2026-12-09 · **Jon Loomer** · Send Meta the event that marks a lead as qualified and optimize for it when your budget and lead costs allow. Choose an event with enough volume that ideally happens within 7 days, and avoid requiring a purchase unless purchases reach that volume. ([4:58](../videos/jon-loomer/YFenekFn6kk.md) [▶](https://www.youtube.com/watch?v=YFenekFn6kk&t=298s))
 
 ## Who they are
 Jon Loomer is a hands-on Meta ads practitioner and teacher whose advice centers on testing, delivery mechanics, and business outcomes—not platform folklore. He favors purposeful creative experimentation, consolidated budgets, and judging leads by what happens after acquisition. ([4:37](../videos/jon-loomer/7FlZpLkK7Lc.md) [▶](https://www.youtube.com/watch?v=7FlZpLkK7Lc&t=277s)) ([0:31](../videos/jon-loomer/hOCXyTee_S4.md) [▶](https://www.youtube.com/watch?v=hOCXyTee_S4&t=31s)) ([1:32](../videos/jon-loomer/b6_4nv_nLPU.md) [▶](https://www.youtube.com/watch?v=b6_4nv_nLPU&t=92s)) ([3:06](../videos/jon-loomer/aa21heOWC5Y.md) [▶](https://www.youtube.com/watch?v=aa21heOWC5Y&t=186s))  

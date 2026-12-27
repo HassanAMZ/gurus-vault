@@ -12,6 +12,7 @@ SaaS, subscriptions, services, agencies, info products and other revenue models 
 
 ## Latest
 
+- 2026-12-13 · **Joanna Wiebe (Copyhackers)** · Make back-end offers recurring wherever possible. If one has to be a one-off, price it at around $50,000. ([21:27](../../videos/joanna-wiebe/NdJ2SC4Sm0Q.md) [▶](https://www.youtube.com/watch?v=NdJ2SC4Sm0Q&t=1287s))
 - 2020-04-05 · **Ben Murray** · Use recurring revenue growth when about 80% of your revenue is recurring; use total revenue growth when you have a real mix of subscriptions, hardware, services and transactional income. ([1:08](../../videos/ben-murray/rmqjMyiXRsY.md) [▶](https://www.youtube.com/watch?v=rmqjMyiXRsY&t=68s))
 - 2020-03-24 · **Ben Murray** · For a multi-year deal billed annually, start recognizing revenue when the subscription begins, not at signing, and move one month from deferred revenue to subscription revenue at each monthly close. ([5:31](../../videos/ben-murray/p4KgISWaH6s.md) [▶](https://www.youtube.com/watch?v=p4KgISWaH6s&t=331s))
 

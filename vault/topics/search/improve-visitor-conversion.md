@@ -8,6 +8,10 @@ built: 2026-12-05
 
 Make the experience after discovery more likely to produce a signup, demo request, or enquiry. · [Neil Patel and Eric Siu](../../cards/neil-patel-eric-siu.md) · [Mike King](../../cards/mike-king.md) · [Kevin Indig](../../cards/kevin-indig.md) · [Aleyda Solis](../../cards/aleyda-solis.md) · [Glenn Gabe](../../cards/glenn-gabe.md) · [Lily Ray](../../cards/lily-ray.md)
 
+## Latest
+
+- 2026-12-15 · **Neil Patel and Eric Siu** · Neil Patel: Improve one resource first, adding a direct answer, evidence, a supporting format and a link to the next step. ([44:36](../../videos/neil-patel-eric-siu/C1ag9mKGOIM.md) [▶](https://www.youtube.com/watch?v=C1ag9mKGOIM&t=2676s))
+
 ## In short
 
 - **Judge visitors by conversion and revenue, not traffic volume.** AI-referred visitors are fewer but arrive more qualified. Report conversions, conversion rate, order value and revenue per visit next to traffic. ([11:46](../../videos/neil-patel-eric-siu/c-vLAGKdi9k.md) [▶](https://www.youtube.com/watch?v=c-vLAGKdi9k&t=706s)) ([2:33](../../videos/neil-patel-eric-siu/lvQ91FEjCGE.md) [▶](https://www.youtube.com/watch?v=lvQ91FEjCGE&t=153s)) ([11:20](../../videos/mike-king/NVcLF2reldk.md) [▶](https://www.youtube.com/watch?v=NVcLF2reldk&t=680s)) ([17:01](../../videos/kevin-indig/93LYiUaiF6A.md) [▶](https://www.youtube.com/watch?v=93LYiUaiF6A&t=1021s)) ([12:13](../../videos/kevin-indig/EG5QcTirpNs.md) [▶](https://www.youtube.com/watch?v=EG5QcTirpNs&t=733s))

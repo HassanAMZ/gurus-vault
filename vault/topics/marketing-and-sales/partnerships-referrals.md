@@ -12,6 +12,7 @@ Referrals, word of mouth, affiliates, influencers and collaborations · [Alex Ho
 
 ## Latest
 
+- 2026-12-16 · **Joanna Wiebe (Copyhackers)** · Keep marketing when client work is plentiful, and build a proper referral engine plus one or more funnels that you fill continuously. ([8:05](../../videos/joanna-wiebe/ejajKeTqAVc.md) [▶](https://www.youtube.com/watch?v=ejajKeTqAVc&t=485s))
 - 2026-12 · **Alex Hormozi** · Protect your growth equation from rising CAC by investing in brand and built-in word of mouth. ([18:00](../../videos/alex-hormozi/D_Np8NOkkXA.md) [▶](https://www.youtube.com/watch?v=D_Np8NOkkXA&t=1080s))
 - 2026-12 · **Alex Hormozi** · Size referral and recruiting bounties against the gross profit a hire brings: an insurance firm paying $500 for a broker worth $250k a year raised it to $25k. ([39:16](../../videos/alex-hormozi/Lrew77330hc.md) [▶](https://www.youtube.com/watch?v=Lrew77330hc&t=2356s))
 - 2024-12-11 · **Barry Hott (Hott Growth)** · When choosing creators, look for people whose views regularly exceed their follower count, and edit their content for your ad instead of running it untouched. ([32:55](../../videos/barry-hott/frk28Y6nOHg.md) [▶](https://www.youtube.com/watch?v=frk28Y6nOHg&t=1975s))
