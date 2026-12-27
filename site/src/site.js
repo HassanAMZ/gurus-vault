@@ -67,7 +67,19 @@
   }
   // The build runs this same, DOM-free function to produce the preset results.
   function createSearch(meta, chunk) {
-    var words = new Set(meta.words.split(" ")), split = new Set(meta.split.split(" "));
+    var words = new Set(), split = new Set(), routes = atob(meta.routes), bit = 0;
+    function flag() {
+      var pos = bit++;
+      return routes.charCodeAt(pos >> 3) & (1 << (pos & 7));
+    }
+    for (var i = 0; i < 36 * 36; i++) {
+      var pair = ("0" + i.toString(36)).slice(-2);
+      if (flag()) words.add(pair);
+      if (flag()) {
+        split.add(pair);
+        for (var j = 0; j < 36; j++) if (flag()) words.add(pair + j.toString(36));
+      }
+    }
     var score, rare, touchedGen, seenGen, touched, hits, qGen = 0, tGen = 0;
     function terms(query) {
       var out = [];
@@ -151,14 +163,14 @@
     }
     function chunks(ids, experts) {
       var chosen = [], counts = [];
-      for (var i = 0; i < ids.length && chosen.length < 8; i++) {
+      for (var i = 0; i < ids.length && chosen.length < 10; i++) {
         var id = ids[i], who = experts ? experts[id] : id, c = Math.floor(id / chunk);
         if ((counts[who] || 0) >= 3) continue;
         counts[who] = (counts[who] || 0) + 1;
         if (chosen.indexOf(c) < 0) chosen.push(c);
       }
       // Keep phrase lookahead even when very few experts match.
-      for (var j = 0; j < ids.length && chosen.length < 8; j++) {
+      for (var j = 0; j < ids.length && chosen.length < 10; j++) {
         var extra = Math.floor(ids[j] / chunk);
         if (chosen.indexOf(extra) < 0) chosen.push(extra);
       }
@@ -181,43 +193,110 @@
       }
       return { total: ranked.total, need: ranked.need, items: items };
     }
-    return { terms: terms, key: key, words: words, rank: rank, chunks: chunks, select: select };
+    return { terms: terms, key: key, words: words, split: split, rank: rank, chunks: chunks, select: select };
   }
   // End of shared search.
 
-  var engine = createSearch(GV.meta, GV.chunk), active;
+  var engine = createSearch(GV.meta, GV.chunk), base = GV.meta.base, active;
+  var timeout = GV.requestTimeout || 15000;
   var form = $("#ask"), input = $("#q"), status = $("#status"), results = $("#results");
   var shards = new Map(), chunks = new Map(), expertTable = new Map();
+  function decodeExperts(bytes) {
+    var table = new Uint8Array(GV.meta.n), pos = 0, at = 0;
+    while (pos < bytes.length) {
+      var who = bytes[pos++], len = 0, mul = 1, b;
+      do {
+        if (pos >= bytes.length || mul > 268435456) throw new Error("Invalid run");
+        b = bytes[pos++]; len += (b & 127) * mul; mul *= 128;
+      } while (b & 128);
+      if (who >= GV.meta.experts.length || !len || at + len > table.length) throw new Error("Invalid expert");
+      table.fill(who, at, at + len);
+      at += len;
+    }
+    if (at !== table.length) throw new Error("Incomplete expert table");
+    return table;
+  }
+  function controller() {
+    return typeof AbortController === "function" ? new AbortController() : null;
+  }
+  function newRun() {
+    var ctrl = controller(), cancel = new Set();
+    function cancelAll() { cancel.forEach(function (fn) { fn(); }); }
+    if (ctrl) ctrl.signal.addEventListener("abort", cancelAll);
+    return {
+      pending: new Map(), cancel: cancel, signal: ctrl ? ctrl.signal : { aborted: false },
+      abort: function () {
+        if (ctrl) ctrl.abort();
+        else { this.signal.aborted = true; cancelAll(); }
+      }
+    };
+  }
+  function request(run, url, json) {
+    // Older Safari cannot abort fetch. Reject the wrapper on timeout or
+    // cancellation anyway, so a late response never gets into the cache.
+    return new Promise(function (resolve, reject) {
+      var ctrl = controller();
+      function cancel() {
+        if (ctrl) ctrl.abort();
+        finish(reject, new Error("Search request cancelled"));
+      }
+      function finish(callback, value) {
+        clearTimeout(timer);
+        run.cancel.delete(cancel);
+        run.pending.delete(url);
+        callback(value);
+      }
+      var timer = setTimeout(cancel, timeout);
+      run.cancel.add(cancel);
+      fetch(url, ctrl ? { signal: ctrl.signal } : {}).then(function (r) {
+        if (!r.ok) throw new Error(r.status);
+        return json ? r.json() : r.arrayBuffer().then(function (b) { return new Uint8Array(b); });
+      }).then(function (data) { finish(resolve, data); }, function (err) { finish(reject, err); });
+    });
+  }
   function get(run, url, cache, limit) {
     if (cache.has(url)) {
       var value = cache.get(url);
       cache.delete(url); cache.set(url, value);
       return Promise.resolve(value);
     }
-    // Pending work belongs only to this run. A replacement can immediately
-    // request the same URL, even before the old rejection has been delivered.
     if (run.pending.has(url)) return run.pending.get(url);
-    var ctrl = new AbortController();
-    function abort() { ctrl.abort(); }
-    run.signal.addEventListener("abort", abort);
-    var timer = setTimeout(abort, 6000);
-    function release() {
-      clearTimeout(timer);
-      run.signal.removeEventListener("abort", abort);
-      run.pending.delete(url);
-    }
-    var request = fetch(url, { signal: ctrl.signal }).then(function (r) {
-      if (!r.ok) throw new Error(r.status);
-      return cache === chunks ? r.json() : r.arrayBuffer().then(function (b) { return new Uint8Array(b); });
-    }).then(function (data) {
-      release();
-      if (ctrl.signal.aborted || (cache === expertTable && data.length !== GV.meta.n)) throw new Error("Incomplete search");
+    var pending = request(run, url, cache === chunks).then(function (data) {
+      if (run.signal.aborted) throw new Error("Superseded search");
+      if (cache === expertTable) data = decodeExperts(data);
       cache.set(url, data);
       if (cache.size > limit) cache.delete(cache.keys().next().value);
       return data;
-    }, function (err) { release(); throw err; });
-    run.pending.set(url, request);
-    return request;
+    });
+    run.pending.set(url, pending);
+    return pending;
+  }
+  // Only optional, failure-tolerant requests use this deadline. They can
+  // still finish and populate the cache after the current search moves on.
+  function within(promise, ms) {
+    return new Promise(function (resolve) {
+      var timer = setTimeout(function () { resolve(null); }, ms);
+      promise.then(function (value) { clearTimeout(timer); resolve(value); });
+    });
+  }
+  var chips, loading, presets = new Set();
+  function prefetch() {
+    if (!loading) loading = request(newRun(), base + "/chips.json", true).then(function (data) {
+      chips = data;
+    }, function () { loading = null; });
+    return loading;
+  }
+  function warmPresets() {
+    if (typeof requestIdleCallback === "function") requestIdleCallback(prefetch, { timeout: 1200 });
+    else setTimeout(prefetch, 1200);
+    if (typeof IntersectionObserver === "function") {
+      var observer = new IntersectionObserver(function (entries) {
+        if (entries[0].isIntersecting) { observer.disconnect(); prefetch(); }
+      }, { rootMargin: "300px" });
+      observer.observe($("#search"));
+    }
+    $(".chips").addEventListener("pointerenter", prefetch);
+    input.addEventListener("focus", prefetch);
   }
   function settled(requests) {
     if (Promise.allSettled) return Promise.allSettled(requests);
@@ -265,55 +344,75 @@
   }
   function search(query) {
     if (active) active.abort();
-    active = new AbortController();
-    var run = { signal: active.signal, pending: new Map() };
+    var run = active = newRun();
     var terms = engine.terms(query);
     results.textContent = "";
     if (!terms.length) { status.textContent = "Type a word or two, like “raise prices”."; return; }
-    if (Object.prototype.hasOwnProperty.call(GV.chips, query)) return render(GV.chips[query], terms);
+    if (presets.has(query)) {
+      if (chips && chips[query]) return render(chips[query], terms);
+      status.textContent = "Searching…";
+      return within(prefetch(), 120).then(function () {
+        if (run.signal.aborted) return;
+        if (chips && chips[query]) return render(chips[query], terms);
+        return liveSearch(run, query, terms);
+      });
+    }
     status.textContent = "Searching…";
+    return liveSearch(run, query, terms);
+  }
+  function liveSearch(run, query, terms) {
     var files = terms.map(function (t) {
       var key = engine.key(t);
-      return engine.words.has(key) ? get(run, "/search/w/" + key + ".bin", shards, 64) : null;
+      return engine.words.has(key) ? get(run, base + "/w/_" + key + ".bin", shards, 64) : null;
     });
     // The expert table improves chunk selection but isn't needed to rank.
-    files.push(get(run, "/search/ex.bin", expertTable, 1).catch(function () { return null; }));
+    var table = get(run, base + "/ex.bin", expertTable, 1).catch(function () { return null; });
     return Promise.all(files).then(function (data) {
       if (run.signal.aborted) return;
       var ranked;
       try { ranked = engine.rank(terms, data); }
       catch (err) {
         // A truncated binary body can arrive with a successful HTTP status.
-        terms.forEach(function (t) { shards.delete("/search/w/" + engine.key(t) + ".bin"); });
+        terms.forEach(function (t) { shards.delete(base + "/w/_" + engine.key(t) + ".bin"); });
         throw err;
       }
       if (!ranked.total) return render(ranked, terms);
-      var parts = new Map(), experts = data[terms.length];
-      function load(keys, retry) {
-        return settled(keys.map(function (c) { return get(run, "/search/c/" + c + ".json", chunks, 128); })).then(function (responses) {
-          if (run.signal.aborted) return;
-          responses.forEach(function (r, i) { if (r.status === "fulfilled") parts.set(keys[i], r.value); });
-          if (!parts.size) throw new Error("No notes loaded");
-          var result = engine.select(query, ranked, parts);
-          // One bounded backfill pass if a missing chunk cost us a visible row.
-          if (!retry && parts.size < keys.length && result.items.length < 8) {
-            var available = ranked.ids.filter(function (id) {
-              var c = Math.floor(id / GV.chunk);
-              return parts.has(c) || keys.indexOf(c) < 0;
-            });
-            var more = engine.chunks(available, experts).filter(function (c) { return !parts.has(c); });
-            if (more.length) return load(more, true);
-          }
-          render(result, terms);
-        });
-      }
-      return load(engine.chunks(ranked.ids, experts), false);
+      return within(table, 300).then(function (experts) {
+        if (!run.signal.aborted) return loadChunks(run, query, terms, ranked, experts);
+      });
     }).catch(function () {
       if (run.signal.aborted) return;
-      active.abort();
+      run.abort();
       status.textContent = "Search didn't load. Check your connection and try again.";
     });
   }
+  function loadChunks(run, query, terms, ranked, experts) {
+    var parts = new Map();
+    function load(keys, retry) {
+      return settled(keys.map(function (c) { return get(run, base + "/c/" + c + ".json", chunks, 128); })).then(function (responses) {
+        if (run.signal.aborted) return;
+        responses.forEach(function (r, i) { if (r.status === "fulfilled") parts.set(keys[i], r.value); });
+        if (!parts.size) throw new Error("No notes loaded");
+        var result = engine.select(query, ranked, parts);
+        // One bounded backfill pass if a missing chunk cost us a visible row.
+        if (!retry && parts.size < keys.length && result.items.length < 8) {
+          var available = ranked.ids.filter(function (id) {
+            var c = Math.floor(id / GV.chunk);
+            return parts.has(c) || keys.indexOf(c) < 0;
+          });
+          var more = engine.chunks(available, experts).filter(function (c) { return !parts.has(c); });
+          if (more.length) return load(more, true);
+        }
+        render(result, terms);
+      });
+    }
+    return load(engine.chunks(ranked.ids, experts), false);
+  }
   form.addEventListener("submit", function (e) { e.preventDefault(); search(input.value || input.placeholder); if (!input.value) input.value = input.placeholder; });
-  all(".chips [data-q]").forEach(function (c) { c.addEventListener("click", function () { input.value = c.getAttribute("data-q"); search(input.value); }); });
+  all(".chips [data-q]").forEach(function (c) {
+    presets.add(c.getAttribute("data-q"));
+    c.addEventListener("focus", prefetch);
+    c.addEventListener("click", function () { input.value = c.getAttribute("data-q"); search(input.value); });
+  });
+  warmPresets();
 })();

@@ -19,8 +19,8 @@ const build = (args = [], clean = "0") => execFileSync(process.execPath, ["site/
   cwd: tmp, encoding: "utf8", env: { ...process.env, TMPDIR: tmp, TEMP: tmp, TMP: tmp, GURUS_CLEAN: clean },
 });
 const source = fs.readFileSync(path.join(here, "src/site.js"), "utf8");
-const section = source.slice(source.indexOf("  var STOP"), source.indexOf("  form.addEventListener"));
-let gv, html, ex, keys;
+const section = source.slice(source.indexOf("  var STOP"), source.lastIndexOf("})();"));
+let gv, html, ex, keys, chips, base, meta;
 before(() => {
   for (const dir of ["vault", "skills", "README.md", "examples"]) fs.symlinkSync(path.resolve(here, "..", dir), path.join(tmp, dir));
   fs.mkdirSync(site);
@@ -28,8 +28,11 @@ before(() => {
   build(["--clean"]);
   html = read("index.html").toString();
   gv = Function("return " + html.match(/window.GV = (.*);<\/script>/)[1])();
-  ex = read("search/ex.bin");
-  keys = gv.meta.words.split(" ");
+  base = gv.meta.base;
+  meta = json("search/meta.json");
+  chips = json(base + "/chips.json");
+  keys = meta.words.split(" ");
+  ex = client().decodeExperts(read(base + "/ex.bin"));
 });
 after(() => fs.rmSync(tmp, { recursive: true, force: true }));
 
@@ -48,27 +51,33 @@ function digest() {
 
 test("clean, incremental and forced builds agree and remove stale assets", () => {
   const expected = digest();
-  const unchanged = ["search/meta.json", "search/c/0.json", "film/gurus-vault.mp4"].map((f) => path.join(dist, f));
+  const unchanged = ["search/meta.json", base + "/c/0.json", "film/gurus-vault.mp4"].map((f) => path.join(dist, f));
   const stamps = () => unchanged.map((f) => fs.statSync(f).ctimeMs);
   const before = stamps();
   assert.match(build(), /reused search index/);
   assert.deepEqual(stamps(), before);
   assert.equal(digest(), expected);
-  for (const file of ["search/c/obsolete.json", "search/w/old.bin", "film/old.mp4"]) fs.writeFileSync(path.join(dist, file), "obsolete");
+  for (const file of [base + "/c/obsolete.json", base + "/w/old.bin", "film/old.mp4"]) fs.writeFileSync(path.join(dist, file), "obsolete");
   fs.writeFileSync(path.join(dist, "search/meta.json"), "{}");
   assert.doesNotMatch(build(), /reused/);
   assert.equal(digest(), expected);
   assert.doesNotMatch(build([], "1"), /reused/);
   assert.equal(digest(), expected);
-  assert.deepEqual(gv.meta, json("search/meta.json"));
+  const { words, split, ...inline } = json("search/meta.json");
+  assert.deepEqual(gv.meta, inline);
+  assert.equal(gv.chips, undefined);
+  assert.match(base, /^\/search\/[a-f0-9]{12}$/);
+  assert.deepEqual(fs.readdirSync(path.join(dist, "search")).sort(), [path.basename(base), "meta.json"].sort());
+  assert.ok(gv.meta.routes.length < (words.length + split.length) / 2);
+  assert.ok(read(base + "/ex.bin").length < gv.meta.n / 5);
   assert.equal(gv.chunk, 12);
   assert.equal(ex.length, gv.meta.n);
   assert.doesNotMatch(html, /\{\{\w+\}\}/);
   for (const [, body] of html.matchAll(/<script[^>]*type="application\/(?:ld\+)?json"[^>]*>(.*?)<\/script>/gs)) JSON.parse(body);
-  assert.deepEqual(Object.keys(gv.chips), [...html.matchAll(/data-q="([^"]+)"/g)].map((m) => m[1]));
+  assert.deepEqual(Object.keys(chips), [...html.matchAll(/data-q="([^"]+)"/g)].map((m) => m[1]));
   let count = 0;
   for (let i = 0; i < Math.ceil(ex.length / gv.chunk); i++) {
-    const { d, v } = json("search/c/" + i + ".json");
+    const { d, v } = json(base + "/c/" + i + ".json");
     assert.equal(d.length, Math.min(gv.chunk, ex.length - count));
     for (const [id] of d) {
       assert.equal(v[id][0], ex[count++]);
@@ -115,26 +124,40 @@ function decode(bytes) {
 
 function element(tag) {
   return {
-    tag, children: [], getAttribute(name) { return this[name]; },
+    tag, children: [], events: {}, addEventListener(k, fn) { this.events[k] = fn; }, getAttribute(name) { return this[name]; },
     set textContent(value) { this.children = []; this.value = value; },
     get textContent() { return (this.value || "") + this.children.map((child) => child.textContent).join(""); },
     appendChild(node) { if (node.tag === "fragment") this.children.push(...node.children); else this.children.push(node); },
   };
 }
-function client(fetcher, { presets = false, code = section } = {}) {
+function client(fetcher, { presets = false, code = section, requestTimeout, legacy = false } = {}) {
   const results = element("ol"), messages = [];
   const status = { set textContent(value) { messages.push(value); } };
   const document = { createElement: element, createDocumentFragment: () => element("fragment"), createTextNode: (textContent) => ({ textContent }) };
-  const run = Function("GV", "$", "document", "fetch", '"use strict";\n' + code + "\nreturn { engine, search, shards, chunks };");
-  return { results, messages, ...run(presets ? gv : { ...gv, chips: {} }, (s) => ({ "#results": results, "#status": status })[s], document, fetcher) };
+  const nodes = { "#results": results, "#status": status, "#ask": element("form"), "#q": element("input"), ".chips": element("div"), "#search": element("section") };
+  const buttons = presets ? Object.keys(chips).map((q) => ({ ...element("button"), "data-q": q })) : [];
+  const hooks = {};
+  function Observer(fn, opts) {
+    hooks.margin = opts.rootMargin;
+    hooks.visible = () => fn([{ isIntersecting: true }]);
+    this.observe = (node) => assert.equal(node, nodes["#search"]);
+    this.disconnect = () => { hooks.disconnected = true; };
+  }
+  const run = Function("GV", "$", "all", "document", "fetch", "AbortController", "requestIdleCallback", "IntersectionObserver",
+    '"use strict";\n' + code + "\nreturn { engine, search, shards, chunks, prefetch, decodeExperts, expertTable, timeout };");
+  const api = run({ ...gv, requestTimeout }, (s) => nodes[s], () => buttons, document, fetcher,
+    legacy ? undefined : AbortController, (fn) => { hooks.idle = fn; }, Observer);
+  return { results, messages, hooks, nodes, buttons, ...api };
 }
-const shard = (key) => read("search/w/" + key + ".bin");
+const shard = (key) => read(base + "/w/_" + key + ".bin");
 test("all binary shards round trip, split prefixes and exact two-letter terms route correctly", () => {
   const { engine } = client();
-  const split = new Set(gv.meta.split.split(" "));
+  const split = new Set(meta.split.split(" "));
+  assert.deepEqual(engine.split, split);
+  assert.deepEqual(engine.words, new Set(keys));
   assert.deepEqual(keys, [...new Set(keys)].sort());
   assert.deepEqual([...split], [...split].sort());
-  assert.deepEqual(fs.readdirSync(path.join(dist, "search/w")).sort(), keys.map((k) => k + ".bin").sort());
+  assert.deepEqual(fs.readdirSync(path.join(dist, base + "/w")).sort(), keys.map((k) => "_" + k + ".bin").sort());
   for (const key of keys) {
     const data = shard(key), words = decode(data);
     let postings = 0;
@@ -175,14 +198,15 @@ function reference(terms, files) {
 }
 test("typed scoring, generation wrap, phrase boost, expert limits and presets", () => {
   const { engine } = client(undefined, { code: section.replace("qGen = 0, tGen = 0", "qGen = 4294967294, tGen = 4294967294") });
-  for (const query of [...Object.keys(gv.chips), "price", "content", "email", "pricing product profit", "cold email subject line reply rate", "refactoring", "co", "zo", "zoom", "100", "qqqqqq", "raise prices"]) {
+  for (const query of [...Object.keys(chips), "price", "content", "email", "pricing product profit", "cold email subject line reply rate", "refactoring", "co", "zo", "zoom", "100", "qqqqqq", "raise prices"]) {
     const terms = engine.terms(query), files = terms.map((t) => engine.words.has(engine.key(t)) ? shard(engine.key(t)) : null);
     const ranked = engine.rank(terms, files);
     assert.deepEqual(ranked, reference(terms, files), query);
     const selected = engine.chunks(ranked.ids, ex);
-    assert.ok(selected.length <= 8);
-    const data = engine.select(query, ranked, new Map(selected.map((c) => [c, json("search/c/" + c + ".json")])));
-    if (gv.chips[query]) assert.deepEqual(data, gv.chips[query]);
+    assert.ok(selected.length <= 10);
+    if (query === "price") assert.equal(selected.length, 10);
+    const data = engine.select(query, ranked, new Map(selected.map((c) => [c, json(base + "/c/" + c + ".json")])));
+    if (chips[query]) assert.deepEqual(data, chips[query]);
     const experts = data.items.map(([, v]) => v[0]);
     for (const e of experts) assert.ok(experts.filter((i) => i === e).length <= 3);
     if (["first sales hire", "email"].includes(query)) assert.equal(experts.length, 8);
@@ -205,11 +229,12 @@ async function network(t, { latency = 0, fault = () => null, files = {} } = {}) 
     if (mode === "hang") return;
     if (mode === "reset") return req.socket.destroy();
     if (mode === "500") return res.writeHead(500).end();
-    const body = gzipSync(files[req.url] || read(req.url));
+    const binary = req.url.endsWith(".bin");
+    const body = binary ? read(req.url) : gzipSync(files[req.url] || read(req.url));
     if (latency) await delay(latency + body.length / 50); // 400 kbit/s per connection
     if (res.destroyed) return;
     bytes += body.length;
-    res.writeHead(200, { "content-encoding": "gzip" }).end(body);
+    res.writeHead(200, binary ? { "content-type": "application/octet-stream" } : { "content-encoding": "gzip" }).end(body);
   });
   await new Promise((resolve) => server.listen(0, "127.0.0.1", resolve));
   t.after(() => { server.close(); server.closeAllConnections(); });
@@ -232,7 +257,7 @@ async function legacyThumbnail(t) {
   for (const c of chunks) {
     const v = {}, d = [];
     for (let i = c * 40; i < Math.min((c + 1) * 40, gv.meta.n); i++) {
-      const part = json("search/c/" + Math.floor(i / gv.chunk) + ".json");
+      const part = json(base + "/c/" + Math.floor(i / gv.chunk) + ".json");
       const row = part.d[i % gv.chunk];
       d.push(row);
       v[row[0]] = part.v[row[0]];
@@ -252,23 +277,27 @@ test("Slow 3G live results equal instant, zero-request preset clicks", async (t)
   const legacy = await legacyThumbnail(t);
   const net = await network(t, { latency: 450 });
   const inline = client(net.fetch, { presets: true }), live = client(net.fetch);
+  assert.equal(net.requests.length, 0);
+  await inline.hooks.idle();
+  const prefetchBytes = net.bytes;
+  assert.deepEqual(net.requests, [base + "/chips.json"]);
   const start = performance.now();
-  for (const q of Object.keys(gv.chips)) {
+  for (const q of Object.keys(chips)) {
     assert.equal(inline.search(q), undefined);
     assert.equal(inline.results.children.length, 8);
   }
   const elapsed = performance.now() - start;
-  assert.equal(net.requests.length, 0);
-  assert.equal(net.bytes, 0);
+  assert.equal(net.requests.length, 1);
+  assert.equal(net.bytes, prefetchBytes);
   const before = performance.now();
   await live.search("thumbnail");
   assert.ok(performance.now() - before >= 900);
-  assert.ok(net.bytes > 0 && net.bytes < legacy.bytes);
+  assert.ok(net.bytes > prefetchBytes && net.bytes - prefetchBytes < legacy.bytes);
   assert.ok(legacy.ms >= 1350);
   assert.ok(!net.requests.includes("/search/meta.json"));
   assert.equal(live.results.textContent, inline.results.textContent);
   assert.deepEqual(live.messages.slice(-1), inline.messages.slice(-1));
-  t.diagnostic(`Legacy thumbnail ${Math.round(legacy.ms)} ms, ${legacy.bytes} gzip bytes. 5 inline clicks ${elapsed.toFixed(2)} ms, 0 bytes. Live thumbnail ${Math.round(performance.now() - before)} ms, ${net.bytes} gzip bytes`);
+  t.diagnostic(`Legacy thumbnail ${Math.round(legacy.ms)} ms, ${legacy.bytes} gzip bytes. Prefetch ${prefetchBytes} gzip bytes. 5 warm clicks ${elapsed.toFixed(2)} ms, 0 bytes. Live thumbnail ${Math.round(performance.now() - before)} ms, ${net.bytes - prefetchBytes} wire bytes`);
 });
 
 for (const mode of ["500", "reset", "hang"]) {
@@ -277,13 +306,13 @@ for (const mode of ["500", "reset", "hang"]) {
     const net = await network(t, { fault(url) {
       if (!broken && url.includes("/c/")) { broken = url; return mode; }
     } });
-    const c = client(net.fetch);
+    const c = client(net.fetch, { requestTimeout: 250 });
     const start = performance.now();
     await c.search("price");
     assert.equal(c.results.children.length, 8);
-    assert.equal(net.requests.filter((url) => url.includes("/c/")).length, 8);
+    assert.equal(net.requests.filter((url) => url.includes("/c/")).length, 10);
     assert.ok(!c.chunks.has(broken));
-    if (mode === "hang") assert.ok(performance.now() - start >= 5900);
+    if (mode === "hang") assert.ok(performance.now() - start >= 240);
     const count = net.requests.length;
     await c.search("price");
     assert.deepEqual(net.requests.slice(count), [broken]);
@@ -296,8 +325,8 @@ for (const mode of ["500", "reset", "hang"]) {
 test("loss of a unique result triggers backfill and total failures can be retried", async (t) => {
   let fail = "/w/";
   const net = await network(t, { fault(url) {
-    if (fail === "once" && url.includes("/c/")) { fail = ""; return "500"; }
-    if (fail && url.includes(fail)) return "500";
+    if (typeof fail === "number" && fail > 0 && url.includes("/c/")) { fail--; return "500"; }
+    if (typeof fail === "string" && url.includes(fail)) return "500";
   } });
   const c = client(net.fetch, { code: section.replace("if (Promise.allSettled)", "if (false)") });
   for (fail of ["/w/", "/c/"]) {
@@ -305,10 +334,10 @@ test("loss of a unique result triggers backfill and total failures can be retrie
     assert.match(c.messages.at(-1), /didn't load/);
     assert.equal(c.results.children.length, 0);
   }
-  fail = "once";
+  fail = 4;
   await c.search("co");
   assert.equal(c.results.children.length, 8);
-  assert.ok(net.requests.filter((s) => s.includes("/c/")).length > 16);
+  assert.ok(net.requests.filter((s) => s.includes("/c/")).length > 20);
 });
 
 test("superseded requests abort, even when the next run needs the same URL", async (t) => {
@@ -327,10 +356,11 @@ test("superseded requests abort, even when the next run needs the same URL", asy
   await c.search("price");
   assert.equal(c.results.textContent, last);
   const inline = client(net.fetch, { presets: true });
+  await inline.prefetch();
   const pending = inline.search("content");
   await delay(25);
   const n = net.requests.length;
-  for (const q of Object.keys(gv.chips)) inline.search(q);
+  for (const q of Object.keys(chips)) inline.search(q);
   await pending;
   assert.equal(net.requests.length, n);
   assert.equal(inline.results.children.length, 8);
@@ -354,7 +384,7 @@ test("LRUs stay bounded, refresh on read and deduplicate same-shard terms", asyn
   assert.equal(c.shards.size, 64);
   assert.equal(c.chunks.size, 128);
   const oldest = c.shards.keys().next().value;
-  const key = oldest.split("/").pop().slice(0, -4);
+  const key = oldest.split("/").pop().slice(1, -4);
   await c.search(decode(shard(key)).keys().next().value);
   assert.equal([...c.shards.keys()].at(-1), oldest);
   await c.search("refactoring");
@@ -392,12 +422,141 @@ test("an in-place vault edit invalidates the cache even with identical file size
   }
   const file = path.join(root, "vault/videos/alex-hormozi/example.md");
   const tinyBuild = () => execFileSync(process.execPath, ["site/build.mjs"], {
-    cwd: root, encoding: "utf8", env: { ...process.env, TMPDIR: tmp, TEMP: tmp, TMP: tmp, GURUS_CLEAN: "0" },
+    cwd: root, timeout: 5000, stdio: "pipe", encoding: "utf8", env: { ...process.env, TMPDIR: tmp, TEMP: tmp, TMP: tmp, GURUS_CLEAN: "0" },
   });
   fs.writeFileSync(file, '---\ntitle: "Example"\ndate: 20260101\n---\n- [0:00](https://example.org) First #tag');
+  const output = path.join(root, "site/dist");
+  const version = () => JSON.parse(fs.readFileSync(path.join(output, "search/meta.json"))).base;
   tinyBuild();
+  const oldBase = version();
   assert.match(tinyBuild(), /reused/);
   fs.writeFileSync(file, fs.readFileSync(file, "utf8").replace("First", "After"));
   assert.doesNotMatch(tinyBuild(), /reused/);
-  assert.equal(JSON.parse(fs.readFileSync(path.join(root, "site/dist/search/c/0.json"))).d[0][2], "After");
+  assert.notEqual(version(), oldBase);
+  assert.ok(!fs.existsSync(path.join(output, oldBase)));
+  assert.equal(JSON.parse(fs.readFileSync(path.join(output, version(), "c/0.json"))).d[0][2], "After");
+
+  const key = createHash("sha256").update(JSON.stringify([fs.realpathSync(root), process.getuid?.() ?? ""])).digest("hex");
+  const cache = path.join(tmp, "gurus-site-" + key + ".json");
+  const real = cache + ".real";
+  if (process.platform !== "win32") {
+    assert.equal(fs.statSync(cache).mode & 0o777, 0o600);
+    fs.renameSync(cache, real);
+    const contents = fs.readFileSync(real);
+    fs.symlinkSync(real, cache);
+    assert.doesNotMatch(tinyBuild(), /reused/);
+    assert.deepEqual(fs.readFileSync(real), contents);
+    assert.ok(fs.lstatSync(cache).isFile());
+    fs.unlinkSync(cache);
+    execFileSync("mkfifo", [cache]);
+    assert.doesNotMatch(tinyBuild(), /reused/);
+    assert.ok(fs.lstatSync(cache).isFile());
+  }
+  for (const value of ["<bad-count>", -1, 1.25, null]) {
+    const data = JSON.parse(fs.readFileSync(cache));
+    data.index.counts.lessons = value;
+    fs.writeFileSync(cache, JSON.stringify(data));
+    assert.doesNotMatch(tinyBuild(), /reused/);
+  }
+  const data = JSON.parse(fs.readFileSync(cache));
+  data.index.perExpert[0][1] = "<bad-count>";
+  fs.writeFileSync(cache, JSON.stringify(data));
+  assert.doesNotMatch(tinyBuild(), /reused/);
+  assert.doesNotMatch(fs.readFileSync(path.join(output, "index.html"), "utf8"), /<bad-count>/);
+  fs.writeFileSync(path.join(root, "vault/experts.json"), "broken");
+  assert.throws(tinyBuild);
+  assert.equal(fs.existsSync(path.join(output, "index.html")), false);
+});
+
+test("hung expert table adds at most the 300 ms grace period before loading notes", async (t) => {
+  const net = await network(t, { fault: (url) => url.endsWith("/ex.bin") ? "hang" : null });
+  const c = client(net.fetch);
+  assert.equal(c.timeout, 15000);
+  const start = performance.now();
+  await c.search("price");
+  const elapsed = performance.now() - start;
+  t.diagnostic(`Hung ex.bin returned ${c.results.children.length} notes in ${elapsed.toFixed(1)} ms`);
+  assert.equal(c.results.children.length, 8);
+  assert.ok(elapsed >= 290 && elapsed < 500);
+  assert.ok(net.requests.every((url) => url.startsWith(base + "/")));
+  assert.ok(!c.expertTable.size);
+  c.search(""); // cancel background request
+});
+
+test("late expert data is reused and corrupt runs are rejected", async (t) => {
+  const net = await network(t);
+  let release;
+  const paused = new Promise((resolve) => { release = resolve; });
+  const c = client(async (url, options) => {
+    const response = await net.fetch(url, options);
+    if (url.endsWith("/ex.bin")) await paused;
+    return response;
+  });
+  for (const bad of [[0, 128], [0, 0], [255, 1], [1, 1], [0, 255, 255, 255, 255, 127]]) {
+    assert.throws(() => c.decodeExperts(Uint8Array.from(bad)));
+  }
+  await c.search("price");
+  assert.equal(c.results.children.length, 8);
+  assert.equal(c.expertTable.size, 0);
+  release();
+  for (let i = 0; !c.expertTable.size && i < 50; i++) await delay(10);
+  assert.deepEqual(c.expertTable.get(base + "/ex.bin"), ex);
+  await c.search("email");
+  assert.equal(net.requests.filter((url) => url.endsWith("/ex.bin")).length, 1);
+});
+
+test("preset prefetch coalesces idle, proximity, hover, focus and an early click", async (t) => {
+  const net = await network(t);
+  const c = client(net.fetch, { presets: true });
+  assert.equal(c.hooks.margin, "300px");
+  c.hooks.visible();
+  assert.ok(c.hooks.disconnected);
+  c.nodes[".chips"].events.pointerenter();
+  c.nodes["#q"].events.focus();
+  c.buttons[0].events.focus();
+  const click = c.search("raise prices");
+  await c.hooks.idle();
+  await click;
+  assert.deepEqual(net.requests, [base + "/chips.json"]);
+  assert.equal(c.results.children.length, 8);
+  c.buttons[1].events.click();
+  assert.equal(c.nodes["#q"].value, "subject line");
+  assert.equal(c.results.children.length, 8);
+  assert.equal(net.requests.length, 1);
+});
+
+test("stalled or failed prefetch falls back to live search and cannot overwrite a later query", async (t) => {
+  for (const mode of ["hang", "500"]) {
+    const net = await network(t, { fault: (url) => url.endsWith("chips.json") ? mode : null });
+    const c = client(net.fetch, { presets: true, requestTimeout: 350 });
+    const stale = c.search("thumbnail");
+    await c.search("first sales hire");
+    await stale;
+    assert.equal(c.results.children.length, 8);
+    assert.equal(c.messages.filter((s) => s !== "Searching…").length, 1);
+    assert.ok(!net.requests.some((url) => url.endsWith("_thu.bin")));
+    assert.ok(net.requests.some((url) => url.includes("/c/")));
+    assert.ok(!c.messages.at(-1).includes("didn't load"));
+  }
+});
+
+test("without AbortController, timed-out and superseded requests cannot overwrite results or cache", async (t) => {
+  const net = await network(t);
+  let slow = true;
+  const c = client(async (url, options) => {
+    assert.equal(options.signal, undefined);
+    if (slow && url.includes("/w/")) await delay(300);
+    return net.fetch(url, options);
+  }, { legacy: true, requestTimeout: 150 });
+  const first = c.search("content");
+  await c.search("price");
+  await first;
+  assert.match(c.messages.at(-1), /didn't load/);
+  slow = false;
+  await c.search("email");
+  const last = c.results.textContent;
+  assert.equal(c.results.children.length, 8);
+  await delay(300);
+  assert.equal(c.results.textContent, last);
+  assert.deepEqual([...c.shards.keys()], [base + "/w/_ema.bin"]);
 });

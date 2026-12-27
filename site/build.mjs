@@ -3,7 +3,7 @@
 // Counts, names, skills, the panel replay and the search index all come from
 // the repo above this folder, so the page stays true as the vault grows.
 import os from "node:os";
-import { createHash } from "node:crypto";
+import { createHash, randomUUID } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
@@ -11,6 +11,8 @@ import { fileURLToPath } from "node:url";
 const here = path.dirname(fileURLToPath(import.meta.url));
 const repo = path.join(here, "..");
 const dist = path.join(here, "dist");
+// Never leave a previous deployment's homepage pointing to a partial build.
+fs.rmSync(path.join(dist, "index.html"), { force: true });
 const read = (...p) => fs.readFileSync(path.join(...p), "utf8");
 
 const SITE = "https://gurus-vault.crisper.io";
@@ -47,7 +49,7 @@ const skills = [...read(repo, "README.md").matchAll(/^\| `([a-z-]+)` \| (.+?) \|
 if (!skills.length) throw new Error("no skills table found in README.md");
 
 const hash = (s) => createHash("sha256").update(s).digest("hex");
-const cacheFile = path.join(os.tmpdir(), `gurus-site-${hash(fs.realpathSync(repo))}.json`);
+const cacheFile = path.join(os.tmpdir(), `gurus-site-${hash(JSON.stringify([fs.realpathSync(repo), process.getuid?.() ?? ""]))}.json`);
 const cleanBuild = process.argv.includes("--clean") || process.env.GURUS_CLEAN === "1";
 const metaFile = path.join(out, "meta.json");
 const stamp = (file) => {
@@ -55,11 +57,27 @@ const stamp = (file) => {
   return [st.size, st.mtimeMs, st.ctimeMs];
 };
 const inputs = hash(JSON.stringify([shared, presets, ...["vault/experts.json", "vault/topics.json", "README.md", "site/build.mjs"].map((f) => stamp(path.join(repo, f)))]));
+function readCache() {
+  const { O_RDONLY, O_NOFOLLOW, O_NONBLOCK } = fs.constants;
+  const fd = fs.openSync(cacheFile, O_RDONLY | O_NOFOLLOW | (O_NONBLOCK || 0));
+  try {
+    const st = fs.fstatSync(fd);
+    if (!st.isFile() || (process.getuid && st.uid !== process.getuid())) return;
+    return JSON.parse(fs.readFileSync(fd, "utf8"));
+  } finally { fs.closeSync(fd); }
+}
+function validIndex({ counts, perExpert, search }) {
+  const valid = (n) => Number.isSafeInteger(n) && n >= 0;
+  return ["videos", "experts", "withVideos", "topics", "cases", "skills", "lessons"].every((k) => valid(counts[k]))
+    && perExpert.every(([slug, n]) => typeof slug === "string" && valid(n))
+    && [search.shards, search.chunks, search.bytes, search.biggest, search.meta.n].every(valid)
+    && /^\/search\/[0-9a-f]{12}$/.test(search.meta.base);
+}
 function cachedIndex() {
   if (cleanBuild) return;
   try {
-    const cache = JSON.parse(read(cacheFile));
-    if (cache.inputs !== inputs || cache.fingerprint !== hash(read(metaFile))) return;
+    const cache = readCache();
+    if (cache?.inputs !== inputs || cache.fingerprint !== hash(read(metaFile)) || !validIndex(cache.index)) return;
     // Directory stamps catch adds/removals. In-place edits only change the
     // file stamp. Check those too, without reading or tokenizing any notes.
     for (const [file, size, mtime, ctime] of cache.stamps) {
@@ -174,21 +192,53 @@ function group(map, key, value) {
   if (!map.has(key)) map.set(key, []);
   map.get(key).push(value);
 }
+function write(bytes, n) {
+  while (n >= 128) { bytes.push((n & 127) | 128); n >>>= 7; }
+  bytes.push(n);
+}
 function encode(entries) {
   const bytes = [];
-  function write(n) {
-    while (n >= 128) { bytes.push((n & 127) | 128); n >>>= 7; }
-    bytes.push(n);
-  }
-  write(entries.length);
+  write(bytes, entries.length);
   for (const [word, ids] of entries) {
-    write(word.length);
+    write(bytes, word.length);
     for (let i = 0; i < word.length; i++) bytes.push(word.charCodeAt(i));
-    write(ids.length);
+    write(bytes, ids.length);
     let last = 0;
-    for (const id of ids) { write(id - last); last = id; }
+    for (const id of ids) { write(bytes, id - last); last = id; }
   }
   return Buffer.from(bytes);
+}
+
+function encodeExperts(ex) {
+  const bytes = [];
+  for (let i = 0; i < ex.length;) {
+    const start = i, who = ex[i++];
+    while (i < ex.length && ex[i] === who) i++;
+    bytes.push(who);
+    write(bytes, i - start);
+  }
+  return Buffer.from(bytes);
+}
+
+// Two flags per alphanumeric pair (has its own shard, has sub-shards).
+// Only split pairs need 36 more flags, one per possible third character.
+function routes(keys, split) {
+  const words = new Set(keys), prefixes = new Set(split);
+  const bytes = Buffer.alloc(Math.ceil((36 * 36 * 2 + 36 * split.length) / 8));
+  let bit = 0;
+  function flag(on) {
+    if (on) bytes[bit >> 3] |= 1 << (bit & 7);
+    bit++;
+  }
+  for (let i = 0; i < 36 * 36; i++) {
+    const pair = i.toString(36).padStart(2, "0");
+    flag(words.has(pair));
+    flag(prefixes.has(pair));
+    if (prefixes.has(pair)) {
+      for (let j = 0; j < 36; j++) flag(words.has(pair + j.toString(36)));
+    }
+  }
+  return bytes.toString("base64");
 }
 
 function prune(dir, keep) {
@@ -197,9 +247,6 @@ function prune(dir, keep) {
   }
 }
 function buildSearch(docs, stamps) {
-  const w = path.join(out, "w"), c = path.join(out, "c");
-  fs.mkdirSync(w, { recursive: true });
-  fs.mkdirSync(c, { recursive: true });
   const buckets = new Map(), shards = new Map(), split = [];
   for (const entry of postings(docs)) {
     if (entry[1].length <= docs.length / 5) group(buckets, entry[0].slice(0, 2), entry);
@@ -216,56 +263,83 @@ function buildSearch(docs, stamps) {
       for (const [key, list] of sub) shards.set(key, encode(list));
     }
   }
-  let bytes = 0, biggest = 0;
-  const files = [];
-  function emit(file, body) {
-    fs.writeFileSync(file, body);
-    bytes += Buffer.byteLength(body);
-    files.push(file);
-  }
-  for (const [key, body] of shards) {
+  const keys = [...shards.keys()].sort();
+  split.sort();
+  const meta = {
+    n: docs.length, experts: experts.map((e) => e.name.replace(/\s*\(@[^)]*\)/, "")),
+    routes: routes(keys, split),
+  };
+  const assets = new Map();
+  let biggest = 0;
+  for (const key of keys) {
+    const body = shards.get(key);
     biggest = Math.max(biggest, body.length);
-    emit(path.join(w, key + ".bin"), body);
+    assets.set("w/_" + key + ".bin", body);
   }
-  const meta = { n: docs.length, experts: experts.map((e) => e.name.replace(/\s*\(@[^)]*\)/, "")), words: [...shards.keys()].sort().join(" "), split: split.sort().join(" ") };
   const ex = Uint8Array.from(docs, (d) => {
     if (d.video.e == null || d.video.e > 255) throw new Error("Invalid expert index for " + d.video.id);
     return d.video.e;
   });
-  emit(path.join(out, "ex.bin"), ex);
-  emit(metaFile, JSON.stringify(meta));
-  const chunks = Math.ceil(docs.length / CHUNK), names = new Set();
+  assets.set("ex.bin", encodeExperts(ex));
+  const chunks = Math.ceil(docs.length / CHUNK);
   for (let i = 0; i < chunks; i++) {
     const part = docs.slice(i * CHUNK, (i + 1) * CHUNK), v = {};
     for (const d of part) v[d.video.id] ??= [d.video.e, d.video.title, d.video.date, ...(/youtube\.com\/watch/.test(d.video.url) ? [] : [d.video.url])];
     const body = JSON.stringify({ v, d: part.map((d) => [d.video.id, d.t, d.x.length > 420 ? `${d.x.slice(0, 420)}…` : d.x, d.k]) });
-    names.add(i + ".json");
-    emit(path.join(c, i + ".json"), body);
+    assets.set("c/" + i + ".json", body);
   }
-  prune(c, names);
-  prune(w, new Set([...shards.keys()].map((key) => key + ".bin")));
-  prune(out, new Set(["c", "w", "ex.bin", "meta.json"]));
-  for (const file of [out, w, c, ...files]) record(stamps, file);
   const engine = createSearch(meta, CHUNK), chips = {};
   for (const query of presets) {
     const terms = engine.terms(query);
     const ranked = engine.rank(terms, terms.map((t) => shards.get(engine.key(t))));
-    const parts = new Map(engine.chunks(ranked.ids, ex).map((i) => [i, JSON.parse(read(c, i + ".json"))]));
+    const parts = new Map(engine.chunks(ranked.ids, ex).map((i) => [i, JSON.parse(assets.get("c/" + i + ".json"))]));
     chips[query] = engine.select(query, ranked, parts);
   }
-  return { meta, chips, shards: shards.size, chunks, bytes, biggest };
+  assets.set("chips.json", JSON.stringify(chips));
+
+  // Include the format and every payload in the URL so even cached responses
+  // from an older deployment cannot be interpreted with the new document IDs.
+  const digest = createHash("sha256").update(JSON.stringify({ format: 2, chunk: CHUNK, meta }));
+  let bytes = 0;
+  for (const [name, body] of assets) {
+    const size = Buffer.byteLength(body);
+    digest.update(JSON.stringify([name, size])).update(body);
+    bytes += size;
+  }
+  const version = digest.digest("hex").slice(0, 12), dir = path.join(out, version);
+  meta.base = "/search/" + version;
+  const w = path.join(dir, "w"), c = path.join(dir, "c");
+  fs.mkdirSync(w, { recursive: true });
+  fs.mkdirSync(c, { recursive: true });
+  for (const [name, body] of assets) {
+    const file = path.join(dir, name);
+    fs.writeFileSync(file, body);
+    record(stamps, file);
+  }
+  prune(c, new Set(Array.from({ length: chunks }, (_, i) => i + ".json")));
+  prune(w, new Set(keys.map((k) => "_" + k + ".bin")));
+  prune(dir, new Set(["c", "w", "ex.bin", "chips.json"]));
+  fs.writeFileSync(metaFile, JSON.stringify({ ...meta, words: keys.join(" "), split: split.join(" ") }));
+  prune(out, new Set([version, "meta.json"]));
+  for (const file of [out, dir, w, c, metaFile]) record(stamps, file);
+  return { meta, shards: shards.size, chunks, bytes, biggest };
 }
 
 function buildIndex() {
   const stamps = [], { docs, counts, perExpert } = parseVault(stamps);
   const index = { counts, perExpert, search: buildSearch(docs, stamps) };
-  const tmp = cacheFile + "." + process.pid;
+  const tmp = cacheFile + "." + randomUUID();
+  let created = false;
   try {
-    fs.writeFileSync(tmp, JSON.stringify({ inputs, fingerprint: hash(read(metaFile)), stamps, index }), { mode: 0o600 });
+    const fd = fs.openSync(tmp, "wx", 0o600);
+    created = true;
+    try {
+      fs.writeFileSync(fd, JSON.stringify({ inputs, fingerprint: hash(read(metaFile)), stamps, index }));
+    } finally { fs.closeSync(fd); }
     fs.renameSync(tmp, cacheFile);
   } catch (e) {
+    if (created) fs.rmSync(tmp, { force: true });
     console.warn("Skipping site cache:", e.message);
-    fs.rmSync(tmp, { force: true });
   }
   return index;
 }
@@ -340,11 +414,10 @@ const videoHtml = `<section class="wrap" id="film" aria-labelledby="video-h"><di
 
 const html = fill(template, {
   description: esc(description), css: read(here, "src", "site.css"), roomCss: block("room-css"), roomJs: block("room-js"),
-  js, searchMeta: safeJson(search.meta), chips: safeJson(search.chips), panels: safeJson(panels), ld: safeJson(ld), expertsHtml, skillsHtml, pickerHtml, faqHtml,
+  js, searchMeta: safeJson(search.meta), panels: safeJson(panels), ld: safeJson(ld), expertsHtml, skillsHtml, pickerHtml, faqHtml,
   transcript, videoHtml, chunk: String(CHUNK), setupJson: safeJson(SETUP),
 });
 
-fs.writeFileSync(path.join(dist, "index.html"), html);
 // The same facts as the page, in plain text for AI assistants.
 fs.writeFileSync(path.join(dist, "llms.txt"), [
   "# Gurus Vault", "", `> ${description}`, "",
@@ -359,6 +432,7 @@ fs.writeFileSync(path.join(dist, "llms.txt"), [
 ].join("\n"));
 fs.writeFileSync(path.join(dist, "robots.txt"), `User-agent: *\nAllow: /\nSitemap: ${SITE}/sitemap.xml\n`);
 fs.writeFileSync(path.join(dist, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>${SITE}/</loc></url></urlset>\n`);
+fs.writeFileSync(path.join(dist, "index.html"), html);
 if (cached) console.log("reused search index");
 console.log(`built site/dist: ${counts.videos} videos, ${counts.experts} experts, ${counts.topics} subjects, ${counts.cases} cases, ${counts.lessons} lessons`);
 console.log(`index.html ${(html.length / 1024).toFixed(0)} KB; search: ${search.chunks} note files, ${search.shards} word files, ${(search.bytes / 1e6).toFixed(1)} MB in all, biggest word file ${(search.biggest / 1024).toFixed(0)} KB`);
