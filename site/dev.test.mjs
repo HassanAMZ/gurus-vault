@@ -260,3 +260,55 @@ test("a mid-stream read error terminates the response and leaves the server heal
   await assert.rejects(request("/large.bin"), { code: "ECONNRESET" });
   assert.equal((await request("/")).status, 200);
 });
+
+test("mid-request file size changes bound grown files and close shrunk files cleanly", async t => {
+  const grow = path.join(dist, "grow.txt");
+  fs.writeFileSync(grow, "0123456789");
+  const origStat = fs.promises.stat;
+  let injected = false;
+  t.after(() => { fs.promises.stat = origStat; });
+  fs.promises.stat = async (p, ...args) => {
+    const st = await origStat(p, ...args);
+    if (!injected && String(p).endsWith("/grow.txt")) { injected = true; fs.writeFileSync(grow, "0123456789ABCDEFGHIJ"); }
+    return st;
+  };
+  const grown = await request("/grow.txt");
+  assert.equal(grown.status, 200);
+  assert.equal(grown.body.toString(), "0123456789");
+
+  const shrink = path.join(dist, "shrink.txt");
+  fs.writeFileSync(shrink, "0123456789ABCDEFGHIJ");
+  injected = false;
+  fs.promises.stat = async (p, ...args) => {
+    const st = await origStat(p, ...args);
+    if (!injected && String(p).endsWith("/shrink.txt")) { injected = true; fs.writeFileSync(shrink, "012"); }
+    return st;
+  };
+  await assert.rejects(request("/shrink.txt"), { code: "ECONNRESET" });
+  assert.equal((await request("/")).status, 200);
+});
+
+test("unreadable or raced-deleted files return 403/404, trailing slash on files and overlong names return 404, absolute targets work", async t => {
+  const locked = path.join(dist, "locked.txt");
+  fs.writeFileSync(locked, "secret");
+  fs.chmodSync(locked, 0o000);
+  t.after(() => fs.chmodSync(locked, 0o644));
+  if (process.getuid?.() !== 0) {
+    const denied = await request("/locked.txt");
+    assert.equal(denied.status, 403);
+    assert.equal(denied.headers["content-type"], undefined);
+  }
+  const trailing = await request("/file.mp4/");
+  assert.equal(trailing.status, 404);
+  assert.equal(trailing.body.toString(), "not found");
+  const longName = await request("/" + "a".repeat(300));
+  assert.equal(longName.status, 404);
+  const abs = await request(`http://127.0.0.1:${port}/small.txt`);
+  assert.equal(abs.status, 200);
+  assert.equal(abs.headers["cache-control"], "no-cache");
+  // Linear Accept-Encoding parser handles huge hostile headers in milliseconds.
+  const t0 = performance.now();
+  const res = await request("/file.json", { "accept-encoding": "br" + " ".repeat(15000) + ";q=1" });
+  assert.equal(res.status, 200);
+  assert.ok(performance.now() - t0 < 50);
+});

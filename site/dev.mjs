@@ -1,5 +1,6 @@
 #!/usr/bin/env node
 // Builds the page, then serves site/dist on http://localhost:4173 (PORT to change).
+import { once } from "node:events";
 import fs from "node:fs";
 import http from "node:http";
 import path from "node:path";
@@ -40,17 +41,29 @@ function singleRange(header, size) {
 
 function encodingFor(header = "") {
   let best, quality = 0;
-  for (const part of header.split(",")) {
-    const match = /^\s*(br|gzip)\s*(?:;\s*q\s*=\s*([\d.]+))?\s*$/i.exec(part);
-    if (!match) continue;
-    const coding = match[1].toLowerCase();
-    const q = Number(match[2] ?? 1);
+  for (const raw of header.split(",")) {
+    const part = raw.trim();
+    if (!part) continue;
+    const semi = part.indexOf(";");
+    const coding = (semi < 0 ? part : part.slice(0, semi)).trim().toLowerCase();
+    if (coding !== "br" && coding !== "gzip") continue;
+    let q = 1;
+    if (semi >= 0) {
+      const m = /^q\s*=\s*([\d.]+)$/i.exec(part.slice(semi + 1).trim());
+      if (!m) continue;
+      q = Number(m[1]);
+    }
     if (q > 0 && q <= 1 && (q > quality || (q === quality && coding === "br"))) {
       best = coding;
       quality = q;
     }
   }
   return best;
+}
+
+function notFound(req, res) {
+  if (req.method === "HEAD") return res.writeHead(404).end();
+  return res.writeHead(404, { "Content-Type": "text/plain; charset=utf-8" }).end("not found");
 }
 
 function inside(root, file) {
@@ -75,7 +88,10 @@ export function createHandler(distDir) {
     // Check the original path before URL parsing can discard dot segments.
     let rel;
     try {
-      rel = decodeURIComponent(req.url.split("?", 1)[0]);
+      const raw = /^https?:\/\/[^/?]+/i.test(req.url)
+        ? req.url.replace(/^https?:\/\/[^/?]+/i, "") || "/"
+        : req.url;
+      rel = decodeURIComponent(raw.split("?", 1)[0]);
     } catch {
       return res.writeHead(400).end();
     }
@@ -85,14 +101,16 @@ export function createHandler(distDir) {
       root ??= await fs.promises.realpath(distDir);
       let asset = await lookup(root, path.resolve(root, "." + rel));
       if (asset?.stat.isDirectory()) asset = await lookup(root, path.join(asset.file, "index.html"));
+      else if (asset && rel.length > 1 && rel.endsWith("/")) return notFound(req, res);
       if (!asset) return res.writeHead(403).end();
-      if (!asset.stat.isFile()) return res.writeHead(404).end();
+      if (!asset.stat.isFile()) return notFound(req, res);
       if (res.destroyed) return;
 
       const { file, stat: { size, mtimeMs } } = asset;
       const type = TYPES[path.extname(file).toLowerCase()] ?? TYPES[".bin"];
       const etag = `W/"${size.toString(16)}-${Math.floor(mtimeMs).toString(16)}"`;
       res.setHeader("ETag", etag);
+      res.setHeader("Cache-Control", "no-cache");
       res.setHeader("Accept-Ranges", "bytes");
       const compressible = size >= 512 && type.endsWith("; charset=utf-8");
       if (compressible) res.setHeader("Vary", "Accept-Encoding");
@@ -109,6 +127,17 @@ export function createHandler(distDir) {
         return res.writeHead(416, { "Content-Range": `bytes */${size}`, "Content-Length": 0 }).end();
       }
 
+      let source;
+      if (req.method === "GET" && size) {
+        const expected = range ? range.end - range.start + 1 : size;
+        source = fs.createReadStream(file, range ?? { start: 0, end: size - 1 });
+        source.once("end", () => {
+          if (source.bytesRead !== expected) res.destroy();
+        });
+        await once(source, "open");
+        if (res.destroyed) return source.destroy();
+      }
+
       res.setHeader("Content-Type", type);
       const encoding = !range && compressible && encodingFor(req.headers["accept-encoding"]);
       if (range) {
@@ -120,10 +149,9 @@ export function createHandler(distDir) {
       } else {
         res.setHeader("Content-Length", size);
       }
-      if (req.method === "HEAD") return res.end();
+      if (!source) return res.end();
 
       // pipeline destroys the file and compressor on disconnect or stream error.
-      const source = fs.createReadStream(file, range);
       if (encoding) {
         const compress = encoding === "br"
           ? createBrotliCompress({ params: { [constants.BROTLI_PARAM_QUALITY]: 4 } })
@@ -135,14 +163,22 @@ export function createHandler(distDir) {
     } catch (err) {
       if (res.destroyed) return;
       if (res.headersSent) return res.destroy();
-      if (err.code === "ENOENT" || err.code === "ENOTDIR") return res.writeHead(404).end();
+      for (const name of res.getHeaderNames()) res.removeHeader(name);
+      if (err.code === "ENOENT" || err.code === "ENOTDIR" || err.code === "ENAMETOOLONG") return notFound(req, res);
       if (["EACCES", "EPERM", "ELOOP"].includes(err.code)) return res.writeHead(403).end();
+      console.error(err);
       res.writeHead(500).end();
     }
   };
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) {
+function isMain() {
+  if (!process.argv[1]) return false;
+  try { return fs.realpathSync(process.argv[1]) === fileURLToPath(import.meta.url); }
+  catch { return false; }
+}
+
+if (isMain()) {
   await import("./build.mjs");
   const dist = fileURLToPath(new URL("./dist/", import.meta.url));
   const port = Number(process.env.PORT || 4173);
