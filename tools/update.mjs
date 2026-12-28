@@ -723,11 +723,12 @@ ${lines.map((l) => "[" + l.t + "] " + l.text).join("\n")}`;
 const words = (s) => s.toLowerCase().match(/[\p{L}\p{N}]+/gu) || [];
 // The domain starts at a word boundary. Phone separators exclude digits,
 // so only the preceding nine digits can lead to a retry within a run.
+export const plainPattern = /[<>\[\]\\`@\p{C}]|:\/\/|\bwww\.|\b\w+\.[a-z]{2,}\b|(?:\d[ .()-]*){10}/iu;
 const plain = (s) =>
   typeof s === "string" &&
   s.trim() &&
   s.length < 800 &&
-  !/[<>\[\]\\`@\p{C}]|:\/\/|\bwww\.|\b\w+\.[a-z]{2,}\b|(?:\d[ .()-]*){10}/iu.test(s);
+  !plainPattern.test(s);
 const tags = (x) =>
   (Array.isArray(x.tags) ? x.tags : []).filter((t) => typeof t === "string" && slug.test(t) && t.length <= 40).slice(0, 4);
 
