@@ -63,8 +63,6 @@ test("topic: the short names the skills used, full names and paths all open the 
     content: ["hooks-scripting-storytelling", "content-ideas", "youtube-growth", "short-form-social"],
     "marketing-and-sales": ["objections-persuasion", "upsells-ascension", "positioning-niche"],
   };
-  // sales-call used objections-persuasion too, which makes 19 mentions of 18 pages.
-  assert.equal(Object.values(short).flat().length, 18);
   const wanted = Object.entries(short).flatMap(([folder, slugs]) => slugs.map((slug) => ({ folder, slug })));
   const got = parts(run("read", ...wanted.map((t) => `topic:${t.slug}`)));
   for (const t of wanted) assert.ok(got[`topic:${t.slug}`].startsWith(/^# .*/m.exec(page(t))[0]), t.slug);

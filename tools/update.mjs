@@ -807,7 +807,7 @@ export function validate(n, lines, duration, events = lines) {
   let count = 0;
   const word = /[\p{L}\p{N}]+/gu;
   for (const line of lines) {
-    const text = String(line.text ?? "").toLowerCase();
+    const text = line.text.toLowerCase();
     while (count < total * 2 && word.test(text)) count++;
     if (count >= total * 2) break;
   }
@@ -842,7 +842,7 @@ export function confirmsSpeaker(names, evidence, lines) {
   if (!names.some((name) => fragment.includes(" " + words(name).join(" ") + " "))) return false;
   let tail = " ";
   for (const line of lines) {
-    const text = normalized(String(line.text ?? ""));
+    const text = normalized(line.text);
     if (!text) continue;
     const block = tail + text + " ";
     if (block.includes(fragment)) return true;
