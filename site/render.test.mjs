@@ -122,7 +122,9 @@ function page() {
   for (const name of fs.readdirSync(repo)) if (name !== "site" && name !== ".git") fs.symlinkSync(path.join(repo, name), path.join(temp, name));
   const site = path.join(temp, "site");
   fs.cpSync(here, site, { recursive: true, mode: fs.constants.COPYFILE_FICLONE, filter: (f) => f !== path.join(here, "dist") });
-  execFileSync(process.execPath, [path.join(site, "build.mjs")], { stdio: "pipe" });
+  execFileSync(process.execPath, [path.join(site, "build.mjs")], {
+    stdio: "pipe", env: { ...process.env, GURUS_BUILD_WORKERS: "1" },
+  });
   return (built = fs.readFileSync(path.join(site, "dist", "index.html"), "utf8"));
 }
 const film = () => /<section class="wrap" id="film"[\s\S]*?<\/section>/.exec(page())[0];

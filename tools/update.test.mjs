@@ -95,7 +95,7 @@ function fixture(t) {
   return { cwd, read, write, env, run };
 }
 
-test("updater integration", { concurrency: true }, async (t) => {
+test("updater integration", { concurrency: 4 }, async (t) => {
   await Promise.all([
     t.test("offline update skips a failure, remembers empty videos and never duplicates", offlineUpdate),
     t.test("routine Atom feeds cover both tabs and fall back per tab if the date window is incomplete", rssDiscovery),

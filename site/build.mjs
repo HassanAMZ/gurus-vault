@@ -265,7 +265,11 @@ function split(items, i, count, unit = 1) {
 }
 
 async function buildSearch(videoFiles, caseFiles) {
-  const workers = Math.min(4, Math.max(1, (os.availableParallelism?.() ?? os.cpus().length) - 1));
+  const defaultWorkers = Math.min(4, Math.max(1, (os.availableParallelism?.() ?? os.cpus().length) - 1));
+  const requestedWorkers = Number(process.env.GURUS_BUILD_WORKERS);
+  const workers = Number.isInteger(requestedWorkers) && requestedWorkers > 0
+    ? Math.min(requestedWorkers, defaultWorkers)
+    : defaultWorkers;
   const pool = [];
   function run(fn, data) {
     if (!pool.length) return [fn(data(0, 1))];
