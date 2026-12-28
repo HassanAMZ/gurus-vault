@@ -18,7 +18,7 @@ const repo = path.resolve(here, "..");
 const dist = fs.mkdtempSync(path.join(os.tmpdir(), "gurus-media-"));
 test.after(() => fs.rmSync(dist, { recursive: true, force: true }));
 const built = spawnSync(process.execPath, [path.join(here, "build.mjs")], {
-  cwd: repo, encoding: "utf8", env: { ...process.env, GURUS_SITE_DIST: dist },
+  cwd: repo, encoding: "utf8", env: { ...process.env, GURUS_SITE_DIST: dist, GURUS_BUILD_WORKERS: "1" },
 });
 const page = built.status === 0 ? fs.readFileSync(path.join(dist, "index.html"), "utf8") : "";
 const video = /<video[\s\S]*?<\/video>/.exec(page)?.[0] || "";

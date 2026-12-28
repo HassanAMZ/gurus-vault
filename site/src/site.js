@@ -244,14 +244,14 @@ export function decodeAux(bytes, n, chunk) {
 const controller = () => typeof AbortController === "undefined" ? null : new AbortController();
 class StaleIndex extends Error {}
 
-async function request(url, start, end, size, signal) {
+async function request(url, start, end, size, signal, timeoutMs = 15000) {
   const abort = controller();
   const combined = signal && abort && typeof AbortSignal.any === "function"
     ? AbortSignal.any([signal, abort.signal]) : null;
   let timer, cancel;
   const deadline = new Promise((_, reject) => {
     cancel = () => { abort?.abort(); reject(new Error("Search interrupted")); };
-    timer = setTimeout(cancel, 15000);
+    timer = setTimeout(cancel, timeoutMs);
     if (!combined) signal?.addEventListener("abort", cancel, { once: true });
   });
   async function download() {
@@ -280,7 +280,7 @@ async function request(url, start, end, size, signal) {
 
 // Serialize just the first probe per file. A stripping proxy must never
 // receive twelve simultaneous requests for the same multi-megabyte body.
-export function blocks(url, offsets, limit, decode) {
+export function blocks(url, offsets, limit, decode, timeoutMs = 15000) {
   const cache = new Map(), size = offsets[offsets.length - 1];
   let rangeOk = null, probe, full;
   async function load(i, signal) {
@@ -292,7 +292,7 @@ export function blocks(url, offsets, limit, decode) {
     if (rangeOk === false) return (await full).subarray(start, end);
     // Chromium serializes concurrent ranges with the same HTTP cache key.
     // Keep the full-file fallback above keyed by the original URL.
-    const response = request(url + "?" + i, start, end, size, signal);
+    const response = request(url + "?" + i, start, end, size, signal, timeoutMs);
     if (rangeOk === null) probe = { response, signal };
     try {
       const { span, full: body } = await response;
@@ -327,7 +327,7 @@ export function blocks(url, offsets, limit, decode) {
   };
 }
 
-export function engine({ search: { h, n, pb, aux }, chunk }) {
+export function engine({ search: { h, n, pb, aux }, chunk }, { timeoutMs = 15000 } = {}) {
   const base = "/search/" + h + "/";
   const offsets = [0], rank = scorer(n);
   for (const [, length] of pb) offsets.push(offsets[offsets.length - 1] + length);
@@ -335,8 +335,8 @@ export function engine({ search: { h, n, pb, aux }, chunk }) {
     const list = decodeWords(bytes, n);
     if (list[0]?.[0] !== pb[i][0]) throw new Error("Invalid postings");
     return list;
-  });
-  const metadata = blocks(base + "aux.bin", [0, aux], 1, bytes => decodeAux(bytes, n, chunk));
+  }, timeoutMs);
+  const metadata = blocks(base + "aux.bin", [0, aux], 1, bytes => decodeAux(bytes, n, chunk), timeoutMs);
   let pending, docs;
   function warm() {
     if (!pending) pending = metadata(0).then(data => {
@@ -346,7 +346,7 @@ export function engine({ search: { h, n, pb, aux }, chunk }) {
             !part.d.every((d, j) => typeof d[2] === "string" && part.v[d[0]]?.[0] === data.ex[i * chunk + j]))
           throw new Error("Invalid documents");
         return part;
-      });
+      }, timeoutMs);
       return data;
     }).catch(err => { pending = null; throw err; });
     return pending;

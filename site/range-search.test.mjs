@@ -23,8 +23,10 @@ const digest = value => createHash("sha256").update(JSON.stringify(value)).diges
 const files = {}, docs = [], words = [], valid = new Map();
 let gv, aux, html;
 
-function build() {
-  execFileSync(process.execPath, [path.join(here, "build.mjs")], { env: { ...process.env, GURUS_SITE_DIST: dist } });
+function build(workers = "1") {
+  execFileSync(process.execPath, [path.join(here, "build.mjs")], {
+    env: { ...process.env, GURUS_SITE_DIST: dist, GURUS_BUILD_WORKERS: workers },
+  });
   html = fs.readFileSync(path.join(dist, "index.html"), "utf8");
   const search = JSON.parse(html.match(/search: (.*) };/)[1]);
   const chunk = +html.match(/window.GV = .*?chunk: (\d+)/)[1];
@@ -49,7 +51,7 @@ function unpack(file, start, end, index = 0) {
 }
 
 before(() => {
-  gv = build();
+  gv = build("2");
   const { n, pb } = gv.search;
   aux = decodeAux(unpack("aux", 0, gv.search.aux), n, gv.chunk);
   let offset = 0;
@@ -80,7 +82,7 @@ test("all unpadded blocks, document rows and postings match f28fcf8", () => {
     assert.equal(digest(docs), "d224b8ead5fd89867610fa9d0bb60b0796ea892a60d506df3216aba646c0058c");
     assert.equal(digest(words.map(([w, ids]) => [w, [...ids]])), "864203f5ce85c9fbd958a00300e8d3c4739390f99ec1a778a8608a9df1034500");
   }
-  assert.deepEqual(build(), gv);
+  assert.deepEqual(build("1"), gv);
   const hash = createHash("sha256").update(String(gv.chunk)).update(files.postings).update(files.docs).update(files.aux);
   assert.equal(hash.digest("hex").slice(0, 12), gv.search.h);
 });
@@ -321,25 +323,27 @@ test("corrupt, truncated and misaddressed blocks are evicted, covering spans are
 
 for (const type of ["500", "reset", "hang"]) test("survive and retry one docs " + type, async t => {
   const { log, fail } = await serve(t);
-  const client = engine(gv), q = "content";
+  const timeoutMs = 150;
+  const client = engine(gv, { timeoutMs }), q = "content";
   const start = performance.now();
   fail("docs", "pass"); // Establish Range support before one concurrent chunk fails.
   fail("docs", type);
   const result = await client.search(q, termsFor(q));
   assert.ok(result.rows.length > 0);
-  if (type === "hang") assert.ok(performance.now() - start >= 14900);
+  if (type === "hang") assert.ok(performance.now() - start >= timeoutMs - 20);
   const failed = log.filter(r => r.name === "docs")[1];
   assert.deepEqual(await client.search(q, termsFor(q)), expected(q));
   assert.equal(log.filter(r => r.range === failed.range && r.name === "docs").length, 2);
 });
 
-for (const type of ["500", "reset", "hang"]) test("initial docs " + type + " fails all waiters together", { timeout: 22000 }, async t => {
+for (const type of ["500", "reset", "hang"]) test("initial docs " + type + " fails all waiters together", { timeout: 5000 }, async t => {
   const { log, fail } = await serve(t);
-  const client = engine(gv), q = "content";
+  const timeoutMs = 150;
+  const client = engine(gv, { timeoutMs }), q = "content";
   fail("docs", type);
   const start = performance.now();
   await assert.rejects(client.search(q, termsFor(q)), /No chunks loaded/);
-  if (type === "hang") assert.ok(performance.now() - start >= 14900);
+  if (type === "hang") assert.ok(performance.now() - start >= timeoutMs - 20);
   assert.equal(log.filter(r => r.name === "docs").length, 1);
   assert.deepEqual(await client.search(q, termsFor(q)), expected(q));
 });
