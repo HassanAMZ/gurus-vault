@@ -1,5 +1,12 @@
 name: Vault
-on: [push, pull_request]
+on:
+  push:
+    branches: [main]
+  pull_request:
+# A new commit on a pull request cancels its outdated run. Runs on main always finish.
+concurrency:
+  group: vault-${{ github.event.pull_request.number || github.run_id }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
 permissions:
   contents: read
 jobs:
