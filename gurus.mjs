@@ -1001,9 +1001,8 @@ function openBuildLock(lock) {
 
 function cached(opts, run, emit) {
   if (opts["no-index"] || process.env.GURUS_NO_INDEX === "1" || os.endianness() !== "LE") {
-    const out = run(null);
-    if (emit) emit(out);
-    return out;
+    emit(run(null));
+    return;
   }
   let file, fd, canBuild = true;
   try {
@@ -1015,26 +1014,23 @@ function cached(opts, run, emit) {
       fd = fs.openSync(file, fs.constants.O_RDONLY | fs.constants.O_NOFOLLOW | (fs.constants.O_NONBLOCK || 0));
       const stat = fs.fstatSync(fd);
       if (!stat.isFile() || (process.getuid && stat.uid !== process.getuid())) { canBuild = false; fail("foreign cache"); }
-      const out = run(readIndex(fd));
-      if (emit) emit(out);
-      return out;
+      emit(run(readIndex(fd)));
+      return;
     }
   } catch { /* absent, stale, corrupt or inaccessible: scan the vault */ }
   finally { if (fd !== undefined) fs.closeSync(fd); }
 
-  const result = run(null);
-  if (emit) emit(result);
-  if (!file || !canBuild) return result;
+  emit(run(null));
+  if (!file || !canBuild) return;
   const lock = file + ".building.tmp";
   const out = openBuildLock(lock);
-  if (out < 0) return result;
+  if (out < 0) return;
   try {
     try { buildIndex(out); } finally { fs.closeSync(out); }
     fs.renameSync(lock, file);
   } catch {
     try { fs.unlinkSync(lock); } catch { /* cache writes are optional */ }
   }
-  return result;
 }
 
 // ---------------------------------------------------------------- add

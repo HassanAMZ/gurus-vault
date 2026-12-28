@@ -25,8 +25,8 @@
 </style>
 <style id="room-css">
 .gv-room {
-  --gv-ink: #1a1b20; --gv-on: #f7f8f8; --gv-mute: #b4b8c0; --gv-line: rgba(255,255,255,.14);
-  --gv-lime: #d4ff3f; --gv-blue: #1f42d0; --gv-peri: #8aa0ff; --gv-soft: #e8eeff; --gv-raise: #26282f;
+  --gv-ink: #1a1b20; --gv-on: #f7f8f8; --gv-mute: #b4b8c0;
+  --gv-lime: #d4ff3f; --gv-blue: #1f42d0; --gv-soft: #e8eeff; --gv-raise: #26282f;
   container-type: inline-size; position: relative; isolation: isolate; overflow: hidden;
   background: var(--gv-ink); color: var(--gv-on); border-radius: 1.75rem; padding: 1.5rem 1rem 1rem;
   font-family: Geist, "Geist Fallback", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
@@ -142,7 +142,6 @@
   .gv-piece i { height: 2.75rem; font-size: .9375rem; }
 }
 @container (min-width: 40rem) { .gv-room { padding: 2rem 2rem 1.75rem; } }
-.gv-room { border-radius: 1.75rem; }
 @media (min-width: 640px) { .gv-room { border-radius: 2.5rem; } }
 @media (prefers-reduced-motion: reduce) {
   .gv-says { animation: none; }

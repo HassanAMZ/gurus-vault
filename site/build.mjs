@@ -449,7 +449,7 @@ async function main() {
     "Or in a terminal, for Claude Code:", "", "    claude plugin marketplace add HassanAMZ/gurus-vault && claude plugin install gurus@gurus-vault", "",
     "For Codex:", "", "    codex plugin marketplace add HassanAMZ/gurus-vault && codex plugin add gurus@gurus-vault", "",
     "## Skills", "", ...skills.map((k) => `- \`/gurus:${k.name}\`: ${k.use}`), "",
-    "## Experts", "", ...FIELDS.map(([key, label]) => [label, experts.filter((e) => e.field === key || e.team === key).map((e) => e.name)]).filter(([, names]) => names.length).map(([label, names]) => `- ${label}: ${names.join(", ")}`), "",
+    "## Experts", "", ...FIELDS.map(([key, label]) => [label, experts.filter((e) => e.team === key).map((e) => e.name)]).filter(([, names]) => names.length).map(([label, names]) => `- ${label}: ${names.join(", ")}`), "",
     "## Questions", "", ...faq.flatMap((f) => [`**${fill(f.q)}**`, strip(fill(f.a)), ""]),
     "## Links", "", `- [Page](${SITE}/)`, `- [Repo](${REPO}): every note, by expert and by subject`, `- [All experts and subjects](${REPO}/blob/main/vault/README.md)`, `- [Guide: how to get marketing advice in Claude Code you can check](${POST})`, "",
   ].join("\n"));

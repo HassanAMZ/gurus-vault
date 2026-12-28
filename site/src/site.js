@@ -423,11 +423,10 @@ if (typeof window !== "undefined") {
   });
 
   // ---------------------------------------------------- the panel
-  var panels = JSON.parse($("#panels").textContent), roomEl = $("#room"), room = null;
+  var panels = JSON.parse($("#panels").textContent), roomEl = $("#room");
   var picks = all(".picker [data-panel]");
   function show(slug) {
-    if (room) room.stop();
-    room = window.GurusRoom.mount(roomEl, panels[slug], { heading: "h3" });
+    window.GurusRoom.mount(roomEl, panels[slug], { heading: "h3" });
     picks.forEach(function (p) { var on = p.getAttribute("data-panel") === slug; p.setAttribute("aria-checked", on); p.tabIndex = on ? 0 : -1; });
   }
   picks.forEach(function (p, i) {
