@@ -1,6 +1,6 @@
 ---
 name: youtube
-description: Plan, script and improve long YouTube videos, from idea, title and thumbnail to opening, script, editing, sound and what to make next. Use when the user wants video ideas, titles, thumbnails, a script or an edit plan, is starting a channel, or says views, clicks or watch time are low. For a Reel, TikTok or Short, use reel.
+description: Plan, script and improve long YouTube videos, from idea, title and thumbnail to opening, script, editing, sound and what to make next. Use when the user wants ideas, titles, thumbnails, a script or an edit plan for long-form YouTube videos, is starting a YouTube channel, or says their long videos get few views, clicks or little watch time. For a Reel, TikTok or Short, use reel.
 argument-hint: "<your channel, idea, or draft>"
 ---
 
@@ -23,4 +23,4 @@ Read [using the vault](../../docs/using-the-vault.md) and [video basics](../../d
 
 Offer five title and thumbnail pairs that take different angles, and say which you'd make. For a full video, hand over the chosen pair, the opening word for word, the script with an on-screen column, a filming list, and the checks from the end of video basics.
 
-When numbers exist, read them in order: few clicks is packaging, an early drop is the opening, a slow slide is the middle. Plenty of views and no enquiries means the topic pulled in the wrong people.
+When numbers exist, read them in order. These are our first guesses to test, not a diagnosis. Few clicks may mean the title and thumbnail are weak. An early drop may mean the opening is. A slow slide may mean the middle drags. Plenty of views and no enquiries may mean the topic pulled in the wrong people. Change one thing at a time.
