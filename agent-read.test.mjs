@@ -224,7 +224,7 @@ test("every read command in the skills and docs gives all it asks for and fits i
     for (const spec of specs) assert.ok(got[spec].length > 100 && !got[spec].startsWith("NOT FOUND"), `${p}: ${spec}`);
     assert.ok(out.length < 30000, `${p}: ${out.length} characters`);
   }
-  assert.equal(found, 13);
+  assert.equal(found, 14);
 });
 
 test("an option a command doesn't take is refused, and so is --key=value", () => {

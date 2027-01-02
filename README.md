@@ -2,7 +2,7 @@
 
 **Ask Alex Hormozi, Josh Braun, Joanna Wiebe and 35 other experts about your business, inside Claude Code. Every answer links to the exact second of the video it came from.**
 
-Notes on 2,226 public videos, 235 subjects and 3,433 real business cases, plus 13 skills that put them to work on *your* page, price, offer or ad. Free and open source.
+Notes on 2,226 public videos, 235 subjects and 3,433 real business cases, plus 14 skills that put them to work on *your* page, price, offer or ad. Free and open source.
 
 [gurus-vault.crisper.io](https://gurus-vault.crisper.io)
 
@@ -45,7 +45,8 @@ You can also just talk: "what would Hormozi say about this offer?" finds the rig
 | `cold-email` | Write outreach that gets replies |
 | `ads` | Plan and write Facebook and Instagram ads |
 | `sales-call` | Prepare for a call, or find where one went wrong |
-| `youtube` | Ideas, titles, thumbnails, hooks and scripts |
+| `reel` | Make a Reel, TikTok or Short: hooks, a timed script, shots, cuts and sound |
+| `youtube` | Long videos: ideas, titles, thumbnails, scripts and editing |
 | `ui-review` | Make an app or site clearer and better looking |
 | `ai-search` | Get found in Google, ChatGPT and AI answers |
 | `add-expert` | Add someone you follow |
@@ -106,7 +107,7 @@ vault/cards/      one page per expert: how they decide, what they believe, their
 vault/topics/     one page per subject, in 9 folders: every expert's view and where they disagree
 vault/videos/     one note per video: each lesson, the reason, and the second it was said
 vault/cases/      a real business, its problem, and what it was told
-skills/           the 13 skills
+skills/           the 14 skills
 gurus.mjs         search and tools
 ```
 

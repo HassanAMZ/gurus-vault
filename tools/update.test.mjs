@@ -676,10 +676,12 @@ else fs.writeFileSync("track.en.json3", JSON.stringify({events:[{tStartMs:0,segs
       { slug: "zoe", name: "Zoe", channels: ["@zoe"], tabs: ["videos"] },
     ],
   }));
+  // The listing only keeps the last four weeks, so a fixed date would stop passing.
+  const yesterday = new Date(Date.now() - 864e5).toISOString().slice(0, 10).replaceAll("-", "");
   write("yt-dlp", `#!/usr/bin/env node
 const a=process.argv;
 if(a.at(-1).includes("@zoe")){setTimeout(()=>{console.error("HTTP 429");process.exit(1);},150);}
-else console.log(JSON.stringify({id:"bbbbbbbbbbb",view_count:142901,upload_date:"20261201"}));`);
+else console.log(JSON.stringify({id:"bbbbbbbbbbb",view_count:142901,upload_date:"${yesterday}"}));`);
   const dry = run("update", "--dry-run");
   assert.match(dry, /zoe listing skipped: yt-dlp: rate limited/);
   assert.match(dry, /sam 1 bbbbbbbbbbb/);
