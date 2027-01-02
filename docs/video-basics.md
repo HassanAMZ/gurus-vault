@@ -96,7 +96,7 @@ Finish the voice first. A video that doesn't work dry won't be saved by a track.
 - A sound effect has to match something on screen. Ava sorts them into meme, aesthetic and interface sounds ([examples](https://www.instagram.com/reel/Dg479pMhn5Z/)).
 - Stop or lower the music right before the line that matters.
 - Don't call a sound "trending" unless you checked it this week. Only use music you have the right to use, and check what your type of account allows.
-- Ava's finished Reels sit at about -14 LUFS (a measure of loudness). Use that as the target for the final export.
+- Ava's finished Reels sit at about -14 LUFS (a measure of loudness). For a similar Reel, start there (our pick), then check the exported file for distortion and lost words.
 
 **Check:** listen on a phone speaker. If you lose one word, the music goes down.
 
