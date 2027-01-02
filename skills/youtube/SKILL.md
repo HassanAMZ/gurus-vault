@@ -1,19 +1,26 @@
 ---
 name: youtube
-description: Plan and improve YouTube videos and short videos, from idea, title and thumbnail to hook, script and what to make next. Use when the user wants video ideas, titles, thumbnails, a script or hook, is starting a channel, or says views, clicks or watch time are low.
+description: Plan, script and improve long YouTube videos, from idea, title and thumbnail to opening, script, editing, sound and what to make next. Use when the user wants video ideas, titles, thumbnails, a script or an edit plan, is starting a channel, or says views, clicks or watch time are low. For a Reel, TikTok or Short, use reel.
 argument-hint: "<your channel, idea, or draft>"
 ---
 
-# YouTube and short video
+# YouTube
 
 Make videos the right people click, watch and act on. For a business, a small audience of buyers beats a large one of passers-by.
 
-Read [using the vault](../../docs/using-the-vault.md) first. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:titles-thumbnails topic:hooks-scripting-storytelling topic:content-ideas topic:youtube-growth topic:short-form-social --links compact`. The experts are `ed-lawrence` (long video and packaging), `caleb-ralston` (personal brand) and `ava` (short video).
+For a Reel, TikTok or Short, use [reel](../reel/SKILL.md) instead.
 
-1. **Look at the channel.** Which videos did far better than usual, and what do they share? Look at three channels with the same viewer too.
-2. **Settle the idea before the script:** who it's for, what they want, and why they'd click today. Write the title and describe the thumbnail first. If those aren't strong, change the idea.
-3. **Write the opening** so it pays off the title at once, then shows there is a reason to stay. Cut greetings and background.
-4. **Outline the rest** in steps where each one makes the viewer want the next. Mark what is on screen. Write it the way the user talks.
-5. **Give it one job at the end:** the next video, or the one action that leads to a sale.
+Read [using the vault](../../docs/using-the-vault.md) and [video basics](../../docs/video-basics.md) first. Video basics holds the numbers for pace, tone, cuts, sound and text. Use those, and don't make up your own. Useful pages, in one go: `node "VAULT/gurus.mjs" read topic:titles-thumbnails topic:hooks-scripting-storytelling topic:content-ideas topic:youtube-growth topic:video-production --links compact`. The experts are `ed-lawrence` (long video and packaging), `steven-baterina` (packaging) and `caleb-ralston` (personal brand).
 
-Offer five title and thumbnail pairs that take different angles, and say which you'd make. When numbers exist, read them in order: few clicks is packaging, an early drop is the opening, a slow slide is the middle.
+1. **Look at the channel.** Which videos did far better than usual, and what do they share? Look at three channels with the same viewer too. For a business, start with what buyers struggle with, not with what gets views ([2:03](https://www.youtube.com/watch?v=KzZHowQbQnU&t=123s)).
+2. **Settle the title and thumbnail before the script.** The rest of the video is built from them ([7:35](https://www.youtube.com/watch?v=a5438jzwVnQ&t=455s)). Check that the promise sounds big, easy, new and safe ([5:33](https://www.youtube.com/watch?v=a5438jzwVnQ&t=333s)). The thumbnail shouldn't repeat the title ([2:34](https://www.youtube.com/watch?v=-v_dICiDl1o&t=154s)). If the pair isn't strong, change the idea.
+3. **List the questions the pair raises.** Rank them, and promise the top one to three in the opening ([19:19](https://www.youtube.com/watch?v=a5438jzwVnQ&t=1159s)).
+4. **Write the opening in about three short lines** ([0:30](https://www.youtube.com/watch?v=M2XVgiFDbjo&t=30s)): show they clicked the right video, name one problem, and make them more curious than the title did. Once you say "in this video I'll show you", start the first point ([7:10](https://www.youtube.com/watch?v=M2XVgiFDbjo&t=430s)). Cut greetings and background.
+5. **Build the middle from about three points** ([26:27](https://www.youtube.com/watch?v=a5438jzwVnQ&t=1587s)). Each one goes: why it matters, what people wrongly believe, the proof on screen, the answer, and the problem that answer creates. Don't give the answer in the first line of a point ([27:29](https://www.youtube.com/watch?v=a5438jzwVnQ&t=1649s)), but don't drag it out either.
+6. **Write it the way the user talks,** at 230 words a minute, so 10 minutes is about 2,300 words. Read it aloud and cut every line that changes nothing ([2:31](https://www.youtube.com/watch?v=dWf0AHcwKDk&t=151s)).
+7. **Plan the edit.** Mark what is on screen, the word to lean on, every J-cut and L-cut, and where silence helps. For a business, keep it plain: clean voice, few cuts, simple text, no music under teaching.
+8. **Give it one job at the end:** the next video, or the one action that leads to a sale. Raise the next problem, point to one thing, and stop. Skip the long goodbye ([10:13](https://www.youtube.com/watch?v=SdH-mb0y0I8&t=613s)).
+
+Offer five title and thumbnail pairs that take different angles, and say which you'd make. For a full video, hand over the chosen pair, the opening word for word, the script with an on-screen column, a filming list, and the checks from the end of video basics.
+
+When numbers exist, read them in order: few clicks is packaging, an early drop is the opening, a slow slide is the middle. Plenty of views and no enquiries means the topic pulled in the wrong people.

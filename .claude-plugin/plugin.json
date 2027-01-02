@@ -1,7 +1,7 @@
 {
   "name": "gurus",
   "description": "Ask 38 marketing, sales, design, search and AI experts anything. Answers come from notes on 2,226 of their public videos, with a link to the exact second. Includes a panel that debates your decision.",
-  "version": "2026.12.27",
+  "version": "2027.1.3",
   "author": { "name": "Crisper", "url": "https://crisper.io" },
   "homepage": "https://gurus-vault.crisper.io",
   "repository": "https://github.com/HassanAMZ/gurus-vault",
